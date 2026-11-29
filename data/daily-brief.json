@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T10:31:41.814168Z",
+  "generated_at": "2026-11-29T11:01:40.985461Z",
   "window_hours": 24,
-  "total_items": 9,
+  "total_items": 8,
   "items": [
     {
       "story_id": "story_6447ab226b86",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.767,
-      "importance": 0.767,
-      "importance_score": 0.767,
+      "score": 0.7657,
+      "importance": 0.7657,
+      "importance_score": 0.7657,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9966,
+        "recency": 0.9894,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -86,7 +86,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -138,15 +138,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.767,
-      "importance": 0.767,
-      "importance_score": 0.767,
+      "score": 0.7657,
+      "importance": 0.7657,
+      "importance_score": 0.7657,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9969,
+        "recency": 0.9897,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -172,7 +172,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -196,7 +196,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T10:34:52Z",
+          "updated_at": "2026-11-29T11:05:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -235,7 +235,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T10:34:52Z",
+          "updated_at": "2026-11-29T11:05:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -273,7 +273,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-11-29T08:35:35.844000Z",
-      "latest_at": "2026-11-29T10:34:52Z",
+      "latest_at": "2026-11-29T11:05:23Z",
       "primary_item": {
         "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
         "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
@@ -290,157 +290,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
-      }
-    },
-    {
-      "story_id": "story_36099ce1165f",
-      "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "primary_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "任务框架会改变Claude代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_zh": "任务框架会改变Claude代码的工作方式吗？初步研究",
-          "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_original": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "任务框架会改变Claude代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_zh": "任务框架会改变Claude代码的工作方式吗？初步研究",
-          "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_original": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5183,
-      "importance": 0.5183,
-      "importance_score": 0.5183,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7081,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T10:37:40Z",
-      "latest_at": "2026-11-28T10:37:40Z",
-      "primary_item": {
-        "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-        "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-        "title_zh": "Claude代码破坏：初步基准测试",
-        "title_en": "Claude Code sabotage: preliminary benchmarking",
-        "title_original": "Claude Code sabotage: preliminary benchmarking",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -525,15 +375,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5038,
-      "importance": 0.5038,
-      "importance_score": 0.5038,
+      "score": 0.5029,
+      "importance": 0.5029,
+      "importance_score": 0.5029,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7669,
+        "recency": 0.7614,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -558,7 +408,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -643,15 +493,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.501,
-      "importance": 0.501,
-      "importance_score": 0.501,
+      "score": 0.5,
+      "importance": 0.5,
+      "importance_score": 0.5,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7511,
+        "recency": 0.7457,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -673,10 +523,10 @@
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -761,15 +611,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4999,
-      "importance": 0.4999,
-      "importance_score": 0.4999,
+      "score": 0.499,
+      "importance": 0.499,
+      "importance_score": 0.499,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7452,
+        "recency": 0.7398,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -794,7 +644,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -879,15 +729,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4998,
-      "importance": 0.4998,
-      "importance_score": 0.4998,
+      "score": 0.4989,
+      "importance": 0.4989,
+      "importance_score": 0.4989,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7446,
+        "recency": 0.7392,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -912,7 +762,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     },
     {
@@ -997,15 +847,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4957,
-      "importance": 0.4957,
-      "importance_score": 0.4957,
+      "score": 0.4948,
+      "importance": 0.4948,
+      "importance_score": 0.4948,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7218,
+        "recency": 0.7166,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1030,7 +880,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:36:12.002837Z"
+        "scored_at": "2026-11-29T11:12:25.048848Z"
       }
     }
   ]
