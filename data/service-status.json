@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:31:41.643204Z",
+  "generated_at": "2026-12-01T06:01:42.461319Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+      "provider": "OpenAI",
+      "title": "Errors viewing API usage",
+      "title_zh": "Errors viewing API usage",
+      "status": "investigating",
+      "impact": "none",
+      "started_at": "2026-12-01T05:34:13Z",
+      "updated_at": "2026-12-01T05:41:11Z",
+      "message": "We’ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we’ve seen no evidence of impact to model requests or ChatGPT usage reporting. We’re continuing to investigate.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+    }
+  ]
 }
