@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T16:31:45.745441Z",
+  "generated_at": "2026-12-03T02:31:48.114117Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 266,
-      "duration_ms": 79148,
+      "item_count": 272,
+      "duration_ms": 11181,
       "error": null
     },
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
       "ok": true,
-      "item_count": 33,
-      "duration_ms": 47136,
+      "item_count": 31,
+      "duration_ms": 15236,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 693,
+      "duration_ms": 522,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 33,
-      "duration_ms": 2307,
+      "duration_ms": 405,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 4139,
+      "duration_ms": 1996,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 21965,
+      "duration_ms": 2152,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 183977,
+      "duration_ms": 182526,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -62,23 +62,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 9891,
+      "duration_ms": 3697,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 61,
-      "duration_ms": 3462,
+      "item_count": 69,
+      "duration_ms": 1215,
       "error": null
     },
     {
       "site_id": "hackernews",
       "site_name": "Hacker News",
       "ok": true,
-      "item_count": 3,
-      "duration_ms": 51803,
+      "item_count": 1,
+      "duration_ms": 16958,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 43,
-      "duration_ms": 12516,
+      "duration_ms": 2378,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 417,
+      "duration_ms": 454,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "AI HOT",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 334,
+      "duration_ms": 379,
       "error": "410 Client Error: Gone for url: https://aihot.news/api/public/items?mode=selected&take=100"
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 126,
-      "duration_ms": 26324,
+      "duration_ms": 20995,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 6060,
+      "duration_ms": 663,
       "error": null
     },
     {
@@ -126,29 +126,29 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 3816,
+      "duration_ms": 1371,
       "error": null
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "ok": true,
-      "item_count": 8,
-      "duration_ms": 3695,
+      "item_count": 6,
+      "duration_ms": 4290,
       "error": null
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "ok": true,
-      "partial_failures": 3,
-      "item_count": 2628,
-      "duration_ms": 67243,
-      "error": "3 feeds failed",
+      "partial_failures": 2,
+      "item_count": 2684,
+      "duration_ms": 13321,
+      "error": "2 feeds failed",
       "feed_count": 10,
       "effective_feed_count": 10,
-      "ok_feed_count": 7,
-      "failed_feed_count": 3,
+      "ok_feed_count": 8,
+      "failed_feed_count": 2,
       "skipped_feed_count": 0,
       "replaced_feed_count": 0
     }
@@ -160,19 +160,18 @@
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3752,
-  "items_before_topic_filter": 1044,
-  "items_in_24h": 275,
+  "fetched_raw_items": 3816,
+  "items_before_topic_filter": 1005,
+  "items_in_24h": 265,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
     "feed_total": 10,
     "effective_feed_total": 10,
-    "ok_feeds": 7,
+    "ok_feeds": 8,
     "failed_feeds": [
       "https://news.microsoft.com/source/topics/ai/feed/",
-      "https://www.wired.com/feed/tag/ai/latest/rss",
-      "https://baoyu.io/feed.xml"
+      "https://www.wired.com/feed/tag/ai/latest/rss"
     ],
     "zero_item_feeds": [],
     "skipped_feeds": [],
@@ -186,7 +185,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 1826,
+        "duration_ms": 750,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -201,7 +200,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 628,
+        "duration_ms": 967,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -215,8 +214,8 @@
         "feed_url": "https://huggingface.co/blog/feed.xml",
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
-        "item_count": 923,
-        "duration_ms": 4228,
+        "item_count": 924,
+        "duration_ms": 2889,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -231,7 +230,7 @@
         "effective_feed_url": "https://www.infoq.cn/feed",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 244,
+        "duration_ms": 220,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -246,7 +245,7 @@
         "effective_feed_url": "https://news.microsoft.com/source/topics/ai/feed/",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 916,
+        "duration_ms": 686,
         "error": "403 Client Error: Forbidden for url: https://news.microsoft.com/source/topics/ai/feed/",
         "skipped": false,
         "skip_reason": null,
@@ -261,7 +260,7 @@
         "effective_feed_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 33442,
+        "duration_ms": 3499,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -275,8 +274,8 @@
         "feed_url": "https://openai.com/news/rss.xml",
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "item_count": 1435,
-        "duration_ms": 18719,
+        "item_count": 1440,
+        "duration_ms": 2537,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -291,7 +290,7 @@
         "effective_feed_url": "https://simonwillison.net/atom/everything/",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 3416,
+        "duration_ms": 676,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -306,7 +305,7 @@
         "effective_feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 196,
+        "duration_ms": 98,
         "error": "HTTPSConnectionPool(host='www.wired.com', port=443): Max retries exceeded with url: /feed/tag/ai/latest/rss (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
         "skipped": false,
         "skip_reason": null,
@@ -319,10 +318,10 @@
         "feed_title": "宝玉",
         "feed_url": "https://baoyu.io/feed.xml",
         "effective_feed_url": "https://baoyu.io/feed.xml",
-        "ok": false,
-        "item_count": 0,
-        "duration_ms": 3628,
-        "error": "HTTPSConnectionPool(host='s.baoyu.io', port=443): Max retries exceeded with url: /feed.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+        "ok": true,
+        "item_count": 50,
+        "duration_ms": 999,
+        "error": null,
         "skipped": false,
         "skip_reason": null,
         "replaced": false,
@@ -354,7 +353,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-02",
+    "generated_date_utc": "2026-12-03",
     "disabled_reason": "disabled_by_toggle"
   },
   "socialdata": {
@@ -379,7 +378,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-10-18T01:02:38.286309Z",
     "last_success_at": "2026-10-18T01:02:38.286309Z",
-    "generated_date_utc": "2026-12-02",
+    "generated_date_utc": "2026-12-03",
     "disabled_reason": "disabled_by_toggle"
   },
   "tikhub": {
@@ -404,7 +403,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-10-17T12:10:18.385208Z",
     "last_success_at": "2026-10-17T12:10:18.385208Z",
-    "generated_date_utc": "2026-12-02",
+    "generated_date_utc": "2026-12-03",
     "disabled_reason": "disabled_by_toggle"
   }
 }
