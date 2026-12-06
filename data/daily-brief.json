@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T14:31:42.307831Z",
+  "generated_at": "2026-12-06T15:01:42.007022Z",
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 12,
   "items": [
     {
       "story_id": "story_8e2b9460e3b1",
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.569,
-      "importance": 0.569,
-      "importance_score": 0.569,
+      "score": 0.5677,
+      "importance": 0.5677,
+      "importance_score": 0.5677,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9899,
+        "recency": 0.9828,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -151,7 +151,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -302,15 +302,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5503,
-      "importance": 0.5503,
-      "importance_score": 0.5503,
+      "score": 0.5494,
+      "importance": 0.5494,
+      "importance_score": 0.5494,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7474,
+        "recency": 0.742,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -335,7 +335,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -453,15 +453,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5477,
-      "importance": 0.5477,
-      "importance_score": 0.5477,
+      "score": 0.5466,
+      "importance": 0.5466,
+      "importance_score": 0.5466,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8719,
+        "recency": 0.8656,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -486,7 +486,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
+      }
+    },
+    {
+      "story_id": "story_50cd37774f7a",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "primary_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "866eb8f861134af6575e7ff3acc2b8c5b1173cdf",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "title_zh": null,
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T13:36:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "title_zh": null,
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "866eb8f861134af6575e7ff3acc2b8c5b1173cdf",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "title_zh": null,
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T13:36:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI Smells and How to Avoid Them",
+          "title_zh": null,
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5421,
+      "importance": 0.5421,
+      "importance_score": 0.5421,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9796,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T13:36:11Z",
+      "latest_at": "2026-12-06T13:36:11Z",
+      "primary_item": {
+        "id": "866eb8f861134af6575e7ff3acc2b8c5b1173cdf",
+        "title": "LLM UI Smells and How to Avoid Them",
+        "title_zh": null,
+        "title_en": "LLM UI Smells and How to Avoid Them",
+        "title_original": "LLM UI Smells and How to Avoid Them",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -604,15 +722,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5355,
-      "importance": 0.5355,
-      "importance_score": 0.5355,
+      "score": 0.5345,
+      "importance": 0.5345,
+      "importance_score": 0.5345,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8041,
+        "recency": 0.7983,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -637,7 +755,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -755,15 +873,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5322,
-      "importance": 0.5322,
-      "importance_score": 0.5322,
+      "score": 0.5312,
+      "importance": 0.5312,
+      "importance_score": 0.5312,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7857,
+        "recency": 0.78,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -788,7 +906,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -873,15 +991,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8888,
+        "recency": 0.8824,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -906,7 +1024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -991,15 +1109,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5233,
-      "importance": 0.5233,
-      "importance_score": 0.5233,
+      "score": 0.5222,
+      "importance": 0.5222,
+      "importance_score": 0.5222,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.875,
+        "recency": 0.8687,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1024,7 +1142,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -1109,15 +1227,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5171,
-      "importance": 0.5171,
-      "importance_score": 0.5171,
+      "score": 0.516,
+      "importance": 0.516,
+      "importance_score": 0.516,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8406,
+        "recency": 0.8345,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1142,7 +1260,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -1227,15 +1345,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5003,
-      "importance": 0.5003,
-      "importance_score": 0.5003,
+      "score": 0.4994,
+      "importance": 0.4994,
+      "importance_score": 0.4994,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7474,
+        "recency": 0.742,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1257,10 +1375,10 @@
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -1345,15 +1463,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5204,
-      "importance": 0.5204,
-      "importance_score": 0.5204,
+      "score": 0.5192,
+      "importance": 0.5192,
+      "importance_score": 0.5192,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8586,
+        "recency": 0.8525,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1378,7 +1496,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     },
     {
@@ -1463,15 +1581,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5085,
-      "importance": 0.5085,
-      "importance_score": 0.5085,
+      "score": 0.5075,
+      "importance": 0.5075,
+      "importance_score": 0.5075,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7931,
+        "recency": 0.7873,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1496,7 +1614,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T14:40:42.010449Z"
+        "scored_at": "2026-12-06T15:11:45.450715Z"
       }
     }
   ]
