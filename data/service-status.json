@@ -1,31 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:40:16.491429Z",
+  "generated_at": "2026-12-06T03:01:50.519576Z",
   "ok": true,
-  "active_count": 2,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 2
+      "active_count": 1
     }
   ],
   "incidents": [
-    {
-      "id": "01M94FTRJS73YW2AP7XEB4WSES",
-      "provider": "OpenAI",
-      "title": "Delayed sign-in verification in ChatGPT",
-      "title_zh": "Delayed sign-in verification in ChatGPT",
-      "status": "identified",
-      "impact": "minor",
-      "started_at": "2026-12-06T01:34:55Z",
-      "updated_at": "2026-12-06T01:34:55Z",
-      "message": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES"
-    },
     {
       "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
       "provider": "OpenAI",
