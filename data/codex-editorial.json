@@ -2,7 +2,7 @@
   "schema_version": 1,
   "provider": "codex-cli",
   "model": "gpt-6-luna",
-  "generated_at": "2026-12-11T01:14:18.323289+00:00",
+  "generated_at": "2026-12-11T01:16:52.434071+00:00",
   "selected_keys": [
     "9a77807945a8710dfe9ad9fb",
     "b6d7f71bc9e9fc8aadd67e42",
@@ -1953,7 +1953,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.41133",
@@ -2370,7 +2370,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://proofsandprompts.com/2026/11/21/ahm-statement-on-the-announced-proof-of-the-riemann-hypothesis",
@@ -2856,7 +2856,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/32701",
@@ -3201,7 +3201,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.21991",
@@ -4799,7 +4799,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
@@ -4867,7 +4867,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/3way-social",
@@ -5094,7 +5094,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.blog/changelog/2026-10-21-github-cli-opt-in-to-expiring-auto-refreshing-oauth-tokens",
@@ -5605,7 +5605,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.19443",
@@ -6462,18 +6462,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "0d3297fd2d3eae5fd473081d",
       "context_kind": "article_text",
-      "title_zh": "A polynomial inverse theorem for the $U^4(\\mathbf{F}_p^n)$-norm",
-      "summary_zh": "本文围绕“A polynomial inverse theorem for the $U^4(\\mathbf{F}_p^n)$-norm”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "有限域向量空间上 U⁴ 范数的多项式逆定理",
+      "summary_zh": "论文证明有限域向量空间上的多项式界逆定理：若 1-有界函数的 Gowers U⁴ 范数至少为 δ，则它与一个次数至多 3 的多项式相位有至少按 δ 的幂次衰减的相关性，指数只依赖底域特征。该结果把高阶均匀性转化为结构性相关，是加性组合学中的结构定理。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 96,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 94,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06113",
@@ -6825,7 +6825,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.08067",
@@ -7295,7 +7295,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.28194",
@@ -9841,7 +9841,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.27657",
@@ -10987,7 +10987,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.28059",
@@ -11347,7 +11347,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13526",
@@ -11376,7 +11376,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.14027",
@@ -11405,7 +11405,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30335",
@@ -13756,7 +13756,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/krev",
@@ -13821,7 +13821,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.31725",
@@ -14588,18 +14588,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "202e2865afa0178de5ab979f",
       "context_kind": "article_text",
-      "title_zh": "Arithmetic Level Raising Thoerem for Some Unitary Shimura varieties mod p II",
-      "summary_zh": "本文围绕“Arithmetic Level Raising Thoerem for Some Unitary Shimura varieties mod p II”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "若干模 p 酉 Shimura 簇的算术升层定理（二）",
+      "summary_zh": "论文基于广义 Ihara 引理，为一类偶维酉 Shimura 簇给出算术升层定理的范畴化证明，并推广作者此前针对一个四维例子的工作。结果依赖所引用的广义 Ihara 引理，摘要未展开证明细节。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 83,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 81,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/mellow-9",
@@ -17608,7 +17608,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://replit.com/blog/anyone-can-bring-ideas-to-company-codebase",
@@ -18193,7 +18193,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.17488",
@@ -19119,17 +19119,17 @@
       "key": "29acfa70bc7aabd4dfd35024",
       "context_kind": "article_text",
       "title_zh": "用 Google Cloud TPU 训练下一代 Olmo",
-      "summary_zh": "Ai2 与 Google Cloud 报告下一代 Olmo 的预训练进展：72.6B 总参数 MoE、每 token 激活 4.1B 参数，在 3,072 颗 TPU v4 上用 14T tokens 训练 17.8 天。发布方称初步评测可与 Olmo 3 32B 相比且算力少约 70%；后训练仍在进行，结果需以完整评测和后续发布为准。",
-      "recommend_reason_zh": "有助于了解近期 AI 研究、产品或治理动向；须区分发布方陈述、媒体转述与独立证据。",
-      "pragmatic_score": 65,
+      "summary_zh": "Ai2 与 Google Cloud 分享 72.6B 总参数、每 token 激活 4.1B 参数的 MoE 预训练模型，在 3,072 颗 TPU v4 上用 14T tokens 训练 17.8 天。团队报告初步评测与 Olmo 3 32B 相当或更好、训练算力约低 70%；后训练尚未完成，结论应视为发布方阶段性结果。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 93,
       "pragmatic_review": "可将更新放入相应工作流评估，并核对原文适用范围。",
       "cynic_score": 60,
       "cynic_review": "部分信息来自发布方或媒体，效果与适用范围仍需核验。",
-      "paper_score": 60,
+      "paper_score": 91,
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.34992",
@@ -19925,7 +19925,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.07839",
@@ -20225,7 +20225,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.27930",
@@ -20707,7 +20707,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://proofsandprompts.com/2026/10/26/salvaging-that-which-is-dearest",
@@ -20765,7 +20765,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://terrytao.wordpress.com/2026/10/28/on-the-diameter-and-distribution-of-sidon-sets",
@@ -22154,7 +22154,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30283",
@@ -22903,7 +22903,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.31319",
@@ -24421,18 +24421,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "3657bd37c041b52b4fa55b49",
       "context_kind": "source_excerpt",
-      "title_zh": "On the sumsets of powers of matrices over finite fields",
-      "summary_zh": "本文围绕“On the sumsets of powers of matrices over finite fields”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "有限域上矩阵幂的和集",
+      "summary_zh": "作者给出有限域矩阵中同秩矩阵之和等于给定矩阵的精确计数公式，并把特征矩阵幂和问题化为有限个矩阵 Gauss 和。对 2×2 矩阵平方和还得到闭式计数，进而计算加法能量并证明表示数在二次平均意义下均匀分布。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 88,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 86,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/unslothai/unsloth",
@@ -24908,7 +24908,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air",
@@ -25542,7 +25542,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.00265",
@@ -25658,7 +25658,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/zcad-ai",
@@ -25914,7 +25914,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.36326",
@@ -26503,7 +26503,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.37377",
@@ -26899,7 +26899,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.38720",
@@ -27113,7 +27113,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.28690",
@@ -27172,7 +27172,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/floot",
@@ -27241,7 +27241,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.08279",
@@ -27502,7 +27502,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.36595",
@@ -27916,7 +27916,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.36257",
@@ -28638,7 +28638,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30174",
@@ -31285,7 +31285,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.41290",
@@ -31709,7 +31709,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
@@ -33267,7 +33267,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/morluto/rea",
@@ -33679,7 +33679,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
@@ -34573,7 +34573,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://proofsandprompts.com/2026/10/26/disadvantages-of-designating-mathematicians-for-ai-output-releases",
@@ -34669,7 +34669,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/stablyai/orca",
@@ -35466,7 +35466,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.31675",
@@ -35888,7 +35888,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.23843",
@@ -35946,7 +35946,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.11569",
@@ -37592,7 +37592,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.18977",
@@ -37855,7 +37855,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.22819",
@@ -37995,7 +37995,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.41242",
@@ -38190,7 +38190,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.00073",
@@ -38835,7 +38835,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/friday-work",
@@ -41829,7 +41829,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.15368",
@@ -41859,7 +41859,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.33258",
@@ -42339,7 +42339,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/32420",
@@ -43680,7 +43680,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/blog/nvidia/kumo-relational",
@@ -43733,7 +43733,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.19346",
@@ -43897,7 +43897,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/koala73/worldmonitor",
@@ -43939,7 +43939,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.39319",
@@ -45561,7 +45561,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://waytoagi.feishu.cn/wiki/O027wbNOiiMebokqB86cIcHWnKc?from=from_copylink",
@@ -46088,7 +46088,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13303",
@@ -46742,7 +46742,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/32427",
@@ -47453,7 +47453,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.37628",
@@ -47901,7 +47901,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/31752",
@@ -47983,7 +47983,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.21946",
@@ -48746,7 +48746,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
@@ -48954,7 +48954,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/adsgroom",
@@ -49148,7 +49148,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.28839",
@@ -50228,7 +50228,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.36132",
@@ -50797,7 +50797,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.17443",
@@ -52603,7 +52603,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13662",
@@ -52632,7 +52632,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help",
@@ -52714,7 +52714,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.11846",
@@ -53077,7 +53077,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics",
@@ -53157,7 +53157,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.37408",
@@ -53695,7 +53695,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/32403",
@@ -54062,7 +54062,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.26136",
@@ -56342,7 +56342,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.07684",
@@ -56946,7 +56946,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/datasets/ILSVRC/imagenet-1k",
@@ -58312,7 +58312,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.22559",
@@ -58423,7 +58423,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://proofsandprompts.com/2026/12/09/discussion-yes-but-action-too",
@@ -59210,7 +59210,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.28727",
@@ -59956,7 +59956,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.28924",
@@ -61730,7 +61730,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/skillland",
@@ -62851,18 +62851,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "8e20801195a45c0104974c17",
       "context_kind": "article_text",
-      "title_zh": "plAIgirism announcement",
-      "summary_zh": "本文围绕“plAIgirism announcement”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "plAIgirism 项目公告",
+      "summary_zh": "作者提出一种可能的训练数据污染机制，并汇集公开的学术不端指控，讨论 AI 公司是否可能把既有数学工作误报为模型原创。作者明确表示不独立断言所列指控为真，项目是主张目录而非调查结论；阅读时应逐项查证来源。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 70,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 68,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.14097",
@@ -62891,7 +62891,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13922",
@@ -62920,7 +62920,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.17465",
@@ -63253,7 +63253,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.38026",
@@ -63532,7 +63532,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.07562",
@@ -63640,7 +63640,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13343",
@@ -63669,7 +63669,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.04287",
@@ -64306,7 +64306,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.02977",
@@ -64992,7 +64992,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.27104",
@@ -65330,7 +65330,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.23095",
@@ -66248,7 +66248,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.34654",
@@ -67844,18 +67844,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "97d95a9e77b8e70272d72250",
       "context_kind": "article_text",
-      "title_zh": "Primes Between Consecutive Cubes in Lean",
-      "summary_zh": "本文围绕“Primes Between Consecutive Cubes in Lean”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "Lean 中连续立方数之间的素数",
+      "summary_zh": "这项工作在 Lean 4 中形式化“任意两个相邻正整数的立方之间存在素数”：n≥511 时用 Schoenfeld 对 Chebyshev 函数的界，较小范围由 Lean kernel 检查 Pratt 证书。作者强调贡献是形式化及验证工件，而非新的素数间隙定理；证明不假设黎曼猜想。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 94,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 92,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/firecrawl/firecrawl",
@@ -68039,7 +68039,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.npmjs.com/package/@docmd/plugin-math",
@@ -68406,7 +68406,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06146",
@@ -68970,7 +68970,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/thedotmack/claude-mem",
@@ -69099,7 +69099,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://gitlab.com/fforster/gitlab-mcp",
@@ -69254,7 +69254,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.02925",
@@ -69548,7 +69548,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30985",
@@ -70525,7 +70525,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.30943",
@@ -71006,7 +71006,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/mlabonne/llm-course",
@@ -71723,7 +71723,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.18068",
@@ -72406,7 +72406,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.23014",
@@ -73055,7 +73055,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30168",
@@ -73459,7 +73459,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://vedder.io/misc/end_of_robot_learning.html",
@@ -74708,7 +74708,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/32495",
@@ -75126,7 +75126,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.00415",
@@ -75561,7 +75561,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.36767",
@@ -75787,17 +75787,17 @@
       "key": "abcdcc84762e10644559917a",
       "context_kind": "article_text",
       "title_zh": "AlphaFold Kinome：绘制细胞信号网络",
-      "summary_zh": "AlphaFold Kinome 基于 AlphaFold 3 预测激酶与底物蛋白的信号关系，并与 EMBL-EBI 发布覆盖六个物种、逾 1.5 亿条预测。资源可帮助研究者提出细胞信号通路假设，但属于计算预测，不能替代实验验证。",
-      "recommend_reason_zh": "有助于了解近期 AI 研究、产品或治理动向；须区分发布方陈述、媒体转述与独立证据。",
-      "pragmatic_score": 65,
+      "summary_zh": "AlphaFold Kinome 预测激酶如何与底物蛋白作用以调控细胞信号，并发布六个物种、超过 1.5 亿条计算预测。数据可用于提出细胞信号和疾病机制假设，但预测不等同实验确认。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 86,
       "pragmatic_review": "可将更新放入相应工作流评估，并核对原文适用范围。",
       "cynic_score": 60,
       "cynic_review": "部分信息来自发布方或媒体，效果与适用范围仍需核验。",
-      "paper_score": 60,
+      "paper_score": 84,
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.30644",
@@ -76205,7 +76205,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.33535",
@@ -76369,7 +76369,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.02543",
@@ -76554,7 +76554,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.blog/changelog/2026-10-20-updates-to-github-secret-scanning",
@@ -78263,7 +78263,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.18992",
@@ -78872,7 +78872,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.19521",
@@ -79117,7 +79117,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/spaces/briaai/Fibo-2.0-editing",
@@ -79190,7 +79190,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.31300",
@@ -79248,7 +79248,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://github.com/openai/codex/issues/25921",
@@ -80071,17 +80071,17 @@
       "key": "b6d7f71bc9e9fc8aadd67e42",
       "context_kind": "article_text",
       "title_zh": "GitHub Copilot 的可编程工具调用",
-      "summary_zh": "GitHub Copilot 公布可编程工具调用预览：模型可写受限 JavaScript，在 Copilot CLI、应用、VS Code 与 SDK 中编排工具调用、循环处理并筛选结果。功能默认关闭，仍受既有授权、hooks 与沙箱控制。",
-      "recommend_reason_zh": "有助于了解近期 AI 研究、产品或治理动向；须区分发布方陈述、媒体转述与独立证据。",
-      "pragmatic_score": 65,
+      "summary_zh": "GitHub Copilot 公开预览可编程工具调用：模型可写受限 JavaScript，在多个工具间串联依赖调用、循环和筛选，减少往返与上下文噪声。程序不能越过 Copilot 既有工具权限、审批和沙箱，且默认关闭。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 88,
       "pragmatic_review": "可将更新放入相应工作流评估，并核对原文适用范围。",
       "cynic_score": 60,
       "cynic_review": "部分信息来自发布方或媒体，效果与适用范围仍需核验。",
-      "paper_score": 60,
+      "paper_score": 86,
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://the-decoder.com/anthropic-has-nearly-stopped-hiring-junior-staff-because-ai-agents-now-work-six-times-as-many-hours",
@@ -81569,7 +81569,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.04062",
@@ -82968,7 +82968,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647687466&idx=1&sn=ba7ba0f3ca50ef789c17b179dd061f60",
@@ -83882,7 +83882,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.24864",
@@ -85499,7 +85499,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.26344",
@@ -85643,7 +85643,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.26575",
@@ -85791,7 +85791,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.19103",
@@ -86338,7 +86338,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.38114",
@@ -86425,7 +86425,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.35285",
@@ -87070,7 +87070,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06072",
@@ -87785,7 +87785,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/woomool",
@@ -88562,7 +88562,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups",
@@ -88924,7 +88924,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.04463",
@@ -89728,7 +89728,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/sideos-ai",
@@ -90646,7 +90646,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.aibase.com/news/31726",
@@ -91288,7 +91288,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://commandcode.ai/moat",
@@ -91439,7 +91439,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.11733",
@@ -91869,7 +91869,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.26717",
@@ -92086,7 +92086,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.21881",
@@ -93293,7 +93293,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -93434,7 +93434,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.37387",
@@ -95610,7 +95610,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.00526",
@@ -95711,7 +95711,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/MaryaAI/opus-mt-en-ar-finetuned-Math-13-10-en-to-ar",
@@ -96579,7 +96579,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.18252",
@@ -96999,7 +96999,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.23612",
@@ -97490,7 +97490,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13974",
@@ -97520,7 +97520,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.22837",
@@ -97829,7 +97829,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.13509",
@@ -97858,7 +97858,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/datasets/Digitaluz/uzbek-language-corpus",
@@ -97990,7 +97990,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.41680",
@@ -98542,7 +98542,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.17685",
@@ -98851,7 +98851,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.35899",
@@ -99050,7 +99050,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
@@ -99501,7 +99501,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.27793",
@@ -100010,7 +100010,7 @@
       },
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.00739",
@@ -100094,7 +100094,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.35474",
@@ -100394,7 +100394,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
@@ -101602,7 +101602,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
@@ -102341,7 +102341,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis",
@@ -102483,7 +102483,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.22175",
@@ -102774,7 +102774,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.producthunt.com/products/crew-tower",
@@ -103045,7 +103045,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.27517",
@@ -104293,7 +104293,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06715",
@@ -104582,7 +104582,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06368",
@@ -104725,18 +104725,18 @@
       "source_summary_kind": "source_excerpt",
       "key": "f145c4e04801436c3601befa",
       "context_kind": "article_text",
-      "title_zh": "Out of artificial paradises",
-      "summary_zh": "本文围绕“Out of artificial paradises”所指向的数学问题展开；当前摘要/摘录提供作者对问题及分析方向的说明，结论属于作者报告，未作独立核验。阅读时应重点检查假设、证明范围及其与已有结果的关系。",
-      "recommend_reason_zh": "可快速把握数学主题与材料边界；进一步价值取决于原文中的假设、证明和可复现细节。",
-      "pragmatic_score": 65,
+      "title_zh": "走出人工智能的理想国",
+      "summary_zh": "Caltech 数学教授 Antoine Song 讨论 AI 可能机制化部分数学创造后，学术界如何重新理解创造力、署名与研究价值。他主张未来评价或需更重视研究计划的意义、理解深度和责任，并提醒 AI 推荐系统可能塑造研究注意力；这是作者观点，不是对 AI 能力的实验结论。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 76,
       "pragmatic_review": "适合先看摘要与主命题，确认假设后再深入。",
       "cynic_score": 60,
       "cynic_review": "当前材料不是独立验证，需核对原文依据与限制。",
-      "paper_score": 60,
+      "paper_score": 74,
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.31451",
@@ -106911,7 +106911,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.31790",
@@ -107474,7 +107474,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2612.06610",
@@ -108343,7 +108343,7 @@
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://www.npmjs.com/package/claude-cup",
@@ -110330,7 +110330,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2611.41403",
@@ -110757,7 +110757,7 @@
       "paper_review": "结论应以原文定理、假设和证明为准；本摘要未独立检查证明。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.323289+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.33205",
@@ -110858,17 +110858,17 @@
       "key": "ff5fc28d06cdb5d5bc63b58c",
       "context_kind": "article_text",
       "title_zh": "GitHub 对 2026 年 5 月安全事件的最新调查",
-      "summary_zh": "GitHub 完成对 2026 年 5 月内部数据外泄事件的复核：攻击者经恶意 Nx Console 扩展窃取员工 CLI 凭据，复制约 4,300 个内部仓库并读取部分工作流密钥。GitHub 称未发现客户企业或仓库数据被访问；使用过受影响扩展版本的开发者应按公告核查凭据。",
-      "recommend_reason_zh": "有助于了解近期 AI 研究、产品或治理动向；须区分发布方陈述、媒体转述与独立证据。",
-      "pragmatic_score": 65,
+      "summary_zh": "GitHub 复核称攻击者通过恶意 Nx Console 扩展窃取员工 CLI OAuth 凭据，复制约 4,300 个内部仓库并在 11 个仓库运行工作流读取可用密钥；GitHub 称未发现客户仓库或企业数据受影响。若安装过 v18.95.0，应依公告核查并轮换凭据；这是公司调查结论。",
+      "recommend_reason_zh": "该条目提供明确的问题、结论或验证边界，适合据此追读原文并核对关键假设。",
+      "pragmatic_score": 91,
       "pragmatic_review": "可将更新放入相应工作流评估，并核对原文适用范围。",
       "cynic_score": 60,
       "cynic_review": "部分信息来自发布方或媒体，效果与适用范围仍需核验。",
-      "paper_score": 60,
+      "paper_score": 89,
       "paper_review": "仅依据当前来源材料概括，未进行独立复现或审计。",
       "provider": "codex-native",
       "model": "gpt-6-luna",
-      "generated_at": "2026-12-11T01:14:18.321785+00:00"
+      "generated_at": "2026-12-11T01:16:52.434071+00:00"
     },
     {
       "url": "https://arxiv.org/abs/2610.27676",
