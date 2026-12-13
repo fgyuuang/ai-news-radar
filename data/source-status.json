@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T14:01:43.822939Z",
+  "generated_at": "2026-12-13T14:31:44.723660Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 261,
-      "duration_ms": 9959,
+      "item_count": 95,
+      "duration_ms": 149538,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Curated Media",
       "ok": true,
       "item_count": 31,
-      "duration_ms": 14459,
+      "duration_ms": 104473,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 552,
+      "duration_ms": 3633,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 29,
-      "duration_ms": 512,
+      "duration_ms": 2554,
       "error": null
     },
     {
@@ -38,23 +38,23 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 2085,
+      "duration_ms": 8841,
       "error": null
     },
     {
       "site_id": "buzzing",
       "site_name": "Buzzing",
-      "ok": true,
-      "item_count": 50,
-      "duration_ms": 1149,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 43957,
+      "error": "HTTPSConnectionPool(host='www.buzzing.cc', port=443): Read timed out."
     },
     {
       "site_id": "iris",
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181819,
+      "duration_ms": 126460,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -62,15 +62,15 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 25114,
+      "duration_ms": 25421,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 71,
-      "duration_ms": 1416,
+      "item_count": 70,
+      "duration_ms": 1466,
       "error": null
     },
     {
@@ -78,23 +78,23 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 2,
-      "duration_ms": 129253,
+      "duration_ms": 67050,
       "error": null
     },
     {
       "site_id": "aihubtoday",
       "site_name": "AI HubToday",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 43219,
-      "error": "HTTPSConnectionPool(host='hex2077.dev', port=443): Read timed out."
+      "ok": true,
+      "item_count": 45,
+      "duration_ms": 20648,
+      "error": null
     },
     {
       "site_id": "aibase",
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 502,
+      "duration_ms": 508,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "AI HOT",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 196,
+      "duration_ms": 207,
       "error": "567 Server Error: Unknown Status for url: https://aihot.news/api/public/items?mode=selected&take=100"
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 122,
-      "duration_ms": 49527,
+      "duration_ms": 39840,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 3109,
+      "duration_ms": 5528,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 6854,
+      "duration_ms": 2784,
       "error": null
     },
     {
@@ -134,45 +134,46 @@
       "site_name": "WaytoAGI",
       "ok": true,
       "item_count": 6,
-      "duration_ms": 3489,
+      "duration_ms": 3528,
       "error": null
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "ok": true,
-      "partial_failures": 2,
-      "item_count": 2626,
-      "duration_ms": 72291,
-      "error": "2 feeds failed",
+      "partial_failures": 3,
+      "item_count": 1167,
+      "duration_ms": 72477,
+      "error": "3 feeds failed",
       "feed_count": 10,
       "effective_feed_count": 10,
-      "ok_feed_count": 8,
-      "failed_feed_count": 2,
+      "ok_feed_count": 7,
+      "failed_feed_count": 3,
       "skipped_feed_count": 0,
       "replaced_feed_count": 0
     }
   ],
   "successful_sites": 15,
   "failed_sites": [
+    "buzzing",
     "iris",
-    "aihubtoday",
     "aihot"
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3695,
+  "fetched_raw_items": 2064,
   "items_before_topic_filter": 731,
-  "items_in_24h": 136,
+  "items_in_24h": 135,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
     "feed_total": 10,
     "effective_feed_total": 10,
-    "ok_feeds": 8,
+    "ok_feeds": 7,
     "failed_feeds": [
       "https://news.microsoft.com/source/topics/ai/feed/",
-      "https://developer.nvidia.com/blog/category/generative-ai/feed/"
+      "https://developer.nvidia.com/blog/category/generative-ai/feed/",
+      "https://openai.com/news/rss.xml"
     ],
     "zero_item_feeds": [],
     "skipped_feeds": [],
@@ -186,7 +187,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 8987,
+        "duration_ms": 4149,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -201,7 +202,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 4433,
+        "duration_ms": 4436,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -216,7 +217,7 @@
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
         "item_count": 937,
-        "duration_ms": 3616,
+        "duration_ms": 8307,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -231,7 +232,7 @@
         "effective_feed_url": "https://www.infoq.cn/feed",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 271,
+        "duration_ms": 245,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -246,7 +247,7 @@
         "effective_feed_url": "https://news.microsoft.com/source/topics/ai/feed/",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 2809,
+        "duration_ms": 848,
         "error": "403 Client Error: Forbidden for url: https://news.microsoft.com/source/topics/ai/feed/",
         "skipped": false,
         "skip_reason": null,
@@ -261,7 +262,7 @@
         "effective_feed_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 18398,
+        "duration_ms": 14120,
         "error": "HTTPSConnectionPool(host='developer.nvidia.com', port=443): Read timed out.",
         "skipped": false,
         "skip_reason": null,
@@ -274,10 +275,10 @@
         "feed_title": "OpenAI News",
         "feed_url": "https://openai.com/news/rss.xml",
         "effective_feed_url": "https://openai.com/news/rss.xml",
-        "ok": true,
-        "item_count": 1459,
-        "duration_ms": 17323,
-        "error": null,
+        "ok": false,
+        "item_count": 0,
+        "duration_ms": 21767,
+        "error": "HTTPSConnectionPool(host='openai.com', port=443): Read timed out.",
         "skipped": false,
         "skip_reason": null,
         "replaced": false,
@@ -291,7 +292,7 @@
         "effective_feed_url": "https://simonwillison.net/atom/everything/",
         "ok": true,
         "item_count": 30,
-        "duration_ms": 10253,
+        "duration_ms": 2392,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -306,7 +307,7 @@
         "effective_feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 3624,
+        "duration_ms": 2945,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -321,7 +322,7 @@
         "effective_feed_url": "https://baoyu.io/feed.xml",
         "ok": true,
         "item_count": 50,
-        "duration_ms": 2577,
+        "duration_ms": 13268,
         "error": null,
         "skipped": false,
         "skip_reason": null,
