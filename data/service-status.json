@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:01:42.496717Z",
+  "generated_at": "2026-12-14T14:31:42.166768Z",
   "ok": true,
   "active_count": 1,
   "providers": [
@@ -18,11 +18,11 @@
       "provider": "OpenAI",
       "title": "Elevated error rates in ChatGPT, Codex",
       "title_zh": "Elevated error rates in ChatGPT, Codex",
-      "status": "monitoring",
+      "status": "identified",
       "impact": "minor",
       "started_at": "2026-12-13T21:43:07Z",
-      "updated_at": "2026-12-13T21:56:13Z",
-      "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "updated_at": "2026-12-14T14:21:27Z",
+      "message": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
     }
