@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:01:43.562443Z",
+  "generated_at": "2026-12-15T10:31:42.518260Z",
   "ok": true,
   "active_count": 2,
   "providers": [
@@ -18,11 +18,11 @@
       "provider": "OpenAI",
       "title": "Elevated errors with Responses API background mode",
       "title_zh": "Elevated errors with Responses API background mode",
-      "status": "investigating",
+      "status": "identified",
       "impact": "minor",
       "started_at": "2026-12-15T09:46:00Z",
-      "updated_at": "2026-12-15T09:49:00Z",
-      "message": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
+      "updated_at": "2026-12-15T10:22:53Z",
+      "message": "We’re continuing to work on the mitigation. Thank you for your patience.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
     },
