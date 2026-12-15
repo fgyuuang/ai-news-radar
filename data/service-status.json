@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T01:38:37.402950Z",
+  "generated_at": "2026-12-15T01:45:04.187905Z",
   "ok": true,
-  "active_count": 2,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 2
+      "active_count": 1
     }
   ],
   "incidents": [
@@ -25,19 +25,6 @@
       "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
-    },
-    {
-      "id": "01M9VJT5YX934SDTK57YZT3N62",
-      "provider": "OpenAI",
-      "title": "Elevated error rates across ChatGPT, Codex",
-      "title_zh": "Elevated error rates across ChatGPT, Codex",
-      "status": "monitoring",
-      "impact": "minor",
-      "started_at": "2026-12-15T00:49:33Z",
-      "updated_at": "2026-12-15T00:57:43Z",
-      "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62"
     }
   ]
 }
