@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T04:36:10.895860+00:00",
+  "generated_at": "2026-12-15T05:06:07.287586+00:00",
   "window_hours": 168,
   "archive_days": 90,
   "ranking_policy": "Source priority plus recency; curated view balances topics and caps each source. Not popularity or proof verification.",
-  "recent_count": 503,
+  "recent_count": 463,
   "sources": [
     {
       "id": "terrytao",
       "name": "Terence Tao — What’s New",
       "url": "https://terrytao.wordpress.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
@@ -19,7 +19,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-13T22:07:23+00:00",
       "note": null,
-      "duration_ms": 641,
+      "duration_ms": 738,
       "recent_count": 2
     },
     {
@@ -27,7 +27,7 @@
       "name": "Proofs and Prompts",
       "url": "https://proofsandprompts.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -36,7 +36,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-14T15:00:00+00:00",
       "note": null,
-      "duration_ms": 395,
+      "duration_ms": 329,
       "recent_count": 14
     },
     {
@@ -44,7 +44,7 @@
       "name": "VibeMathed",
       "url": "https://vibemathed.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -53,7 +53,7 @@
       "item_count": 30,
       "latest_published_at": "2026-12-13T12:00:00+00:00",
       "note": null,
-      "duration_ms": 579,
+      "duration_ms": 409,
       "recent_count": 18
     },
     {
@@ -61,7 +61,7 @@
       "name": "Gowers’s Weblog",
       "url": "https://gowers.wordpress.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
@@ -70,7 +70,7 @@
       "item_count": 25,
       "latest_published_at": "2026-10-16T10:29:30+00:00",
       "note": null,
-      "duration_ms": 1238,
+      "duration_ms": 1076,
       "recent_count": 0
     },
     {
@@ -78,7 +78,7 @@
       "name": "Xena Project",
       "url": "https://xenaproject.wordpress.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "formal"
       ],
@@ -87,7 +87,7 @@
       "item_count": 10,
       "latest_published_at": "2026-11-21T17:16:37+00:00",
       "note": null,
-      "duration_ms": 879,
+      "duration_ms": 646,
       "recent_count": 0
     },
     {
@@ -95,7 +95,7 @@
       "name": "MathArena",
       "url": "https://matharena.ai/blogs",
       "method": "matharena",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -103,168 +103,168 @@
       "ok": false,
       "item_count": 0,
       "error": "ValueError",
-      "duration_ms": 1301,
+      "duration_ms": 1141,
       "recent_count": 0
     },
     {
       "id": "arxiv-math-nt",
       "name": "arXiv · 数论",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 399,
+      "duration_ms": 875,
       "recent_count": 56
     },
     {
       "id": "arxiv-math-co",
       "name": "arXiv · 组合数学",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 813,
+      "duration_ms": 851,
       "recent_count": 56
     },
     {
       "id": "arxiv-math-ag",
       "name": "arXiv · 代数几何",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 794,
-      "recent_count": 56
+      "duration_ms": 911,
+      "recent_count": 54
     },
     {
       "id": "arxiv-math-pr",
       "name": "arXiv · 概率",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 694,
+      "duration_ms": 941,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-na",
       "name": "arXiv · 数值分析",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 661,
+      "duration_ms": 682,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-lo",
       "name": "arXiv · 数理逻辑",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 330,
-      "recent_count": 42
+      "duration_ms": 730,
+      "recent_count": 35
     },
     {
       "id": "arxiv-cs-ai",
       "name": "arXiv · AI for Math · cs.AI",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "item_count": 1,
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 1730,
-      "recent_count": 54
+      "duration_ms": 853,
+      "recent_count": 39
     },
     {
       "id": "arxiv-cs-lg",
       "name": "arXiv · AI for Math · cs.LG",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
-      "note": null,
-      "duration_ms": 1304,
-      "recent_count": 35
+      "item_count": 0,
+      "latest_published_at": null,
+      "note": "no_matching_updates",
+      "duration_ms": 672,
+      "recent_count": 27
     },
     {
       "id": "arxiv-cs-cl",
       "name": "arXiv · AI for Math · cs.CL",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 8,
-      "latest_published_at": "2026-12-14T05:00:00+00:00",
+      "item_count": 1,
+      "latest_published_at": "2026-12-14T00:00:00+00:00",
       "note": null,
-      "duration_ms": 2309,
-      "recent_count": 38
+      "duration_ms": 617,
+      "recent_count": 30
     },
     {
       "id": "quanta-math",
       "name": "Quanta · Mathematics",
       "url": "https://www.quantamagazine.org/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
@@ -273,7 +273,7 @@
       "item_count": 5,
       "latest_published_at": "2026-12-11T16:15:03+00:00",
       "note": null,
-      "duration_ms": 291,
+      "duration_ms": 271,
       "recent_count": 2
     },
     {
@@ -281,7 +281,7 @@
       "name": "Gil Kalai · Combinatorics and more",
       "url": "https://gilkalai.wordpress.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "frontier"
       ],
@@ -290,7 +290,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-09T16:39:51+00:00",
       "note": null,
-      "duration_ms": 727,
+      "duration_ms": 749,
       "recent_count": 1
     },
     {
@@ -298,7 +298,7 @@
       "name": "Google DeepMind · 数学研究",
       "url": "https://deepmind.google/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -307,7 +307,7 @@
       "item_count": 4,
       "latest_published_at": "2026-11-23T16:59:40+00:00",
       "note": null,
-      "duration_ms": 1623,
+      "duration_ms": 510,
       "recent_count": 0
     },
     {
@@ -315,7 +315,7 @@
       "name": "Google Research · 数学研究",
       "url": "https://research.google/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -324,7 +324,7 @@
       "item_count": 0,
       "latest_published_at": null,
       "note": "no_matching_updates",
-      "duration_ms": 1337,
+      "duration_ms": 988,
       "recent_count": 0
     },
     {
@@ -332,7 +332,7 @@
       "name": "Microsoft Research · 数学与证明",
       "url": "https://www.microsoft.com/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "ai_math"
       ],
@@ -341,7 +341,7 @@
       "item_count": 2,
       "latest_published_at": "2026-11-12T21:31:57+00:00",
       "note": null,
-      "duration_ms": 2389,
+      "duration_ms": 2337,
       "recent_count": 0
     },
     {
@@ -349,7 +349,7 @@
       "name": "Lean 4 · Releases",
       "url": "https://github.com/leanprover/lean4/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "formal",
         "tools"
@@ -359,7 +359,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-14T21:29:22+00:00",
       "note": null,
-      "duration_ms": 717,
+      "duration_ms": 692,
       "recent_count": 1
     },
     {
@@ -367,7 +367,7 @@
       "name": "LeanDojo · Releases",
       "url": "https://github.com/lean-dojo/LeanDojo/",
       "method": "rss",
-      "checked_at": "2026-12-15T04:36:10.895860+00:00",
+      "checked_at": "2026-12-15T05:06:07.287586+00:00",
       "topics": [
         "formal",
         "tools",
@@ -378,7 +378,7 @@
       "item_count": 10,
       "latest_published_at": "2025-06-13T16:25:33+00:00",
       "note": null,
-      "duration_ms": 927,
+      "duration_ms": 991,
       "recent_count": 0
     }
   ],
@@ -408,7 +408,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T12:06:11.378987+00:00",
-      "discovery_score": 101.2,
+      "discovery_score": 101.1,
       "title_zh": "v4.37.0",
       "excerpt_zh": "没有内容。"
     },
@@ -1110,64 +1110,6 @@
       "excerpt_zh": "令 $X$ 为特征零的代数闭域 $k$ 上的平滑射影簇。给定 $X$ 上的李代数体 $(V,\\phi)$，我们定义 $X$ 上抛物线向量丛上的（拟）抛物线 $(V,\\phi)$ 连接的概念，概括了当 $X$ 是曲线时的早期定义。使用李代数体 $(V,\\phi)$，我们在 $X$ 上的抛物线向量丛 $E_*$ 上构造 Atiyah 序列的类似物，并将其分裂与 $E_*$ 上的（拟）抛物线 $(V,\\phi)$-连接的存在性联系起来。我们还给出了当 $\\dim X\\ge 3$ 时 $E_*$ 上存在抛物线 $(V,\\phi)$ 连接的充分条件。"
     },
     {
-      "id": "801d59e86191207a411f",
-      "source_id": "arxiv-math-ag",
-      "source": "arXiv · 代数几何",
-      "title": "Lie formality of matrix algebras detects associative formality",
-      "url": "https://arxiv.org/abs/2612.18805",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We prove that a differential graded associative algebra $A$ over a field of characteristic $0$ is associatively formal if and only if the differential graded Lie algebra of $n\\times n$ matrices with coefficients in $A$ is DG-Lie formal for infinitely many values of $n$. We deduce that, for a coherent sheaf $\\mathcal{F}$ on an algebraic scheme over a field of characteristic 0, the algebra of derived endomorphisms $\\operatorname{REnd}(\\mathcal{F})$ is associatively formal if and only if $\\operatorname{REnd}(\\mathcal{F}^{\\oplus n})$ is DG-Lie formal for infinitely many values of $n$. Together the main result of \\cite{BMM2}, this gives a proof of the associative formality of $\\operatorname{REnd}(\\mathcal{F})$ for every polystable coherent sheaf $\\mathcal{F}$ on a smooth complex projective surface of Kodaira dimension $0$.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Marco Manetti",
-      "source_refs": [
-        {
-          "id": "arxiv-math-ag",
-          "name": "arXiv · 代数几何"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "矩阵代数的李形式检测关联形式",
-      "excerpt_zh": "我们证明，特征域 $0$ 上的微分分级关联代数 $A$ 是关联形式的，当且仅当系数在 $A$ 中的 $n\\times n$ 矩阵的微分分级李代数对于无限多个 $n$ 值来说是 DG-Lie 形式。我们推断，对于特征为 0 的代数格式上的相干层 $\\mathcal{F}$，导出的自同态代数 $\\operatorname{REnd}(\\mathcal{F})$ 是结合形式的，当且仅当 $\\operatorname{REnd}(\\mathcal{F}^{\\oplus n})$ 对于无穷多个值是 DG-Lie 形式$n$。结合 \\cite{BMM2} 的主要结果，这给出了 $\\operatorname{REnd}(\\mathcal{F})$ 对于每个多稳态相干束 $\\mathcal{F}$ 在 Kodaira 维度 $0$ 的光滑复投影表面上的关联形式的证明。"
-    },
-    {
-      "id": "3d46d0aaea730b0e1db0",
-      "source_id": "arxiv-math-ag",
-      "source": "arXiv · 代数几何",
-      "title": "A nonnegative formula for Schubert structure constants",
-      "url": "https://arxiv.org/abs/2612.18835",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We give a combinatorially nonnegative algorithm for Schubert structure constants. Surprisingly this algorithm appears, essentially unmodified, in Kostant's original paper on the subject. Using linear-algebraic techniques we verify that the formula agrees with the formula computed via products of Schubert polynomials and divided differences.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Hunter Spink, Vasu Tewari",
-      "source_refs": [
-        {
-          "id": "arxiv-math-ag",
-          "name": "arXiv · 代数几何"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "舒伯特结构常数的非负公式",
-      "excerpt_zh": "我们给出了舒伯特结构常数的组合非负算法。令人惊讶的是，这个算法基本上未经修改地出现在 Kostant 关于该主题的原始论文中。使用线性代数技术，我们验证该公式与通过舒伯特多项式和除差的乘积计算的公式一致。"
-    },
-    {
       "id": "336b95c725706cd1ae41",
       "source_id": "arxiv-math-pr",
       "source": "arXiv · 概率",
@@ -1632,122 +1574,6 @@
       "excerpt_zh": "我们为多边形和多面体网格上的稳定不可压缩纳维-斯托克斯方程开发了一种一致的无稳定性虚拟元素方法。对于$k\\geq2$，局部速度空间不需要二维增强，仅需要三维部分面增强。根据该空间的自由度，我们使用每个元素的单纯细分以及标准 $H^1$ 投影和修改的多项式投影来构造连续分段多项式插值。修改后的投影仅使用 $H^1$ 投影和 $k-2$ 级的可用矩，因此不需要进一步增强。插值保留最多 $k$ 次的多项式，并且一致等价于 $L^2$-范数和 $H^1$-半范数中的虚拟元素函数。我们在速度插值上评估粘性和斜对称对流形式，而不可压缩性约束确保虚拟速度完全无散度。在小数据条件下，对于足够规则的精确解，我们获得了 $k$ 量级的速度误差估计"
     },
     {
-      "id": "ce2453e4b8243163d807",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "Pseudofiniteness of Uncountably Categorical Unbounded Unars",
-      "url": "https://arxiv.org/abs/2612.18705",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We investigate the pseudofiniteness of complete uncountably categorical theories of unbounded unars. Particular attention is paid to the structure of the homogeneous component, the arrangement of its $\\theta$-points, and the distribution of infinite trajectories in the prime model. The main result gives a necessary and sufficient criterion for pseudofiniteness. Namely, we prove that a theory $T$ is pseudofinite if and only if the $\\theta$-points of the homogeneous component form a $\\mathbb{Z}$-chain and, in the prime model of $T$, the number of semichains is equal to the number of antichains.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "A. A. Nuraly, E. R. Baissalov, N. D. Markhabatov",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "不可数分类无界Unars的伪有限性",
-      "excerpt_zh": "我们研究无界 unar 的完全不可数范畴理论的伪有限性。特别关注素数模型中齐次分量的结构、$\\theta$点的排列以及无限轨迹的分布。主要结果给出了伪有限性的充分必要准则。也就是说，我们证明理论 $T$ 是伪有限的，当且仅当齐次分量的 $\\theta$ 点形成 $\\mathbb{Z}$ 链，并且在 $T$ 的素数模型中，半链的数量等于反链的数量。"
-    },
-    {
-      "id": "940425d0c4bfc4bb0489",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "On Some Pseudofinite Abelian Groups",
-      "url": "https://arxiv.org/abs/2612.18823",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We study two types of pseudofinite abelian groups constructed by using direct sum and direct product. Their Szmielew invariants are calculated, and their elementary equivalence is demonstrated using these invariants. Their structural properties, including elementary embeddability, are examined.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Zhebey G. Fazyl, Yerzhan R. Baisalov, Nurlan D. Markhabatov",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "关于一些伪有限阿贝尔群",
-      "excerpt_zh": "我们研究了使用直和和直积构造的两种类型的伪有限阿贝尔群。计算它们的 Szmielew 不变量，并使用这些不变量证明它们的基本等价性。检查它们的结构特性，包括基本嵌入性。"
-    },
-    {
-      "id": "389913fd7bc535ecaad9",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "Some sequent calculi for the logic of demodalised analytic implication",
-      "url": "https://arxiv.org/abs/2612.18887",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "In this article, we present three sequent calculi for the logic of demodalised analytic implication (DAI), introduced in [Dunn, 1972] and [Epstein, 1987, 1990]. For each calculus, we investigate cut admissibility and establish its soundness and completeness with respect to one of the semantics proposed in [Epstein, 1987, 1990]. Furthermore, using the second of these calculi, we prove the decidability of DAI. The first two calculi are formulated in languages that extend the standard language of DAI with auxiliary expressions, allowing certain components of semantics to be represented syntactically. These calculi correspond to two tableau-based approaches to DAI proposed in [Carnielli, 1987] (cf. [Jarmu\\.zek and Mateusz Klonowski, 2021]) and [Jarmu\\.zek and Mateusz Klonowski, 2022b], respectively. The third calculus, by contrast, is purely syntactic, being formulated entirely in the language of DAI, and is related to the natural deduction-style proof system presented in [Klonowski, 2026a] (cf. [Klonowski, 2026a]). Each of the three calculi plays a distinct role in our study. The first provides a natural starting point for the study of s",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Mateusz Klonowski, Nicol\\`o Zamperlin",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "去模态分析蕴涵逻辑的一些后续演算",
-      "excerpt_zh": "在本文中，我们提出了[Dunn，1972]和[Epstein，1987，1990]中介绍的去模态分析蕴涵（DAI）逻辑的三个连续演算。对于每一种演算，我们都会研究截断可接受性并确定其相对于 [Epstein，1987，1990] 中提出的语义之一的健全性和完整性。此外，使用第二个演算，我们证明了 DAI 的可判定性。前两个演算是用辅助表达式扩展 DAI 标准语言的语言来表述的，允许语义的某些组成部分在语法上表示。这些计算分别对应于 [Carnielli, 1987]（参见 [Jarmu\\.zek 和 Mateusz Klonowski, 2021]）和 [Jarmu\\.zek 和 Mateusz Klonowski, 2022b] 中提出的两种基于表格的 DAI 方法。相比之下，第三种演算是纯粹的句法计算，完全用 DAI 语言表述，并且与 [Klonowski, 2026a] 中提出的自然演绎式证明系统相关（参见 [Klonowski, 2026a]）。这三种演算中的每一种都在我们的研究中发挥着独特的作用。第一个为s的研究提供了一个自然的起点"
-    },
-    {
-      "id": "063d1bfd813559dd0afe",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "Path logics and the 0-1 law I",
-      "url": "https://arxiv.org/abs/2612.18901",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We study extensions of first-order logic by a path quantifier $Q^{\\mathrm{pth}}_k$. Two formulas specify the steps of a walk on $k$-tuples, with the first taking priority whenever it allows a step. The quantifier says that there is a unique shortest admissible walk between the given endpoints. On finite structures, every $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-formula is equivalent to a formula of least fixed-point logic. We also compare $Q^{\\mathrm{pth}}_k$ with two related quantifiers, one using overlapping tuples and the other comparing path lengths. For every fixed $p\\in(0,1)$, the random graphs $G_{n,p}$ satisfy the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_1)$. For sparse graphs $G_{n,p_n}$ with $p_n\\asymp n^{-\\alpha}$ and quadratic irrational $\\alpha\\in(0,1)$, we construct a sentence of $\\mathbb{L}(Q^{\\mathrm{pth}}_2)$ whose probability has limit inferior $0$ and limit superior $1$. This includes the type (A) model $G_{n,n^{-\\alpha}}$. The type (B) model has two independent directed edge relations with probabilities $n^{-(1+\\alpha_1)}$ and $n^{-(1-\\alpha_2)}$, where $0<\\alpha_1<\\alpha_2<1/4$ and $1,\\alpha_1,\\alpha_2$ are linearly i",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Mohammad Golshani, Mostafa Mirabi, Saharon Shelah",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "路径逻辑和0-1定律I",
-      "excerpt_zh": "我们通过路径量词 $Q^{\\mathrm{pth}}_k$ 研究一阶逻辑的扩展。两个公式指定在 $k$ 元组上行走的步骤，只要第一个公式允许步骤，则第一个公式优先。量词表示给定端点之间存在唯一的最短允许行走。在有限结构上，每个$\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-公式等价于最小定点逻辑公式。我们还将 $Q^{\\mathrm{pth}}_k$ 与两个相关量词进行比较，一个使用重叠元组，另一个比较路径长度。对于每个固定的$p\\in(0,1)$，随机图$G_{n,p}$满足$\\mathbb{L}(Q^{\\mathrm{pth}}_1)$的$0$-$1$定律。对于具有$p_n\\asymp n^{-\\alpha}$和二次无理数$\\alpha\\in(0,1)$的稀疏图$G_{n,p_n}$，我们构造一个句子$\\mathbb{L}(Q^{\\mathrm{pth}}_2)$，其概率具有下限$0$和上限$1$。这包括类型 (A) 模型 $G_{n,n^{-\\alpha}}$。 (B) 型模型具有两个独立的有向边关系，概率为 $n^{-(1+\\alpha_1)}$ 和 $n^{-(1-\\alpha_2)}$，其中 $0<\\alpha_1<\\alpha_2<1/4$ 和 $1,\\alpha_1,\\alpha_2$ 是线性 i"
-    },
-    {
       "id": "a75db7c8f03be3763788",
       "source_id": "arxiv-math-lo",
       "source": "arXiv · 数理逻辑",
@@ -1776,94 +1602,6 @@
       "discovery_score": 89.5,
       "title_zh": "欧几里得圆：公理缺失的案例",
       "excerpt_zh": "2024 年，欧几里得的 Book~I 补充了 19 世纪提出的连续性公理，成功地通过计算机检查了正确性。令人惊讶的是，2024 年，Euclid Book~I 有一个模型，其中“圆”是球体，而线仍然是线。然后在 2025 年，第二个惊喜是这个模型在 Book~III 中失败了，其中欧几里得的圆理论必须是二维的。为了使 Book~III 达到现代的严格标准，我们必须添加一个维度公理。似乎符合欧几里得风格的是：圆内切四边形的对角线必须相交。我们证明这足以证明十九世纪引入的所有基本二维原理。我们已经用相同的公理系统完成了整个Book~III和Book~IV的形式化。"
-    },
-    {
-      "id": "cd23590cc6f6f8554232",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "A polynomial bound on Shelah 2-rank",
-      "url": "https://arxiv.org/abs/2612.17912",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "We prove Littlestone dimension (i.e. the Shelah 2-rank) is bounded polynomially by threshold dimension (i.e. the maximum length of an order property). Specifically, if a bipartite graph $G$ has threshold dimension less than $k$, then its Littlestone dimension is at most $O(k^6)$. Put another way, if $G$ is $k$-stable then the Shelah 2-rank is at most $O(k^6)$. This improves on the previously known bound of $O(2^k)$, published by Hodges in 1981.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "C. Terry",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "Shelah 2 阶上界的多项式",
-      "excerpt_zh": "我们证明 Littlestone 维度（即 Shelah 2 阶）以多项式方式受阈值维度（即顺序属性的最大长度）限制。具体来说，如果二部图 $G$ 的阈值维度小于 $k$，则其 Littlestone 维度至多为 $O(k^6)$。换句话说，如果 $G$ 是 $k$ 稳定的，那么 Shelah 2 阶最多是 $O(k^6)$。这改进了 Hodges 于 1981 年发布的先前已知的 $O(2^k)$ 界限。"
-    },
-    {
-      "id": "e47b9ab179933b41a4a4",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
-      "url": "https://arxiv.org/abs/2612.18575",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring non-collapse, modal extensions via Kripke semantics, and a comparison with alternative approaches such as Barroso-Nascimento's system $\\ECI$. Finally, we introduce a lightweight ecumenical proof assistant, supporting experimentation with mixed logical systems and connecting proof-theoretic foundations with practical automation.",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "formal",
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Elaine Pimentel, Carlos Olarte, Joaquim Waddington, Victor Barroso-Nascimento",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "从普世证明理论到自动化：向路易斯·卡洛斯·佩雷拉致敬",
-      "excerpt_zh": "本文开发了一种普世证明理论框架，将经典逻辑和直觉逻辑统一在一个系统内。在 Prawitz 2015 年开创性工作的基础上，我们巩固了十年来在自然演绎、序贯演算、纯调和系统、语义和 Glivenko 型结果方面的工作。一个关键的贡献是克劳斯未发表的作品的恢复和形式化，它通过区分建设性推理和非建设性推理来预见现代普世思想。我们提出了一个统一的库，包括 Prawitz 风格的系统、确保不崩溃的基于极性的演算、通过 Kripke 语义的模态扩展，以及与 Barroso-Nascimento 的系统 $\\ECI$ 等替代方法的比较。最后，我们引入了一个轻量级的通用证明助手，支持混合逻辑系统的实验并将证明理论基础与实际自动化连接起来。"
-    },
-    {
-      "id": "86cba795828ad4c8afa0",
-      "source_id": "arxiv-math-lo",
-      "source": "arXiv · 数理逻辑",
-      "title": "A counterexample to the ultrapower bicommutant conjecture",
-      "url": "https://arxiv.org/abs/2612.18868",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "Given a tracial von Neumann algebra $M$ and a nonprincipal ultrafilter $\\mathcal{U}$ on $\\mathbb{N}$, the ultrapower bicommutant of $M$ is defined to be $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$. The hyperfinite II$_1$ factor $R$ satisfies $B_{\\mathcal{U}}(R) = R$, and a question of Connes and Takesaki, popularized by Popa, asks whether the equality $B_{\\mathcal{U}}(M) = M$ forces $M$ to be amenable. We show that it does not. We construct a countable, residually finite, ICC group $\\Gamma$ containing the free group $\\mathbb{F}_2$ such that the nonamenable II$_1$ factor $L(\\Gamma)$ equals its own ultrapower bicommutant. We also use the dynamical characterization of the Haagerup property to show that every countable nonamenable group with the Haagerup property is a counterexample to a related conjecture of Popa about groups normalizing ultraproduct MASAs. On the other hand, we show that the answer is positive under a model-theoretic hypothesis: if $M$ is a separable II$_1$ factor with $B_{\\mathcal{U}}(M) = M$ that has the same three-quantifier theory as $R$ (for instance, if $M$ is elementarily equivalent t",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "frontier"
-      ],
-      "content_type": "paper",
-      "priority": 72,
-      "recency_basis": "announced",
-      "authors": "Hiroshi Ando, Isaac Goldbring",
-      "source_refs": [
-        {
-          "id": "arxiv-math-lo",
-          "name": "arXiv · 数理逻辑"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 89.5,
-      "title_zh": "超幂双通猜想的反例",
-      "excerpt_zh": "给定一个迹线冯·诺依曼代数 $M$ 和 $\\mathbb{N}$ 上的一个非主超滤器 $\\mathcal{U}$，$M$ 的超幂双交换子定义为 $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$。超有限 II$_1$ 因子 $R$ 满足 $B_{\\mathcal{U}}(R) = R$，Connes 和 Takesaki 提出的由 Popa 推广的问题询问等式 $B_{\\mathcal{U}}(M) = M$ 是否迫使 $M$ 服从。我们证明事实并非如此。我们构造一个可数、剩余有限的 ICC 群 $\\Gamma$，其中包含自由群 $\\mathbb{F}_2$，使得不可命名的 II$_1$ 因子 $L(\\Gamma)$ 等于其自己的超幂双交换子。我们还使用 Haagerup 性质的动态表征来表明，每个具有 Haagerup 性质的可数不可命名群都是 Popa 关于超积 MASA 群标准化的相关猜想的反例。另一方面，我们证明在模型理论假设下答案是肯定的：如果 $M$ 是一个可分离的 II$_1$ 因子，其中 $B_{\\mathcal{U}}(M) = M$ 具有与 $R$ 相同的三量词理论（例如，如果 $M$ 基本上等价于 t"
     },
     {
       "id": "24da5b9442e3033a6276",
@@ -2485,35 +2223,6 @@
       "excerpt_zh": "在固定的验证预算下，基于树的推测解码将分支宽度与路径深度进行交换，一旦验证到达叶子，就将目标模型限制为一个奖励令牌。使用中间代理预览草稿树可以确定一条有希望的路径，但修剪现有分支无法在其叶子之外添加令牌，而在一轮内重新起草则存在重复前缀缓存开销和代理错误导致级联拒绝的风险。为了应对这些挑战，我们引入了 PivotDraft，它在单遍 BF16 验证之前添加了共享缓存 FP8 预览和重新起草阶段。直接读取目标已确认的 BF16 KV 缓存，FP8 代理跟踪临时主干并预测树内或树外端点，并行块起草器将从该端点扩展延续子树。在贪婪解码和温度一采样下的 Qwen3-4B 和 Qwen3-8B 上的五个数据集（HumanEval、MBPP、GSM8K、MATH-500 和斯坦福 Alpaca）中，PivotDraft 将平均接受长度提高到 16.75-19.57 个令牌，与相同宽度的 BF16 参考完全等价于令牌级别，实现了 7.54-13.07 倍与 BF16 aut 相比，端到端加速"
     },
     {
-      "id": "93067589195d6b57f1ef",
-      "source_id": "arxiv-cs-cl",
-      "source": "arXiv · AI for Math · cs.CL",
-      "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
-      "url": "https://arxiv.org/abs/2612.18116",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_precision": "datetime",
-      "excerpt": "When a language model answers a question from official statistics, a wrong figure in the answer can mislead its reader. Proof-Carrying Numbers (PCN) addresses this by verifying each number shown against an authoritative record. However, a sentence can still give the wrong country or the wrong direction while every number in it is verified. In this paper, we propose Proof-Carrying Claims (PCC), which extends the guarantee from the number to the whole claim. In PCC, the model writes a claim frame, i.e., the shape of a sentence whose fact-bearing words are references to records or to declared relations over them, and a deterministic renderer writes those words. A frame is accepted when five mechanical checks pass, and a connector such as \"but\" is accepted only when the condition it asserts holds. Verification needs no model call and works on streamed answers. We prove that, under five explicit assumptions about a finite declared vocabulary, an accepted claim is faithful to the records it cites, asserts nothing else and leaves no field of those records unchecked, and we show that PCN is a special case. We implement PCC with adapters for t",
-      "summary_kind": "source_excerpt",
-      "domain": "mathematics",
-      "topics": [
-        "ai_math"
-      ],
-      "content_type": "paper",
-      "priority": 78,
-      "recency_basis": "announced",
-      "authors": "Aivin V. Solatorio, Rafael Macalaba",
-      "source_refs": [
-        {
-          "id": "arxiv-cs-cl",
-          "name": "arXiv · AI for Math · cs.CL"
-        }
-      ],
-      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 95.5,
-      "title_zh": "证明性声明：LLM 数据声明的声明级验证",
-      "excerpt_zh": "当语言模型回答官方统计数据的问题时，答案中的错误数字可能会误导读者。携带证明号码 (PCN) 通过根据权威记录验证显示的每个号码来解决此问题。然而，当句子中的每个数字都得到验证时，它仍然可能给出错误的国家或错误的方向。在本文中，我们提出了证明携带索赔（PCC），它将保证从数量扩展到整个索赔。在 PCC 中，模型编写一个声明框架，即一个句子的形状，其事实承载词是对记录或记录上声明的关系的引用，并且确定性渲染器编写这些词。当五项机械检查通过时，框架被接受，而诸如“但是”之类的连接器仅在其断言的条件成立时才被接受。验证不需要模型调用，并且适用于流式答案。我们证明，在关于有限声明词汇的五个明确假设下，接受的声明忠实于它引用的记录，不声明任何其他内容，并且对这些记录的任何字段都进行检查，并且我们证明 PCN 是一个特例。我们使用适配器来实现 PCC"
-    },
-    {
       "id": "7c9b8e274021cc80d680",
       "source_id": "arxiv-cs-cl",
       "source": "arXiv · AI for Math · cs.CL",
@@ -2571,6 +2280,1457 @@
       "discovery_score": 95.5,
       "title_zh": "ADMIT：文档 QA 代理的支持门控内存写入准入",
       "excerpt_zh": "在检查最终答案之前，文档 QA 代理可能会在以后的检索和合成中重复使用未经验证的中间答案。我们将基于证据的存储决策形式化为证据约束内存接纳（ECMA），并提出 ADMIT 将答案交付与自动重用分开。 ADMIT 检查每个建议的值是否出现在读者可见的文本中，并允许每次建议的写入最多重读一次。重读后未通过此检查的值将从可重用存储器中保留，而原始答案仍可作为暂定输出。在三种代表性代理设计中，ADMIT 将词汇污染从 13.67% 减少到零，并且在基于子串的指标下比具有相同零污染的拒绝回答策略高出 5.56 个百分点。在受控的下游 QA 测试中，基于证据的选择与持续存储相比平均得分提高了 3.50 pp，与随机保留相同数量的写入相比平均得分提高了 3.33 pp。在录取不变的情况下，在单独的测试中，源代码摘录和最初拒绝后的重试分别将基本 ADMIT 分数平均提高了 5.86 分和 1.11 分。规则在十八个国家之间传递"
+    },
+    {
+      "id": "801d59e86191207a411f",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Lie formality of matrix algebras detects associative formality",
+      "url": "https://arxiv.org/abs/2612.18805",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We prove that a differential graded associative algebra $A$ over a field of characteristic $0$ is associatively formal if and only if the differential graded Lie algebra of $n\\times n$ matrices with coefficients in $A$ is DG-Lie formal for infinitely many values of $n$. We deduce that, for a coherent sheaf $\\mathcal{F}$ on an algebraic scheme over a field of characteristic 0, the algebra of derived endomorphisms $\\operatorname{REnd}(\\mathcal{F})$ is associatively formal if and only if $\\operatorname{REnd}(\\mathcal{F}^{\\oplus n})$ is DG-Lie formal for infinitely many values of $n$. Together the main result of \\cite{BMM2}, this gives a proof of the associative formality of $\\operatorname{REnd}(\\mathcal{F})$ for every polystable coherent sheaf $\\mathcal{F}$ on a smooth complex projective surface of Kodaira dimension $0$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Marco Manetti",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "矩阵代数的李形式检测关联形式",
+      "excerpt_zh": "我们证明，特征域 $0$ 上的微分分级关联代数 $A$ 是关联形式的，当且仅当系数在 $A$ 中的 $n\\times n$ 矩阵的微分分级李代数对于无限多个 $n$ 值来说是 DG-Lie 形式。我们推断，对于特征为 0 的代数格式上的相干层 $\\mathcal{F}$，导出的自同态代数 $\\operatorname{REnd}(\\mathcal{F})$ 是结合形式的，当且仅当 $\\operatorname{REnd}(\\mathcal{F}^{\\oplus n})$ 对于无穷多个值是 DG-Lie 形式$n$。结合 \\cite{BMM2} 的主要结果，这给出了 $\\operatorname{REnd}(\\mathcal{F})$ 对于每个多稳态相干束 $\\mathcal{F}$ 在 Kodaira 维度 $0$ 的光滑复投影表面上的关联形式的证明。"
+    },
+    {
+      "id": "3d46d0aaea730b0e1db0",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "A nonnegative formula for Schubert structure constants",
+      "url": "https://arxiv.org/abs/2612.18835",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We give a combinatorially nonnegative algorithm for Schubert structure constants. Surprisingly this algorithm appears, essentially unmodified, in Kostant's original paper on the subject. Using linear-algebraic techniques we verify that the formula agrees with the formula computed via products of Schubert polynomials and divided differences.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Hunter Spink , Vasu Tewari",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "舒伯特结构常数的非负公式",
+      "excerpt_zh": "我们给出了舒伯特结构常数的组合非负算法。令人惊讶的是，这个算法基本上未经修改地出现在 Kostant 关于该主题的原始论文中。使用线性代数技术，我们验证该公式与通过舒伯特多项式和除差的乘积计算的公式一致。"
+    },
+    {
+      "id": "ce2453e4b8243163d807",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Pseudofiniteness of Uncountably Categorical Unbounded Unars",
+      "url": "https://arxiv.org/abs/2612.18705",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We investigate the pseudofiniteness of complete uncountably categorical theories of unbounded unars. Particular attention is paid to the structure of the homogeneous component, the arrangement of its $\\theta$-points, and the distribution of infinite trajectories in the prime model. The main result gives a necessary and sufficient criterion for pseudofiniteness. Namely, we prove that a theory $T$ is pseudofinite if and only if the $\\theta$-points of the homogeneous component form a $\\mathbb{Z}$-chain and, in the prime model of $T$, the number of semichains is equal to the number of antichains.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "A.A. Nuraly , E.R. Baissalov , N. D. Markhabatov",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "不可数分类无界Unars的伪有限性",
+      "excerpt_zh": "我们研究无界 unar 的完全不可数范畴理论的伪有限性。特别关注素数模型中齐次分量的结构、$\\theta$点的排列以及无限轨迹的分布。主要结果给出了伪有限性的充分必要准则。也就是说，我们证明理论 $T$ 是伪有限的，当且仅当齐次分量的 $\\theta$ 点形成 $\\mathbb{Z}$ 链，并且在 $T$ 的素数模型中，半链的数量等于反链的数量。"
+    },
+    {
+      "id": "940425d0c4bfc4bb0489",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "On Some Pseudofinite Abelian Groups",
+      "url": "https://arxiv.org/abs/2612.18823",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We study two types of pseudofinite abelian groups constructed by using direct sum and direct product. Their Szmielew invariants are calculated, and their elementary equivalence is demonstrated using these invariants. Their structural properties, including elementary embeddability, are examined.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Zhebey G. Fazyl , Yerzhan R. Baisalov , Nurlan D. Markhabatov",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "关于一些伪有限阿贝尔群",
+      "excerpt_zh": "我们研究了使用直和和直积构造的两种类型的伪有限阿贝尔群。计算它们的 Szmielew 不变量，并使用这些不变量证明它们的基本等价性。检查它们的结构特性，包括基本嵌入性。"
+    },
+    {
+      "id": "389913fd7bc535ecaad9",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Some sequent calculi for the logic of demodalised analytic implication",
+      "url": "https://arxiv.org/abs/2612.18887",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "In this article, we present three sequent calculi for the logic of demodalised analytic implication (DAI), introduced in [Dunn, 1972] and [Epstein, 1987, 1990]. For each calculus, we investigate cut admissibility and establish its soundness and completeness with respect to one of the semantics proposed in [Epstein, 1987, 1990]. Furthermore, using the second of these calculi, we prove the decidability of DAI. The first two calculi are formulated in languages that extend the standard language of DAI with auxiliary expressions, allowing certain components of semantics to be represented syntactically. These calculi correspond to two tableau-based approaches to DAI proposed in [Carnielli, 1987] (cf. [Jarmu\\.zek and Mateusz Klonowski, 2021]) and [Jarmu\\.zek and Mateusz Klonowski, 2022b], respectively. The third calculus, by contrast, is purely syntactic, being formulated entirely in the language of DAI, and is related to the natural deduction-style proof system presented in [Klonowski, 2026a] (cf. [Klonowski, 2026a]). Each of the three calculi plays a distinct role in our study. The first provides a natural starting point for the study of s",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mateusz Klonowski , Nicolò Zamperlin",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "去模态分析蕴涵逻辑的一些后续演算",
+      "excerpt_zh": "在本文中，我们提出了[Dunn，1972]和[Epstein，1987，1990]中介绍的去模态分析蕴涵（DAI）逻辑的三个连续演算。对于每一种演算，我们都会研究截断可接受性并确定其相对于 [Epstein，1987，1990] 中提出的语义之一的健全性和完整性。此外，使用第二个演算，我们证明了 DAI 的可判定性。前两个演算是用辅助表达式扩展 DAI 标准语言的语言来表述的，允许语义的某些组成部分在语法上表示。这些计算分别对应于 [Carnielli, 1987]（参见 [Jarmu\\.zek 和 Mateusz Klonowski, 2021]）和 [Jarmu\\.zek 和 Mateusz Klonowski, 2022b] 中提出的两种基于表格的 DAI 方法。相比之下，第三种演算是纯粹的句法计算，完全用 DAI 语言表述，并且与 [Klonowski, 2026a] 中提出的自然演绎式证明系统相关（参见 [Klonowski, 2026a]）。这三种演算中的每一种都在我们的研究中发挥着独特的作用。第一个为s的研究提供了一个自然的起点"
+    },
+    {
+      "id": "063d1bfd813559dd0afe",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Path logics and the 0-1 law I",
+      "url": "https://arxiv.org/abs/2612.18901",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We study extensions of first-order logic by a path quantifier $Q^{\\mathrm{pth}}_k$. Two formulas specify the steps of a walk on $k$-tuples, with the first taking priority whenever it allows a step. The quantifier says that there is a unique shortest admissible walk between the given endpoints. On finite structures, every $\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-formula is equivalent to a formula of least fixed-point logic. We also compare $Q^{\\mathrm{pth}}_k$ with two related quantifiers, one using overlapping tuples and the other comparing path lengths. For every fixed $p\\in(0,1)$, the random graphs $G_{n,p}$ satisfy the $0$-$1$ law for $\\mathbb{L}(Q^{\\mathrm{pth}}_1)$. For sparse graphs $G_{n,p_n}$ with $p_n\\asymp n^{-\\alpha}$ and quadratic irrational $\\alpha\\in(0,1)$, we construct a sentence of $\\mathbb{L}(Q^{\\mathrm{pth}}_2)$ whose probability has limit inferior $0$ and limit superior $1$. This includes the type (A) model $G_{n,n^{-\\alpha}}$. The type (B) model has two independent directed edge relations with probabilities $n^{-(1+\\alpha_1)}$ and $n^{-(1-\\alpha_2)}$, where $0<\\alpha_1<\\alpha_2<1/4$ and $1,\\alpha_1,\\alpha_2$ are linearly i",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mohammad Golshani , Mostafa Mirabi , Saharon Shelah",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "路径逻辑和0-1定律I",
+      "excerpt_zh": "我们通过路径量词 $Q^{\\mathrm{pth}}_k$ 研究一阶逻辑的扩展。两个公式指定在 $k$ 元组上行走的步骤，只要第一个公式允许步骤，则第一个公式优先。量词表示给定端点之间存在唯一的最短允许行走。在有限结构上，每个$\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-公式等价于最小定点逻辑公式。我们还将 $Q^{\\mathrm{pth}}_k$ 与两个相关量词进行比较，一个使用重叠元组，另一个比较路径长度。对于每个固定的$p\\in(0,1)$，随机图$G_{n,p}$满足$\\mathbb{L}(Q^{\\mathrm{pth}}_1)$的$0$-$1$定律。对于具有$p_n\\asymp n^{-\\alpha}$和二次无理数$\\alpha\\in(0,1)$的稀疏图$G_{n,p_n}$，我们构造一个句子$\\mathbb{L}(Q^{\\mathrm{pth}}_2)$，其概率具有下限$0$和上限$1$。这包括类型 (A) 模型 $G_{n,n^{-\\alpha}}$。 (B) 型模型具有两个独立的有向边关系，概率为 $n^{-(1+\\alpha_1)}$ 和 $n^{-(1-\\alpha_2)}$，其中 $0<\\alpha_1<\\alpha_2<1/4$ 和 $1,\\alpha_1,\\alpha_2$ 是线性 i"
+    },
+    {
+      "id": "cd23590cc6f6f8554232",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "A polynomial bound on Shelah 2-rank",
+      "url": "https://arxiv.org/abs/2612.17912",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "We prove Littlestone dimension (i.e. the Shelah 2-rank) is bounded polynomially by threshold dimension (i.e. the maximum length of an order property). Specifically, if a bipartite graph $G$ has threshold dimension less than $k$, then its Littlestone dimension is at most $O(k^6)$. Put another way, if $G$ is $k$-stable then the Shelah 2-rank is at most $O(k^6)$. This improves on the previously known bound of $O(2^k)$, published by Hodges in 1981.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "C. Terry",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "Shelah 2 阶上界的多项式",
+      "excerpt_zh": "我们证明 Littlestone 维度（即 Shelah 2 阶）以多项式方式受阈值维度（即顺序属性的最大长度）限制。具体来说，如果二部图 $G$ 的阈值维度小于 $k$，则其 Littlestone 维度至多为 $O(k^6)$。换句话说，如果 $G$ 是 $k$ 稳定的，那么 Shelah 2 阶最多是 $O(k^6)$。这改进了 Hodges 于 1981 年发布的先前已知的 $O(2^k)$ 界限。"
+    },
+    {
+      "id": "e47b9ab179933b41a4a4",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
+      "url": "https://arxiv.org/abs/2612.18575",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring non-collapse, modal extensions via Kripke semantics, and a comparison with alternative approaches such as Barroso-Nascimento's system $\\ECI$. Finally, we introduce a lightweight ecumenical proof assistant, supporting experimentation with mixed logical systems and connecting proof-theoretic foundations with practical automation.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "formal",
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Elaine Pimentel , Carlos Olarte , Joaquim Waddington , Victor Barroso-Nascimento",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "从普世证明理论到自动化：向路易斯·卡洛斯·佩雷拉致敬",
+      "excerpt_zh": "本文开发了一种普世证明理论框架，将经典逻辑和直觉逻辑统一在一个系统内。在 Prawitz 2015 年开创性工作的基础上，我们巩固了十年来在自然演绎、序贯演算、纯调和系统、语义和 Glivenko 型结果方面的工作。一个关键的贡献是克劳斯未发表的作品的恢复和形式化，它通过区分建设性推理和非建设性推理来预见现代普世思想。我们提出了一个统一的库，包括 Prawitz 风格的系统、确保不崩溃的基于极性的演算、通过 Kripke 语义的模态扩展，以及与 Barroso-Nascimento 的系统 $\\ECI$ 等替代方法的比较。最后，我们引入了一个轻量级的通用证明助手，支持混合逻辑系统的实验并将证明理论基础与实际自动化连接起来。"
+    },
+    {
+      "id": "86cba795828ad4c8afa0",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "A counterexample to the ultrapower bicommutant conjecture",
+      "url": "https://arxiv.org/abs/2612.18868",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Given a tracial von Neumann algebra $M$ and a nonprincipal ultrafilter $\\mathcal{U}$ on $\\mathbb{N}$, the ultrapower bicommutant of $M$ is defined to be $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$. The hyperfinite II$_1$ factor $R$ satisfies $B_{\\mathcal{U}}(R) = R$, and a question of Connes and Takesaki, popularized by Popa, asks whether the equality $B_{\\mathcal{U}}(M) = M$ forces $M$ to be amenable. We show that it does not. We construct a countable, residually finite, ICC group $\\Gamma$ containing the free group $\\mathbb{F}_2$ such that the nonamenable II$_1$ factor $L(\\Gamma)$ equals its own ultrapower bicommutant. We also use the dynamical characterization of the Haagerup property to show that every countable nonamenable group with the Haagerup property is a counterexample to a related conjecture of Popa about groups normalizing ultraproduct MASAs. On the other hand, we show that the answer is positive under a model-theoretic hypothesis: if $M$ is a separable II$_1$ factor with $B_{\\mathcal{U}}(M) = M$ that has the same three-quantifier theory as $R$ (for instance, if $M$ is elementarily equivalent t",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Hiroshi Ando , Isaac Goldbring",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "超幂双通猜想的反例",
+      "excerpt_zh": "给定一个迹线冯·诺依曼代数 $M$ 和 $\\mathbb{N}$ 上的一个非主超滤器 $\\mathcal{U}$，$M$ 的超幂双交换子定义为 $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$。超有限 II$_1$ 因子 $R$ 满足 $B_{\\mathcal{U}}(R) = R$，Connes 和 Takesaki 提出的由 Popa 推广的问题询问等式 $B_{\\mathcal{U}}(M) = M$ 是否迫使 $M$ 服从。我们证明事实并非如此。我们构造一个可数、剩余有限的 ICC 群 $\\Gamma$，其中包含自由群 $\\mathbb{F}_2$，使得不可命名的 II$_1$ 因子 $L(\\Gamma)$ 等于其自己的超幂双交换子。我们还使用 Haagerup 性质的动态表征来表明，每个具有 Haagerup 性质的可数不可命名群都是 Popa 关于超积 MASA 群标准化的相关猜想的反例。另一方面，我们证明在模型理论假设下答案是肯定的：如果 $M$ 是一个可分离的 II$_1$ 因子，其中 $B_{\\mathcal{U}}(M) = M$ 具有与 $R$ 相同的三量词理论（例如，如果 $M$ 基本上等价于 t"
+    },
+    {
+      "id": "93067589195d6b57f1ef",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+      "url": "https://arxiv.org/abs/2612.18116",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "When a language model answers a question from official statistics, a wrong figure in the answer can mislead its reader. Proof-Carrying Numbers (PCN) addresses this by verifying each number shown against an authoritative record. However, a sentence can still give the wrong country or the wrong direction while every number in it is verified. In this paper, we propose Proof-Carrying Claims (PCC), which extends the guarantee from the number to the whole claim. In PCC, the model writes a claim frame, i.e., the shape of a sentence whose fact-bearing words are references to records or to declared relations over them, and a deterministic renderer writes those words. A frame is accepted when five mechanical checks pass, and a connector such as \"but\" is accepted only when the condition it asserts holds. Verification needs no model call and works on streamed answers. We prove that, under five explicit assumptions about a finite declared vocabulary, an accepted claim is faithful to the records it cites, asserts nothing else and leaves no field of those records unchecked, and we show that PCN is a special case. We implement PCC with adapters for t",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Aivin V. Solatorio , Rafael Macalaba",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
+      "discovery_score": 95.0,
+      "title_zh": "证明性声明：LLM 数据声明的声明级验证",
+      "excerpt_zh": "当语言模型回答官方统计数据的问题时，答案中的错误数字可能会误导读者。携带证明号码 (PCN) 通过根据权威记录验证显示的每个号码来解决此问题。然而，当句子中的每个数字都得到验证时，它仍然可能给出错误的国家或错误的方向。在本文中，我们提出了证明携带索赔（PCC），它将保证从数量扩展到整个索赔。在 PCC 中，模型编写一个声明框架，即一个句子的形状，其事实承载词是对记录或记录上声明的关系的引用，并且确定性渲染器编写这些词。当五项机械检查通过时，框架被接受，而诸如“但是”之类的连接器仅在其断言的条件成立时才被接受。验证不需要模型调用，并且适用于流式答案。我们证明，在关于有限声明词汇的五个明确假设下，接受的声明忠实于它引用的记录，不声明任何其他内容，并且对这些记录的任何字段都进行检查，并且我们证明 PCN 是一个特例。我们使用适配器来实现 PCC"
+    },
+    {
+      "id": "3a58036845b13de38fca",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "New Algebraic Points on Curves II",
+      "url": "https://arxiv.org/abs/2612.18897",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Maleeha Khawaja , Samir Siksek; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Maleeha Khawaja , Samir Siksek",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "曲线上的新代数点 II",
+      "excerpt_zh": "作者：Maleeha Khawaja、Samir Siksek；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "a8f71edebf333ef260eb",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Sums of four squares of primes",
+      "url": "https://arxiv.org/abs/2612.18845",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Ben Green , Sarah Peluse; Subjects: Number Theory (math.NT) ; Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Ben Green , Sarah Peluse",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "四个素数的平方和",
+      "excerpt_zh": "作者：本·格林、莎拉·佩卢斯；科目：数论（数学.NT）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "9dde5e49abef0edf1461",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Study GRH via pNB (S'il vous plaît)",
+      "url": "https://arxiv.org/abs/2612.18792",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Sébastien Darses; Subjects: Number Theory (math.NT) ; Probability (math.PR); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Sébastien Darses",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "通过 pNB 研究 GRH（请）",
+      "excerpt_zh": "作者：塞巴斯蒂安·达尔斯；科目：数论（数学.NT）；概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "41fe92d34eca484f8316",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Torsion subgroups of Jacobians of intermediate modular curves",
+      "url": "https://arxiv.org/abs/2612.18787",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Elvira Lupoian; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Elvira Lupoian",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "中间模曲线雅可比行列式的扭转子群",
+      "excerpt_zh": "作者：埃尔维拉·卢波安；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "9766bc43f6fab3b7a05e",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Distribution of large zeta sums",
+      "url": "https://arxiv.org/abs/2612.18715",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Zikang Dong , Shengbo Zhao , Guang-Liang Zhou; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Zikang Dong , Shengbo Zhao , Guang-Liang Zhou",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "大 zeta 和的分布",
+      "excerpt_zh": "作者：董子康、赵胜波、周光良；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "a90d89281ba419c7429f",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "An exponent one-sixth factoring algorithm for balanced semiprimes",
+      "url": "https://arxiv.org/abs/2612.18542",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Erik Mulder , Markus Hittmeir; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Erik Mulder , Markus Hittmeir",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "平衡半素数的指数六分之一因式分解算法",
+      "excerpt_zh": "作者：埃里克·穆德 (Erik Mulder)、马库斯·希特梅尔 (Markus Hittmeir)；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "e2f1d82375379790d202",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "On modularity of totally real rank 2 hypergeometric motives and Darmon's program",
+      "url": "https://arxiv.org/abs/2612.18507",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Diana Mocanu , Ariel Pacetti , Lucas Villagra Torcomian; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Diana Mocanu , Ariel Pacetti , Lucas Villagra Torcomian",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "论完全真实的2阶超几何动机的模块化和达蒙纲领",
+      "excerpt_zh": "作者：戴安娜·莫卡努、阿里尔·帕塞蒂、卢卡斯·维拉格拉·托科米安；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "e09b28fe18b7e18291e9",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "On the Upper Bounds of Lehmer Number's Prime Factors",
+      "url": "https://arxiv.org/abs/2612.18460",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Xiaodong Zhuang; Subjects: Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Xiaodong Zhuang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "论莱默数素因子的上界",
+      "excerpt_zh": "作者：庄晓东；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "393a4212f752d43c60b5",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Tau functions in the dimer model",
+      "url": "https://arxiv.org/abs/2612.18992",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Tomas Berggren , Alexei Borodin , Terrence George; Subjects: Combinatorics (math.CO) ; Mathematical Physics (math-ph); Algebraic Geometry (math.AG); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Tomas Berggren , Alexei Borodin , Terrence George",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "二聚体模型中的 Tau 功能",
+      "excerpt_zh": "作者：托马斯·伯格伦、阿列克谢·鲍罗丁、泰伦斯·乔治；科目：组合学（math.CO）；数学物理（数学-ph）；代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "7740a3e39a1288c342db",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Graphs with large fractional chromatic number and tiny Hall ratio",
+      "url": "https://arxiv.org/abs/2612.18967",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: James Davies , Meike Hatzel , Liana Yepremyan; Subjects: Combinatorics (math.CO) ; Discrete Mathematics (cs.DM); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "James Davies , Meike Hatzel , Liana Yepremyan",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "具有大分数色数和小霍尔比的图表",
+      "excerpt_zh": "作者：James Davies、Meike Hatzel、Liana Yepremyan；科目：组合学（math.CO）；离散数学（cs.DM）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "a217e804150045180deb",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Stability theorems for subsequence sum sets",
+      "url": "https://arxiv.org/abs/2612.18945",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jagannath Bhanja; Subjects: Combinatorics (math.CO) ; Number Theory (math.NT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jagannath Bhanja",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "子序列和集的稳定性定理",
+      "excerpt_zh": "作者：贾格纳特·班贾 (Jagannath Bhanja)；科目：组合学（math.CO）；数论（数学.NT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "f95b44926d08888d0858",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Disproportionate families of convex partitions in the plane",
+      "url": "https://arxiv.org/abs/2612.18899",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Grace McCourt , Daniel McGinnis , Shira Zerbib; Subjects: Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Grace McCourt , Daniel McGinnis , Shira Zerbib",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "平面上不成比例的凸分区族",
+      "excerpt_zh": "作者：格蕾丝·麦考特、丹尼尔·麦金尼斯、希拉·泽比布；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "8636a880e2006682747b",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Combinatorial reciprocity for coinvariant rings",
+      "url": "https://arxiv.org/abs/2612.18898",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Sutanay Bhattacharya , John Lentfer; Subjects: Combinatorics (math.CO) ; Representation Theory (math.RT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Sutanay Bhattacharya , John Lentfer",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "共变环的组合互易",
+      "excerpt_zh": "作者：苏塔奈·巴塔查亚 (Sutanay Bhattacharya)、约翰·伦特弗 (John Lentfer)；科目：组合学（math.CO）；表示论（数学.RT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "17046874618120609fad",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Record partitions determine rooted forests: a Hopf-algebraic approach",
+      "url": "https://arxiv.org/abs/2612.18870",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Adrián Lillo , Mercedes Rosas; Subjects: Combinatorics (math.CO) ; Rings and Algebras (math.RA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Adrián Lillo , Mercedes Rosas",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "记录分区确定有根森林：Hopf 代数方法",
+      "excerpt_zh": "作者：阿德里安·利洛 (Adrián Lillo)、梅赛德斯·罗萨斯 (Mercedes Rosas)；科目：组合学（math.CO）；环和代数（math.RA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "5955a4311e60d1964a0e",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Hochschild Polytopes and Massey Products",
+      "url": "https://arxiv.org/abs/2612.18847",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Victor Buchstaber , Mikhail Kornev; Subjects: Combinatorics (math.CO) ; Algebraic Topology (math.AT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Victor Buchstaber , Mikhail Kornev",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "Hochschild 多面体和 Massey 产品",
+      "excerpt_zh": "作者：维克多·布赫斯塔伯 (Victor Buchstaber)、米哈伊尔·科尔涅夫 (Mikhail Kornev)；科目：组合学（math.CO）；代数拓扑（math.AT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "059a41567381bc42440f",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Graphs of maximum degree $k \\ge 4$ are packing $(1^{k-1},2^2)$-colorable",
+      "url": "https://arxiv.org/abs/2612.18762",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Xinmin Hou , Xujun Liu , Xiangyang Wang; Subjects: Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Xinmin Hou , Xujun Liu , Xiangyang Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "最大度 $k \\ge 4$ 的图包装 $(1^{k-1},2^2)$-可着色",
+      "excerpt_zh": "作者：侯新民，刘旭军，王向阳；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "f9fc8dcd0da46d6fc9f1",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Algebraic families of non-conjugate maximal tori",
+      "url": "https://arxiv.org/abs/2612.19016",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Sergei Gaifullin; Subjects: Algebraic Geometry (math.AG); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Sergei Gaifullin",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "非共轭最大环面的代数族",
+      "excerpt_zh": "作者：谢尔盖·盖富林；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "a746a92291e668768772",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Retract rationality, $R$-equivalence and weak approximation in semisimple simply connected groups",
+      "url": "https://arxiv.org/abs/2612.19010",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Anand Sawant; Subjects: Algebraic Geometry (math.AG) ; Algebraic Topology (math.AT); Group Theory (math.GR); K-Theory and Homology (math.KT); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Anand Sawant",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "半简单单连通群中的收回理性、$R$ 等价性和弱近似",
+      "excerpt_zh": "作者：阿南德·萨万特；科目：代数几何（math.AG）；代数拓扑（math.AT）；群论（数学.GR）； K-理论和同调（math.KT）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "5b418d38463edb31260d",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Connecting orbits in spherical varieties over arbitrary fields via one-parameter subgroups",
+      "url": "https://arxiv.org/abs/2612.18919",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Dmitry A. Timashev , Vladimir S. Zhgoon; Subjects: Algebraic Geometry (math.AG); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Dmitry A. Timashev , Vladimir S. Zhgoon",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "通过一参数子群连接任意场上的球形簇中的轨道",
+      "excerpt_zh": "作者：德米特里·A·蒂马舍夫（Dmitry A. Timashev）、弗拉基米尔·S·Zhgoon；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "0d07dff843b957a6eee6",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Grand orbits of endomorphisms of $(\\mathbb P^1)^d$",
+      "url": "https://arxiv.org/abs/2612.18910",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Fedor Pakovich; Subjects: Algebraic Geometry (math.AG) ; Dynamical Systems (math.DS); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Fedor Pakovich",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "$(\\mathbb P^1)^d$ 自同态大轨道",
+      "excerpt_zh": "作者：费多尔·帕科维奇；科目：代数几何（math.AG）；动力系统（math.DS）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "68ce2ee40a29f749e854",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Elementary Proof of Nagata's Inequality for Plane Curves in Arbitrary Characteristic",
+      "url": "https://arxiv.org/abs/2612.18883",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Ryutaroh Matsumoto; Subjects: Algebraic Geometry (math.AG) ; Commutative Algebra (math.AC); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Ryutaroh Matsumoto",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "任意特征平面曲线永田不等式的初步证明",
+      "excerpt_zh": "作者：松本龙太郎；科目：代数几何（math.AG）；交换代数（math.AC）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "39884793c10cd2a5d6a0",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Projective normality of GIT quotients of minimal Schubert varieties in $G_{3,n}$",
+      "url": "https://arxiv.org/abs/2612.18848",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Arkadev Ghosh; Subjects: Algebraic Geometry (math.AG); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Arkadev Ghosh",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "$G_{3,n}$ 中最小舒伯特变体的 GIT 商的投影正态性",
+      "excerpt_zh": "作者：阿尔卡德夫·戈什；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "2dea020b4211ed9ab04f",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Quantitative Particle Approximation of Equilibrium for Density-Dependent Diffusions",
+      "url": "https://arxiv.org/abs/2612.18962",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Denis Belomestny , Ekaterina Morozova; Subjects: Probability (math.PR); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Denis Belomestny , Ekaterina Morozova",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "密度相关扩散平衡的定量粒子近似",
+      "excerpt_zh": "作者：丹尼斯·贝洛梅斯特尼、叶卡捷琳娜·莫罗佐娃；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "c919a460fdc5a86c04b2",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Tightness of longest directed path distances in bipolar-oriented planar maps",
+      "url": "https://arxiv.org/abs/2612.18917",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jacopo Borga , Ewain Gwynne , Oriol Solé-Pi; Subjects: Probability (math.PR) ; Mathematical Physics (math-ph); Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jacopo Borga , Ewain Gwynne , Oriol Solé-Pi",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "双极定向平面地图中最长有向路径距离的紧密性",
+      "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、Oriol Solé-Pi；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "bdc22de350be3f17091b",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Universality of directed distances in bipolar-oriented planar maps",
+      "url": "https://arxiv.org/abs/2612.18916",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jacopo Borga , Ewain Gwynne , Yuanzheng Wang; Subjects: Probability (math.PR) ; Mathematical Physics (math-ph); Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jacopo Borga , Ewain Gwynne , Yuanzheng Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "双极定向平面图中有向距离的普遍性",
+      "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、王远征；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "8f9f937ce353fb2d9fa7",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Busemann functions for directed distances in bipolar-oriented planar maps",
+      "url": "https://arxiv.org/abs/2612.18914",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jacopo Borga , Ewain Gwynne , Yuanzheng Wang; Subjects: Probability (math.PR) ; Mathematical Physics (math-ph); Combinatorics (math.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jacopo Borga , Ewain Gwynne , Yuanzheng Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "双极定向平面地图中定向距离的 Busemann 函数",
+      "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、王远征；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "f90c807d55bae28bfe34",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "A stochastic tree model of neuronal dendrite development incorporating growth, branching and retraction",
+      "url": "https://arxiv.org/abs/2612.18738",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Andrew Nugent , Karen M. Page , Laura C. Andreae; Subjects: Probability (math.PR); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Andrew Nugent , Karen M. Page , Laura C. Andreae",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "神经元树突发育的随机树模型，包括生长、分支和回缩",
+      "excerpt_zh": "作者：Andrew Nugent、Karen M. Page、Laura C. Andreae；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "5e91f68a91e11e8701a0",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Oscillations in the Strong Law of Large Numbers for Dependent Processes on Banach Spaces",
+      "url": "https://arxiv.org/abs/2612.18519",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Morenikeji Neri; Subjects: Probability (math.PR); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Morenikeji Neri",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "Banach 空间上相关过程的强大数定律中的振荡",
+      "excerpt_zh": "作者：莫尼克吉·内里；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "4b362ffbf26e873be146",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Matrix approximation of free stochastic differential equations",
+      "url": "https://arxiv.org/abs/2612.18397",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jiaxin Wei , Zhi Yin; Subjects: Probability (math.PR) ; Functional Analysis (math.FA); Operator Algebras (math.OA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jiaxin Wei , Zhi Yin",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "自由随机微分方程的矩阵逼近",
+      "excerpt_zh": "作者：魏嘉欣，尹志；科目：概率（数学.PR）；泛函分析（数学.FA）；算子代数（math.OA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "d9ee8a11e2d796552b9e",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Territories of Competing Cascades above the Epidemic Threshold",
+      "url": "https://arxiv.org/abs/2612.18328",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Anirban Karmakar; Subjects: Probability (math.PR) ; Computer Science and Game Theory (cs.GT); Social and Information Networks (cs.SI); Theoretical Economics (econ.TH); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Anirban Karmakar",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "流行病阈值以上的竞争级联领土",
+      "excerpt_zh": "作者：阿尼班·卡尔马卡尔；科目：概率（数学.PR）；计算机科学与博弈论（cs.GT）；社交和信息网络（cs.SI）；理论经济学（econ.TH）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "2702a91969ab832f0636",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Inf-sup Stability of Extended Cut Taylor-Hood Elements",
+      "url": "https://arxiv.org/abs/2612.18939",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Erik Burman , Anita Hansbo , Peter Hansbo , Mats G.Larson; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Erik Burman , Anita Hansbo , Peter Hansbo , Mats G.Larson",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "加长切割 Taylor-Hood 元件的 Inf-sup 稳定性",
+      "excerpt_zh": "作者：Erik Burman、Anita Hansbo、Peter Hansbo、Mats G.Larson；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "b5f42655b87af1dadf2c",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss",
+      "url": "https://arxiv.org/abs/2612.18800",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Margarita Chasapi , Lucas Amoudruz , Petros Koumoutsakos; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Margarita Chasapi , Lucas Amoudruz , Petros Koumoutsakos",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "通过优化离散损失，使用等几何和浸入式离散化求解固体力学反演问题",
+      "excerpt_zh": "作者：Margarita Chasapi、Lucas Amoudruz、Petros Koumoutsakos；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "842f81d11d543768fcd3",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+      "url": "https://arxiv.org/abs/2612.18741",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Jean Bénézech , Anne Reinarz , Linus Seelinger , Chupeng Ma , Robert Scheichl , Richard Butler; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jean Bénézech , Anne Reinarz , Linus Seelinger , Chupeng Ma , Robert Scheichl , Richard Butler",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "非线性多尺度谱广义有限元方法及其在航空航天复合材料中的应用",
+      "excerpt_zh": "作者：Jean Bénézech、Anne Reinarz、Linus Seelinger、马楚鹏、Robert Scheichl、Richard Butler；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "945341019976f05edb71",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "A Two-Level Domain Decomposition Reduced Order Model",
+      "url": "https://arxiv.org/abs/2612.18708",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Md Rezwan Bin Mizan , Kaiwen Fu , Raffaella De Vita , Traian Iliescu; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Md Rezwan Bin Mizan , Kaiwen Fu , Raffaella De Vita , Traian Iliescu",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "两级域分解降阶模型",
+      "excerpt_zh": "作者：Md Rezwan Bin Mizan、Kaiwen Fu、Raffaella De Vita、Traian Iliescu；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "45c331c241d6ba205ef3",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Brownian Bridge Improves Quasi-Monte Carlo for SDEs on Refined Time Grids",
+      "url": "https://arxiv.org/abs/2612.18492",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Du Ouyang , Aodong Guo , Xiaoqun Wang; Subjects: Numerical Analysis (math.NA) ; Computation (stat.CO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Du Ouyang , Aodong Guo , Xiaoqun Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "布朗桥改进了细化时间网格上 SDE 的准蒙特卡罗",
+      "excerpt_zh": "作者：欧阳杜，郭敖东，王晓群；科目：数值分析（math.NA）；计算（stat.CO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "11fdc713dcc8aba53480",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "A high-precision quadrature algorithm for the fractional Laplacian on anisotropic meshes in arbitrary dimension",
+      "url": "https://arxiv.org/abs/2612.18477",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Björn Bahr , Markus Faustmann , Jens Markus Melenk; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Björn Bahr , Markus Faustmann , Jens Markus Melenk",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "任意维各向异性网格分数拉普拉斯高精度求积算法",
+      "excerpt_zh": "作者：Björn Bahr、Markus Faustmann、Jens Markus Melenk；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "a14d540028b87451a967",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "The Longest-Edge Bisection Algorithm Can Violate the Maximum Angle Condition for Tetrahedral Finite Elements",
+      "url": "https://arxiv.org/abs/2612.18448",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Sergey Korotov , Michal Krizek; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Sergey Korotov , Michal Krizek",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "最长边平分算法可能违反四面体有限元的最大角度条件",
+      "excerpt_zh": "作者：谢尔盖·科罗托夫、米哈尔·克里泽克；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "815a08904770ffac8cd7",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Block leverage score homogenizers for parallel, optimal-dimension subspace embeddings",
+      "url": "https://arxiv.org/abs/2612.18422",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Mariana Martínez Aguilar , Laura Grigori; Subjects: Numerical Analysis (math.NA); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mariana Martínez Aguilar , Laura Grigori",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "用于并行、最佳维度子空间嵌入的块杠杆分数均化器",
+      "excerpt_zh": "作者：玛丽安娜·马丁内斯·阿吉拉尔、劳拉·格里戈里；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "6fe86739e7aa49999648",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Lindelöf Spaces of Baire-One Functions: Luzin Sets and Independence",
+      "url": "https://arxiv.org/abs/2612.18942",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Alexander V. Osipov , Evgenii Reznichenko; Subjects: General Topology (math.GN) ; Logic (math.LO); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Alexander V. Osipov , Evgenii Reznichenko",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 89.0,
+      "title_zh": "Baire-One 函数的 Lindelöf 空间：Luzin 集和独立性",
+      "excerpt_zh": "作者：亚历山大·V·奥西波夫 (Alexander V. Osipov)、叶夫根尼·雷兹尼琴科 (Evgenii Reznichenko)；科目：普通拓扑（数学.GN）；逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
+    },
+    {
+      "id": "88033422823d1c23d4a2",
+      "source_id": "arxiv-cs-ai",
+      "source": "arXiv · AI for Math · cs.AI",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "url": "https://arxiv.org/abs/2612.19017",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "date_precision": "day",
+      "excerpt": "Authors: Sabrina Reguyal , Noah D. Goodman; Subjects: Artificial Intelligence (cs.AI); This listing provides paper metadata; open the original for the abstract.",
+      "summary_kind": "source_metadata",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Sabrina Reguyal , Noah D. Goodman",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-ai",
+          "name": "arXiv · AI for Math · cs.AI"
+        }
+      ],
+      "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
+      "discovery_score": 95.0,
+      "title_zh": "Mathematica Incognita：描述语言模型中开放式数学探索的特征",
+      "excerpt_zh": "作者：萨布丽娜·雷古亚尔 (Sabrina Reguyal)、诺亚·D·古德曼 (Noah D. Goodman)；主题：人工智能 (cs.AI)；此列表提供纸张元数据；打开原文查看摘要。"
     },
     {
       "id": "f1d1ebe5f3929f82cb74",
@@ -19606,7 +20766,7 @@
         }
       ],
       "first_seen_at": "2026-12-05T15:08:56.601139+00:00",
-      "discovery_score": 98.5,
+      "discovery_score": 98.4,
       "title_zh": "活生生的科学记录",
       "excerpt_zh": "期刊将出版、评论、选择和署名与单一事件联系起来，而机器现在几乎可以免费生成可信的文本。我主张建立一种记录，其中结果、评论、比较和提炼保持联系，以注意力、关怀和责任为指导，其中数学正如其名称所示：从彼此学到的东西。"
     },
@@ -26173,7 +27333,7 @@
         }
       ],
       "first_seen_at": "2026-12-02T15:13:09.043058+00:00",
-      "discovery_score": 97.2,
+      "discovery_score": 97.1,
       "title_zh": "黎曼假设与人工智能，一封致社会的公开信",
       "excerpt_zh": "“11 月 20 日，Anthropic 的研究员 Levent Alpöge 博士宣布，他已经证明了黎曼猜想（更通用的版本），这可以说是我们这个时代最著名的数学问题。所提出的证明由超过 150,000 个精益代码文件组成，这些文件是通过广泛而果断地使用 #Claude 生成的。[...]”"
     },
@@ -26201,7 +27361,7 @@
         }
       ],
       "first_seen_at": "2026-12-02T15:13:09.043058+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "数学家用反例证明世界是不公平的",
       "excerpt_zh": "数学家们现在知道，广泛研究的公平和嫉妒基准并不总是能够实现。 《数学家用反例证明世界是不公平的》一文首次发表于《Quanta》杂志"
     },
@@ -33326,7 +34486,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 91.5,
+      "discovery_score": 91.4,
       "title_zh": "关于周期性不完成词的 Néraud-Selmi 猜想",
       "excerpt_zh": "反驳·单词组合学；具有有限解密延迟的代码 · 使用 GPT 6.2 Astra； Gemini Neon（被命名为审稿人；生成模型未命名） · 重要性 10/100。设 X\\subseteq A^+ 是有限字母表 A 上的非空有限码，其中 k=\\max_{x\\in X}|x|。假设 X 的解密延迟最多为 d：对于所有不同的 x,x'\\in X，xX^dA^*\\cap x'X^*=\\varnothing。将 \\operatorname{Pref}(X^*) 和 \\operatorname{Fact}(X^*) 写入码字串联的前缀和连续因子； \\operatorname{Fact}(X^*) 之外的单词是不完整的。修复 X^dA^+\\setminus\\operatorname{Pref}(X^*) 中长度为 (d+1)k 的任意单词 t\\。猜想（第 5.2 节）：有"
     },
@@ -49441,7 +50601,7 @@
         }
       ],
       "first_seen_at": "2026-11-22T03:36:12.724565+00:00",
-      "discovery_score": 87.5,
+      "discovery_score": 87.4,
       "title_zh": "张凡、刘红、刘麦奥证明了 Chvátal 1972 猜想",
       "excerpt_zh": "两个不相关的更新：Tristan Buckmaster 和 Levent Alpöge 今天宣布了非受迫欧拉方程和纳维斯托克斯方程正则性的反例； Levent Alpöge 还公布了黎曼猜想的证明。莱文特美好的一天！ 🙂 并且……继续阅读 →"
     },
@@ -55734,7 +56894,7 @@
         }
       ],
       "first_seen_at": "2026-11-17T15:36:53.619845+00:00",
-      "discovery_score": 94.1,
+      "discovery_score": 94.0,
       "title_zh": "神的话语",
       "excerpt_zh": "未来的数学家会成为牧师，还是和尚？"
     },
