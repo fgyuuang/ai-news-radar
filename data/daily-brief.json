@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:01:43.307858Z",
+  "generated_at": "2026-12-16T15:31:43.323170Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8435,
-      "importance": 0.8435,
-      "importance_score": 0.8435,
+      "score": 0.8422,
+      "importance": 0.8422,
+      "importance_score": 0.8422,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9971,
+        "recency": 0.9899,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,128 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
+      }
+    },
+    {
+      "story_id": "story_abb7e8b221c8",
+      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "25f489195e77fae2772bdd1b5a75aaabb1290adc",
+          "title": "OpenAI：动态奇怪的机器编程 / OpenAI: Dynamic Weird Machine Programming",
+          "title_zh": "OpenAI：动态奇怪的机器编程",
+          "title_en": "OpenAI: Dynamic Weird Machine Programming",
+          "title_original": "OpenAI: Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-16T13:05:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "25f489195e77fae2772bdd1b5a75aaabb1290adc",
+          "title": "OpenAI：动态奇怪的机器编程 / OpenAI: Dynamic Weird Machine Programming",
+          "title_zh": "OpenAI：动态奇怪的机器编程",
+          "title_en": "OpenAI: Dynamic Weird Machine Programming",
+          "title_original": "OpenAI: Dynamic Weird Machine Programming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-16T13:05:07Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8289,
+      "importance": 0.8289,
+      "importance_score": 0.8289,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7328,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-16T13:05:07Z",
+      "primary_item": {
+        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+        "title_zh": "动态奇怪的机器编程",
+        "title_en": "Dynamic Weird Machine Programming",
+        "title_original": "Dynamic Weird Machine Programming",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -139,15 +260,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8229,
-      "importance": 0.8229,
-      "importance_score": 0.8229,
+      "score": 0.8219,
+      "importance": 0.8219,
+      "importance_score": 0.8219,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.7383,
+        "recency": 0.733,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,94 +295,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
-      }
-    },
-    {
-      "story_id": "story_2023182472d3",
-      "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "primary_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
-          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
-          "title_zh": "德国电信如何将对话变成联系",
-          "title_en": "How Deutsche Telekom turns conversation into connection",
-          "title_original": "How Deutsche Telekom turns conversation into connection",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
-          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
-          "title_zh": "德国电信如何将对话变成联系",
-          "title_en": "How Deutsche Telekom turns conversation into connection",
-          "title_original": "How Deutsche Telekom turns conversation into connection",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8169,
-      "importance": 0.8169,
-      "importance_score": 0.8169,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8049,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T00:00:00Z",
-      "latest_at": "2026-12-16T00:00:00Z",
-      "primary_item": {
-        "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
-        "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
-        "title_zh": "德国电信如何将对话变成联系",
-        "title_en": "How Deutsche Telekom turns conversation into connection",
-        "title_original": "How Deutsche Telekom turns conversation into connection",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -313,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8359,
-      "importance": 0.8359,
-      "importance_score": 0.8359,
+      "score": 0.8347,
+      "importance": 0.8347,
+      "importance_score": 0.8347,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.955,
+        "recency": 0.9481,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -400,15 +434,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8039,
-      "importance": 0.8039,
-      "importance_score": 0.8039,
+      "score": 0.803,
+      "importance": 0.803,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7328,
+        "recency": 0.7275,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +469,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -487,15 +521,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8011,
-      "importance": 0.8011,
-      "importance_score": 0.8011,
+      "score": 0.8001,
+      "importance": 0.8001,
+      "importance_score": 0.8001,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7171,
+        "recency": 0.7119,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +556,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -574,15 +608,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7969,
-      "importance": 0.7969,
-      "importance_score": 0.7969,
+      "score": 0.796,
+      "importance": 0.796,
+      "importance_score": 0.796,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7384,
+        "recency": 0.7331,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +643,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
+      }
+    },
+    {
+      "story_id": "story_2023182472d3",
+      "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "primary_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+          "title_zh": "德国电信如何将对话变成联系",
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+          "title_zh": "德国电信如何将对话变成联系",
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8158,
+      "importance": 0.8158,
+      "importance_score": 0.8158,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7991,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T00:00:00Z",
+      "latest_at": "2026-12-16T00:00:00Z",
+      "primary_item": {
+        "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+        "title": "德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection",
+        "title_zh": "德国电信如何将对话变成联系",
+        "title_en": "How Deutsche Telekom turns conversation into connection",
+        "title_original": "How Deutsche Telekom turns conversation into connection",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -661,15 +782,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8147,
-      "importance": 0.8147,
-      "importance_score": 0.8147,
+      "score": 0.8138,
+      "importance": 0.8138,
+      "importance_score": 0.8138,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.715,
+        "recency": 0.7099,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,94 +817,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
-      }
-    },
-    {
-      "story_id": "story_d19a1a1d8a1f",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "primary_url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
-          "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
-          "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8049,
-      "importance": 0.8049,
-      "importance_score": 0.8049,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7381,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
-      "primary_item": {
-        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-        "title": "The judgement bubble",
-        "title_zh": null,
-        "title_en": "The judgement bubble",
-        "title_original": "The judgement bubble",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/the-judgement-bubble",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -835,15 +869,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7969,
-      "importance": 0.7969,
-      "importance_score": 0.7969,
+      "score": 0.7959,
+      "importance": 0.7959,
+      "importance_score": 0.7959,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7381,
+        "recency": 0.7328,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +904,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -922,15 +956,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.7539,
+      "importance": 0.7539,
+      "importance_score": 0.7539,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.9237,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -956,7 +990,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1008,15 +1042,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8139,
-      "importance": 0.8139,
-      "importance_score": 0.8139,
+      "score": 0.8128,
+      "importance": 0.8128,
+      "importance_score": 0.8128,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8325,
+        "recency": 0.8265,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1043,113 +1077,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
-      "story_id": "story_79604fa089a7",
-      "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "primary_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_zh": "构建稳健且适应领域的表格基础模型",
-          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_zh": "构建稳健且适应领域的表格基础模型",
-          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8076,
-      "importance": 0.8076,
-      "importance_score": 0.8076,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7091,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:13:08Z",
-      "latest_at": "2026-12-15T15:13:08Z",
-      "primary_item": {
-        "id": "1380522b382009764d09a10ae08e5bed0223f929",
-        "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-        "title_zh": "构建稳健且适应领域的表格基础模型",
-        "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
-      }
-    },
-    {
-      "story_id": "story_abb7e8b221c8",
-      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "story_id": "story_d19a1a1d8a1f",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "primary_url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇怪的机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1164,14 +1111,14 @@
       ],
       "items": [
         {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇怪的机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1182,15 +1129,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8049,
-      "importance": 0.8049,
-      "importance_score": 0.8049,
+      "score": 0.8039,
+      "importance": 0.8039,
+      "importance_score": 0.8039,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7381,
+        "recency": 0.7328,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1202,14 +1149,14 @@
       "earliest_at": "2026-12-15T18:00:00Z",
       "latest_at": "2026-12-15T18:00:00Z",
       "primary_item": {
-        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
-        "title_zh": "动态奇怪的机器编程",
-        "title_en": "Dynamic Weird Machine Programming",
-        "title_original": "Dynamic Weird Machine Programming",
+        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+        "title": "The judgement bubble",
+        "title_zh": null,
+        "title_en": "The judgement bubble",
+        "title_original": "The judgement bubble",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "url": "https://openai.com/index/the-judgement-bubble",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -1217,7 +1164,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1269,15 +1216,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7539,
-      "importance": 0.7539,
-      "importance_score": 0.7539,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9236,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1303,7 +1250,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1355,15 +1302,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8136,
-      "importance": 0.8136,
-      "importance_score": 0.8136,
+      "score": 0.8125,
+      "importance": 0.8125,
+      "importance_score": 0.8125,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8309,
+        "recency": 0.825,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1390,93 +1337,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
-      }
-    },
-    {
-      "story_id": "story_1b7ed53d47e2",
-      "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-      "url": "https://www.aibase.com/news/32939",
-      "primary_url": "https://www.aibase.com/news/32939",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_en": null,
-          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32939",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-16T09:01:43.016546Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_en": null,
-          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32939",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-16T09:01:43.016546Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.917,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T09:01:43.016546Z",
-      "latest_at": "2026-12-16T09:01:43.016546Z",
-      "primary_item": {
-        "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-        "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-        "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-        "title_en": null,
-        "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32939",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1528,15 +1389,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8127,
-      "importance": 0.8127,
-      "importance_score": 0.8127,
+      "score": 0.8117,
+      "importance": 0.8117,
+      "importance_score": 0.8117,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7819,
+        "recency": 0.7763,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1563,7 +1424,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
+      }
+    },
+    {
+      "story_id": "story_1b7ed53d47e2",
+      "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+      "url": "https://www.aibase.com/news/32939",
+      "primary_url": "https://www.aibase.com/news/32939",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_en": null,
+          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32939",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T09:01:43.016546Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_en": null,
+          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32939",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T09:01:43.016546Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7515,
+      "importance": 0.7515,
+      "importance_score": 0.7515,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9104,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T09:01:43.016546Z",
+      "latest_at": "2026-12-16T09:01:43.016546Z",
+      "primary_item": {
+        "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+        "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "title_en": null,
+        "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32939",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1615,15 +1562,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7515,
+      "importance": 0.7515,
+      "importance_score": 0.7515,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.9104,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1649,7 +1596,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     },
     {
@@ -1701,15 +1648,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8118,
-      "importance": 0.8118,
-      "importance_score": 0.8118,
+      "score": 0.8108,
+      "importance": 0.8108,
+      "importance_score": 0.8108,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7766,
+        "recency": 0.771,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1736,7 +1683,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T15:11:48.709810Z"
+        "scored_at": "2026-12-16T15:40:57.655074Z"
+      }
+    },
+    {
+      "story_id": "story_390e4adc3143",
+      "title": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+      "url": "https://www.aibase.com/news/32935",
+      "primary_url": "https://www.aibase.com/news/32935",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "31e4609ea679e74af0987e5d9113f1bdd4d06136",
+          "title": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "title_zh": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "title_en": null,
+          "title_original": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32935",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T09:01:43.016546Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "31e4609ea679e74af0987e5d9113f1bdd4d06136",
+          "title": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "title_zh": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "title_en": null,
+          "title_original": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32935",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-16T09:01:43.016546Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7515,
+      "importance": 0.7515,
+      "importance_score": 0.7515,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9104,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T09:01:43.016546Z",
+      "latest_at": "2026-12-16T09:01:43.016546Z",
+      "primary_item": {
+        "id": "31e4609ea679e74af0987e5d9113f1bdd4d06136",
+        "title": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+        "title_zh": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+        "title_en": null,
+        "title_original": "视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32935",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T15:40:57.655074Z"
       }
     }
   ]
