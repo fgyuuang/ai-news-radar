@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T01:31:42.507861Z",
+  "generated_at": "2026-12-16T02:01:42.186758Z",
   "ok": true,
   "active_count": 2,
   "providers": [
@@ -21,8 +21,8 @@
       "status": "identified",
       "impact": "minor",
       "started_at": "2026-12-15T20:25:28Z",
-      "updated_at": "2026-12-15T20:25:28Z",
-      "message": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses.",
+      "updated_at": "2026-12-16T01:56:12Z",
+      "message": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
     },
