@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:01:49.467388Z",
+  "generated_at": "2026-12-18T01:51:17.905648Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01MA37A2APHTRAC9CNQQN6MNJP",
+      "provider": "OpenAI",
+      "title": "Issue creating new support requests",
+      "title_zh": "Issue creating new support requests",
+      "status": "monitoring",
+      "impact": "none",
+      "started_at": "2026-12-18T00:02:26Z",
+      "updated_at": "2026-12-18T01:12:11Z",
+      "message": "We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident. Response times may be longer than usual while we address the backlog.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+    }
+  ]
 }
