@@ -5,15 +5,15 @@
 <link>https://fgyuuang.github.io/ai-news-radar</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:31:42 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:01:43 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://fgyuuang.github.io/ai-news-radar/data/feed.xml"/>
 <item>
-<title>向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
@@ -48,12 +48,12 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<title>向 Molmo 3 的 vLLM 添加分段和无文本指向 / Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
@@ -72,20 +72,20 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
+<title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
+</item>
+<item>
 <title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
 <link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
-</item>
-<item>
-<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
 <title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
@@ -102,6 +102,14 @@
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
 <title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
@@ -158,14 +166,6 @@
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 02:00:25 +0000</pubDate>
-</item>
-<item>
-<title>启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it</title>
-<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 </channel>
 </rss>
