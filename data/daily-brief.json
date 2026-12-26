@@ -1,126 +1,8 @@
 {
-  "generated_at": "2026-12-26T16:01:44.058353Z",
+  "generated_at": "2026-12-26T16:31:45.535073Z",
   "window_hours": 24,
-  "total_items": 16,
+  "total_items": 15,
   "items": [
-    {
-      "story_id": "story_9a90d85b147e",
-      "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "source": "Weekly Newsletter",
-      "source_name": "BestBlogs",
-      "sources": [
-        {
-          "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "title_zh": null,
-          "title_en": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "title_original": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d0f473d770b03fcd7ed104eb227847e1203a91cd",
-          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "title_zh": null,
-          "title_en": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "title_original": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Weekly Newsletter"
-      ],
-      "items": [
-        {
-          "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "title_zh": null,
-          "title_en": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "title_original": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d0f473d770b03fcd7ed104eb227847e1203a91cd",
-          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "title_zh": null,
-          "title_en": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "title_original": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "source_name": "BestBlogs",
-          "site_id": "bestblogs",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7177,
-      "importance": 0.7177,
-      "importance_score": 0.7177,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5904,
-        "source_tier": 0.78,
-        "ai_relevance": 0.82,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T16:02:11.259087Z",
-      "latest_at": "2026-12-26T16:01:44.058353Z",
-      "primary_item": {
-        "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
-        "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-        "title_zh": null,
-        "title_en": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-        "title_original": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-        "source": "Weekly Newsletter",
-        "source_name": "BestBlogs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
-      }
-    },
     {
       "story_id": "story_5475b002d4d9",
       "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -142,7 +24,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-26T16:03:19Z",
+          "updated_at": "2026-12-26T16:35:29Z",
           "recency_basis": "updated_at"
         },
         {
@@ -181,7 +63,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-26T16:03:19Z",
+          "updated_at": "2026-12-26T16:35:29Z",
           "recency_basis": "updated_at"
         },
         {
@@ -219,7 +101,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-26T16:03:19Z",
+      "latest_at": "2026-12-26T16:35:29Z",
       "primary_item": {
         "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
         "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -236,7 +118,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -321,15 +203,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5805,
-      "importance": 0.5805,
-      "importance_score": 0.5805,
+      "score": 0.5793,
+      "importance": 0.5793,
+      "importance_score": 0.5793,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9236,
+        "recency": 0.917,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -354,11 +236,129 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
-      "story_id": "story_51080bc31589",
+      "story_id": "story_0b07d1313cfa",
+      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-26T16:34:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T10:06:17.092000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-26T16:34:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T10:06:17.092000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T10:06:17.092000Z",
+      "latest_at": "2026-12-26T16:34:40Z",
+      "primary_item": {
+        "id": "423a451c993415707edcc0d69e42b589b42e8614",
+        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "summary": "OpenAI's security model for exploits, patches and binaries",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-26T16:38:17.365506Z"
+      }
+    },
+    {
+      "story_id": "story_9c4d68aa7cec",
       "title": "患者抵触时，大语言模型放弃安全的医疗建议",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
@@ -382,22 +382,6 @@
           "recency_basis": null
         },
         {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
           "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
           "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
           "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
@@ -409,6 +393,22 @@
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
+          "published_at": "2026-12-26T06:21:09Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
+          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
+          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51058031",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
           "published_at": "2026-12-26T06:21:09Z",
           "updated_at": null,
           "recency_basis": null
@@ -438,22 +438,6 @@
           "recency_basis": null
         },
         {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
           "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
           "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
           "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
@@ -468,19 +452,35 @@
           "published_at": "2026-12-26T06:21:09Z",
           "updated_at": null,
           "recency_basis": null
+        },
+        {
+          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
+          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
+          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51058031",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T06:21:09Z",
+          "updated_at": null,
+          "recency_basis": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5646,
-      "importance": 0.5646,
-      "importance_score": 0.5646,
+      "score": 0.5634,
+      "importance": 0.5634,
+      "importance_score": 0.5634,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9657,
+        "recency": 0.9588,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -505,125 +505,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
-      "story_id": "story_984b71104373",
-      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "primary_url": "https://www.producthunt.com/products/figma",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_718411f6dc13",
+      "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-26T16:03:08Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T16:19:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News · 24h最热",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-26T16:03:08Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T16:19:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5453,
+      "importance": 0.5453,
+      "importance_score": 0.5453,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.997,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-26T16:03:08Z",
+      "earliest_at": "2026-12-26T16:19:19Z",
+      "latest_at": "2026-12-26T16:19:19Z",
       "primary_item": {
-        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "summary": "Design, spec and hand off to code without leaving ChatGPT",
+        "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
+        "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+        "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/figma",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -708,15 +708,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.544,
-      "importance": 0.544,
-      "importance_score": 0.544,
+      "score": 0.5427,
+      "importance": 0.5427,
+      "importance_score": 0.5427,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9901,
+        "recency": 0.983,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -741,7 +741,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -859,15 +859,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5409,
-      "importance": 0.5409,
-      "importance_score": 0.5409,
+      "score": 0.5398,
+      "importance": 0.5398,
+      "importance_score": 0.5398,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.834,
+        "recency": 0.828,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -892,117 +892,116 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
-      "story_id": "story_0b07d1313cfa",
-      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
+      "story_id": "story_0b14993fac81",
+      "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
+      "url": "https://www.producthunt.com/products/pushary",
+      "primary_url": "https://www.producthunt.com/products/pushary",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
+          "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
+          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "summary": "Bring users back when your AI agent needs their OK",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/pushary",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-26T16:03:02Z",
+          "published_at": "2026-12-14T14:08:15Z",
+          "updated_at": "2026-12-26T16:30:23Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
+          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
+          "title": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary — Bring users back when your AI agent needs their OK",
+          "title_zh": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来",
+          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
+          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
+          "summary": "Bring users back when your AI agent needs their OK",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/pushary",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T14:08:15Z",
+          "updated_at": "2026-12-25T16:34:50Z",
+          "recency_basis": "updated_at"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Product Hunt"
       ],
       "items": [
         {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
+          "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
+          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+          "summary": "Bring users back when your AI agent needs their OK",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/pushary",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-26T16:03:02Z",
+          "published_at": "2026-12-14T14:08:15Z",
+          "updated_at": "2026-12-26T16:30:23Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
+          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
+          "title": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary — Bring users back when your AI agent needs their OK",
+          "title_zh": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来",
+          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
+          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
+          "summary": "Bring users back when your AI agent needs their OK",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/pushary",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T14:08:15Z",
+          "updated_at": "2026-12-25T16:34:50Z",
+          "recency_basis": "updated_at"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5941,
+      "importance": 0.5941,
+      "importance_score": 0.5941,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9997,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T10:06:17.092000Z",
-      "latest_at": "2026-12-26T16:03:02Z",
+      "earliest_at": "2026-12-25T16:34:50Z",
+      "latest_at": "2026-12-26T16:30:23Z",
       "primary_item": {
-        "id": "423a451c993415707edcc0d69e42b589b42e8614",
-        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "summary": "OpenAI's security model for exploits, patches and binaries",
+        "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
+        "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
+        "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
+        "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+        "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
+        "summary": "Bring users back when your AI agent needs their OK",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
+        "url": "https://www.producthunt.com/products/pushary",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1010,7 +1009,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -1128,15 +1127,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.532,
-      "importance": 0.532,
-      "importance_score": 0.532,
+      "score": 0.5309,
+      "importance": 0.5309,
+      "importance_score": 0.5309,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7842,
+        "recency": 0.7785,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1161,125 +1160,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
-      }
-    },
-    {
-      "story_id": "story_d8cdae7c3d5a",
-      "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T01:55:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5126,
-      "importance": 0.5126,
-      "importance_score": 0.5126,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8157,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T01:55:21Z",
-      "latest_at": "2026-12-26T01:55:21Z",
-      "primary_item": {
-        "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
-        "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-        "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -1364,15 +1245,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5401,
-      "importance": 0.5401,
-      "importance_score": 0.5401,
+      "score": 0.5389,
+      "importance": 0.5389,
+      "importance_score": 0.5389,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9685,
+        "recency": 0.9616,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1397,7 +1278,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
+      }
+    },
+    {
+      "story_id": "story_984b71104373",
+      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "primary_url": "https://www.producthunt.com/products/figma",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T17:55:40Z",
+          "updated_at": "2026-12-26T16:21:26Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
+          "title_zh": null,
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T17:55:40Z",
+          "updated_at": "2026-12-26T16:21:26Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
+          "title_zh": null,
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9975,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T12:07:26.243000Z",
+      "latest_at": "2026-12-26T16:21:26Z",
+      "primary_item": {
+        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "summary": "Design, spec and hand off to code without leaving ChatGPT",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/figma",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -1482,15 +1481,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5048,
-      "importance": 0.5048,
-      "importance_score": 0.5048,
+      "score": 0.5038,
+      "importance": 0.5038,
+      "importance_score": 0.5038,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7722,
+        "recency": 0.7666,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1515,163 +1514,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
-      "story_id": "story_0b14993fac81",
-      "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-      "url": "https://www.producthunt.com/products/pushary",
-      "primary_url": "https://www.producthunt.com/products/pushary",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-          "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
-          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T16:02:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
-          "title": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来",
-          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-25T16:34:50Z",
-          "recency_basis": "updated_at"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt"
-      ],
-      "items": [
-        {
-          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-          "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
-          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T16:02:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
-          "title": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary — 当您的 AI 代理需要用户同意时，将用户带回来",
-          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-25T16:34:50Z",
-          "recency_basis": "updated_at"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T16:34:50Z",
-      "latest_at": "2026-12-26T16:02:12Z",
-      "primary_item": {
-        "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-        "title": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "title_zh": "Pushary for Partners——当你的人工智能代理需要他们的同意时，让用户回来",
-        "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "summary": "Bring users back when your AI agent needs their OK",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/pushary",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
-      }
-    },
-    {
-      "story_id": "story_e97be0057fcd",
-      "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com",
-      "primary_url": "https://microsprite.com",
+      "story_id": "story_d8cdae7c3d5a",
+      "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "145783573746217ffaaded574fd17cec65be4f14",
-          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://microsprite.com",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T17:03:56Z",
+          "published_at": "2026-12-26T01:55:21Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
-          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51051388",
+          "url": "https://news.ycombinator.com/item?id=51056347",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T17:03:56Z",
+          "published_at": "2026-12-26T01:55:21Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1683,74 +1565,74 @@
       ],
       "items": [
         {
-          "id": "145783573746217ffaaded574fd17cec65be4f14",
-          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://microsprite.com",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T17:03:56Z",
+          "published_at": "2026-12-26T01:55:21Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
-          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
+          "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+          "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51051388",
+          "url": "https://news.ycombinator.com/item?id=51056347",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T17:03:56Z",
+          "published_at": "2026-12-26T01:55:21Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.495,
-      "importance": 0.495,
-      "importance_score": 0.495,
+      "score": 0.5116,
+      "importance": 0.5116,
+      "importance_score": 0.5116,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7178,
+        "recency": 0.8098,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T17:03:56Z",
-      "latest_at": "2026-12-25T17:03:56Z",
+      "earliest_at": "2026-12-26T01:55:21Z",
+      "latest_at": "2026-12-26T01:55:21Z",
       "primary_item": {
-        "id": "145783573746217ffaaded574fd17cec65be4f14",
-        "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-        "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
-        "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-        "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "id": "f516dfc7d95806a5450f78d0c9b2b52fbd43d1b1",
+        "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "title_zh": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+        "title_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+        "title_original": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://microsprite.com",
+        "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 0,
+      "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
@@ -1835,15 +1717,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.496,
-      "importance": 0.496,
-      "importance_score": 0.496,
+      "score": 0.495,
+      "importance": 0.495,
+      "importance_score": 0.495,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7232,
+        "recency": 0.718,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1868,46 +1750,46 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     },
     {
-      "story_id": "story_3d2f50b87570",
-      "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
-      "primary_url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+      "story_id": "story_e97be0057fcd",
+      "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com",
+      "primary_url": "https://microsprite.com",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "2dfb014435a8b84f1a3d42a44b5d5a28829759fd",
-          "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_zh": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
-          "title_en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+          "id": "145783573746217ffaaded574fd17cec65be4f14",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+          "url": "https://microsprite.com",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T16:13:28Z",
+          "published_at": "2026-12-25T17:03:56Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "78a561827930b6c46a7deef0686200d9dae0c1b0",
-          "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_zh": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
-          "title_en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050900",
+          "url": "https://news.ycombinator.com/item?id=51051388",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T16:13:28Z",
+          "published_at": "2026-12-25T17:03:56Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1919,66 +1801,66 @@
       ],
       "items": [
         {
-          "id": "2dfb014435a8b84f1a3d42a44b5d5a28829759fd",
-          "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_zh": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
-          "title_en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+          "id": "145783573746217ffaaded574fd17cec65be4f14",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+          "url": "https://microsprite.com",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T16:13:28Z",
+          "published_at": "2026-12-25T17:03:56Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "78a561827930b6c46a7deef0686200d9dae0c1b0",
-          "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_zh": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
-          "title_en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "title_original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050900",
+          "url": "https://news.ycombinator.com/item?id=51051388",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T16:13:28Z",
+          "published_at": "2026-12-25T17:03:56Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4934,
-      "importance": 0.4934,
-      "importance_score": 0.4934,
+      "score": 0.4941,
+      "importance": 0.4941,
+      "importance_score": 0.4941,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7091,
+        "recency": 0.7126,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T16:13:28Z",
-      "latest_at": "2026-12-25T16:13:28Z",
+      "earliest_at": "2026-12-25T17:03:56Z",
+      "latest_at": "2026-12-25T17:03:56Z",
       "primary_item": {
-        "id": "2dfb014435a8b84f1a3d42a44b5d5a28829759fd",
-        "title": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示 / Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-        "title_zh": "Claude Opus 5.6 为 Threejs、C64、286 和 Atari STE 编写了 Synthwave 演示",
-        "title_en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-        "title_original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+        "id": "145783573746217ffaaded574fd17cec65be4f14",
+        "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+        "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+        "url": "https://microsprite.com",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       },
@@ -1986,7 +1868,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-26T16:08:59.408288Z"
+        "scored_at": "2026-12-26T16:38:17.365506Z"
       }
     }
   ]
