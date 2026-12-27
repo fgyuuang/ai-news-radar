@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:30:47.425634Z",
+  "generated_at": "2026-12-27T03:01:52.291841Z",
   "window_hours": 24,
   "total_items": 11,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8376,
-      "importance": 0.8376,
-      "importance_score": 0.8376,
+      "score": 0.8363,
+      "importance": 0.8363,
+      "importance_score": 0.8363,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9197,
+        "recency": 0.9129,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,276 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
+      }
+    },
+    {
+      "story_id": "story_5475b002d4d9",
+      "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T04:26:12Z",
+          "updated_at": "2026-12-27T03:05:00Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
+          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
+          "title_zh": "AI 4.2 的第二大脑",
+          "title_en": "Second Brain for AI 4.2",
+          "title_original": "Second Brain for AI 4.2",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T04:26:12Z",
+          "updated_at": "2026-12-27T03:05:00Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
+          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
+          "title_zh": "AI 4.2 的第二大脑",
+          "title_en": "Second Brain for AI 4.2",
+          "title_original": "Second Brain for AI 4.2",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T12:07:26.243000Z",
+      "latest_at": "2026-12-27T03:05:00Z",
+      "primary_item": {
+        "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+        "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+        "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T03:07:51.222646Z"
+      }
+    },
+    {
+      "story_id": "story_375f5e3f9318",
+      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "www.biometricupdate.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": null,
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T02:55:38.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
+          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51068225",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.biometricupdate.com"
+      ],
+      "items": [
+        {
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": null,
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T02:55:38.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
+          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51068225",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5705,
+      "importance": 0.5705,
+      "importance_score": 0.5705,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9985,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:38:35Z",
+      "latest_at": "2026-12-27T02:55:38.352000Z",
+      "primary_item": {
+        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "title_en": null,
+        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "source": "www.biometricupdate.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -111,7 +380,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T02:35:11Z",
+          "updated_at": "2026-12-27T03:05:39Z",
           "recency_basis": "updated_at"
         },
         {
@@ -150,7 +419,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T02:35:11Z",
+          "updated_at": "2026-12-27T03:05:39Z",
           "recency_basis": "updated_at"
         },
         {
@@ -188,7 +457,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T02:35:11Z",
+      "latest_at": "2026-12-27T03:05:39Z",
       "primary_item": {
         "id": "858ed1054b1ee5cff125620e283ba47766591df7",
         "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
@@ -205,125 +474,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
-      }
-    },
-    {
-      "story_id": "story_0b07d1313cfa",
-      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T02:35:06Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T02:35:06Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T10:06:17.092000Z",
-      "latest_at": "2026-12-27T02:35:06Z",
-      "primary_item": {
-        "id": "423a451c993415707edcc0d69e42b589b42e8614",
-        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "summary": "OpenAI's security model for exploits, patches and binaries",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -408,15 +559,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5571,
-      "importance": 0.5571,
-      "importance_score": 0.5571,
+      "score": 0.556,
+      "importance": 0.556,
+      "importance_score": 0.556,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7939,
+        "recency": 0.788,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -441,7 +592,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -559,15 +710,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5484,
-      "importance": 0.5484,
-      "importance_score": 0.5484,
+      "score": 0.5473,
+      "importance": 0.5473,
+      "importance_score": 0.5473,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8758,
+        "recency": 0.8693,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -592,7 +743,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -710,15 +861,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5467,
-      "importance": 0.5467,
-      "importance_score": 0.5467,
+      "score": 0.5455,
+      "importance": 0.5455,
+      "importance_score": 0.5455,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8658,
+        "recency": 0.8594,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -743,7 +894,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -861,15 +1012,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5402,
-      "importance": 0.5402,
-      "importance_score": 0.5402,
+      "score": 0.5391,
+      "importance": 0.5391,
+      "importance_score": 0.5391,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.83,
+        "recency": 0.8239,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -894,164 +1045,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
-      "story_id": "story_375f5e3f9318",
-      "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5385,
-      "importance": 0.5385,
-      "importance_score": 0.5385,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9594,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-26T23:38:35Z",
-      "primary_item": {
-        "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-        "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-        "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-        "title_en": "US bill would require identity checks to download certain AI models",
-        "title_original": "US bill would require identity checks to download certain AI models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
-      }
-    },
-    {
-      "story_id": "story_5475b002d4d9",
-      "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "story_id": "story_0b07d1313cfa",
+      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T02:21:13Z",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-27T03:04:57Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T10:06:17.092000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1063,66 +1096,66 @@
       ],
       "items": [
         {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T02:21:13Z",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-27T03:04:57Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T10:06:17.092000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5938,
-      "importance": 0.5938,
-      "importance_score": 0.5938,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9977,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T02:21:13Z",
+      "earliest_at": "2026-12-26T10:06:17.092000Z",
+      "latest_at": "2026-12-27T03:04:57Z",
       "primary_item": {
-        "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-        "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-        "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+        "id": "423a451c993415707edcc0d69e42b589b42e8614",
+        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "summary": "OpenAI's security model for exploits, patches and binaries",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+        "url": "https://www.producthunt.com/products/openai",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1130,7 +1163,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -1215,15 +1248,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5315,
-      "importance": 0.5315,
-      "importance_score": 0.5315,
+      "score": 0.5303,
+      "importance": 0.5303,
+      "importance_score": 0.5303,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9207,
+        "recency": 0.9139,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1248,7 +1281,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     },
     {
@@ -1333,15 +1366,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5156,
-      "importance": 0.5156,
-      "importance_score": 0.5156,
+      "score": 0.5145,
+      "importance": 0.5145,
+      "importance_score": 0.5145,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8325,
+        "recency": 0.8263,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1366,7 +1399,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:36:43.562937Z"
+        "scored_at": "2026-12-27T03:07:51.222646Z"
       }
     }
   ]
