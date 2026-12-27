@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T06:01:42.829630Z",
+  "generated_at": "2026-12-27T07:31:42.372792Z",
   "window_hours": 24,
-  "total_items": 14,
+  "total_items": 13,
   "items": [
     {
       "story_id": "story_62ace855bc18",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8294,
-      "importance": 0.8294,
-      "importance_score": 0.8294,
+      "score": 0.826,
+      "importance": 0.826,
+      "importance_score": 0.826,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8742,
+        "recency": 0.8555,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7613,
-      "importance": 0.7613,
-      "importance_score": 0.7613,
+      "score": 0.7576,
+      "importance": 0.7576,
+      "importance_score": 0.7576,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.965,
+        "recency": 0.9443,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +173,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
+      }
+    },
+    {
+      "story_id": "story_5475b002d4d9",
+      "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T04:26:12Z",
+          "updated_at": "2026-12-27T07:35:49Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
+          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
+          "title_zh": "AI 4.2 的第二大脑",
+          "title_en": "Second Brain for AI 4.2",
+          "title_original": "Second Brain for AI 4.2",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T04:26:12Z",
+          "updated_at": "2026-12-27T07:35:49Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
+          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
+          "title_zh": "AI 4.2 的第二大脑",
+          "title_en": "Second Brain for AI 4.2",
+          "title_original": "Second Brain for AI 4.2",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T12:07:26.243000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T12:07:26.243000Z",
+      "latest_at": "2026-12-27T07:35:49Z",
+      "primary_item": {
+        "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
+        "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
+        "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
+        "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -197,7 +315,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T06:03:27Z",
+          "updated_at": "2026-12-27T07:34:49Z",
           "recency_basis": "updated_at"
         },
         {
@@ -236,7 +354,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T06:03:27Z",
+          "updated_at": "2026-12-27T07:34:49Z",
           "recency_basis": "updated_at"
         },
         {
@@ -274,7 +392,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T10:06:17.092000Z",
-      "latest_at": "2026-12-27T06:03:27Z",
+      "latest_at": "2026-12-27T07:34:49Z",
       "primary_item": {
         "id": "423a451c993415707edcc0d69e42b589b42e8614",
         "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
@@ -291,125 +409,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
-      }
-    },
-    {
-      "story_id": "story_5475b002d4d9",
-      "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T05:50:48Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-          "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-          "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-          "summary": "One open-source memory for Claude, ChatGPT and Cursor",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T05:50:48Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
-          "title": "AI 4.2 的第二大脑 / Second Brain for AI 4.2",
-          "title_zh": "AI 4.2 的第二大脑",
-          "title_en": "Second Brain for AI 4.2",
-          "title_original": "Second Brain for AI 4.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5937,
-      "importance": 0.5937,
-      "importance_score": 0.5937,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9974,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T05:50:48Z",
-      "primary_item": {
-        "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
-        "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_zh": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存",
-        "title_en": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "title_original": "Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
-        "summary": "One open-source memory for Claude, ChatGPT and Cursor",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -437,7 +437,7 @@
           "recency_basis": null
         },
         {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
           "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
           "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
           "title_en": "US bill would require identity checks to download certain AI models",
@@ -445,9 +445,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T23:38:35Z",
           "updated_at": null,
           "recency_basis": null
@@ -471,7 +471,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.biometricupdate.com"
       ],
@@ -493,7 +493,7 @@
           "recency_basis": null
         },
         {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
           "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
           "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
           "title_en": "US bill would require identity checks to download certain AI models",
@@ -501,9 +501,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T23:38:35Z",
           "updated_at": null,
           "recency_basis": null
@@ -527,15 +527,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5629,
-      "importance": 0.5629,
-      "importance_score": 0.5629,
+      "score": 0.5592,
+      "importance": 0.5592,
+      "importance_score": 0.5592,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9562,
+        "recency": 0.9357,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -560,7 +560,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -645,15 +645,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.55,
-      "importance": 0.55,
-      "importance_score": 0.55,
+      "score": 0.5471,
+      "importance": 0.5471,
+      "importance_score": 0.5471,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7546,
+        "recency": 0.7384,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -678,7 +678,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -763,15 +763,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5413,
-      "importance": 0.5413,
-      "importance_score": 0.5413,
+      "score": 0.5375,
+      "importance": 0.5375,
+      "importance_score": 0.5375,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.975,
+        "recency": 0.9541,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -796,7 +796,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -914,15 +914,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5406,
-      "importance": 0.5406,
-      "importance_score": 0.5406,
+      "score": 0.5374,
+      "importance": 0.5374,
+      "importance_score": 0.5374,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8325,
+        "recency": 0.8146,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -947,7 +947,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -1065,15 +1065,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5389,
-      "importance": 0.5389,
-      "importance_score": 0.5389,
+      "score": 0.5358,
+      "importance": 0.5358,
+      "importance_score": 0.5358,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.823,
+        "recency": 0.8054,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1098,7 +1098,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -1122,7 +1122,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T05:48:33Z",
+          "updated_at": "2026-12-27T07:22:01Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1161,7 +1161,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T05:48:33Z",
+          "updated_at": "2026-12-27T07:22:01Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1183,15 +1183,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5936,
-      "importance": 0.5936,
-      "importance_score": 0.5936,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9968,
+        "recency": 0.9977,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1199,7 +1199,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T05:48:33Z",
+      "latest_at": "2026-12-27T07:22:01Z",
       "primary_item": {
         "id": "858ed1054b1ee5cff125620e283ba47766591df7",
         "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
@@ -1216,158 +1216,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
-      }
-    },
-    {
-      "story_id": "story_9c4d68aa7cec",
-      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "www.science.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": null,
-          "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.science.org"
-      ],
-      "items": [
-        {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": null,
-          "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "LLM在患者抵制下放弃安全医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_zh": "LLM在患者抵制下放弃安全医疗建议",
-          "title_en": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "title_original": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5328,
-      "importance": 0.5328,
-      "importance_score": 0.5328,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.789,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T06:21:09Z",
-      "latest_at": "2026-12-26T13:36:49.094000Z",
-      "primary_item": {
-        "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-        "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "title_en": null,
-        "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-        "source": "www.science.org",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -1452,15 +1301,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5233,
-      "importance": 0.5233,
-      "importance_score": 0.5233,
+      "score": 0.52,
+      "importance": 0.52,
+      "importance_score": 0.52,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8752,
+        "recency": 0.8564,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1485,7 +1334,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -1570,15 +1419,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5082,
-      "importance": 0.5082,
-      "importance_score": 0.5082,
+      "score": 0.5052,
+      "importance": 0.5052,
+      "importance_score": 0.5052,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7913,
+        "recency": 0.7743,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1603,7 +1452,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     },
     {
@@ -1688,15 +1537,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5364,
-      "importance": 0.5364,
-      "importance_score": 0.5364,
+      "score": 0.5328,
+      "importance": 0.5328,
+      "importance_score": 0.5328,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.948,
+        "recency": 0.9277,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1721,7 +1570,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T06:08:04.863800Z"
+        "scored_at": "2026-12-27T07:39:43.852111Z"
       }
     }
   ]
