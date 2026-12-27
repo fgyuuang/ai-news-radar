@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:01:42.243110Z",
+  "generated_at": "2026-12-27T08:31:44.448178Z",
   "window_hours": 24,
   "total_items": 14,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8493,
+        "recency": 0.8432,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7564,
-      "importance": 0.7564,
-      "importance_score": 0.7564,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9375,
+        "recency": 0.9308,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +173,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -197,7 +197,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T08:06:41Z",
+          "updated_at": "2026-12-27T08:32:48Z",
           "recency_basis": "updated_at"
         },
         {
@@ -236,7 +236,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T08:06:41Z",
+          "updated_at": "2026-12-27T08:32:48Z",
           "recency_basis": "updated_at"
         },
         {
@@ -274,7 +274,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T08:06:41Z",
+      "latest_at": "2026-12-27T08:32:48Z",
       "primary_item": {
         "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
         "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -291,46 +291,197 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
-      "story_id": "story_984b71104373",
-      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "primary_url": "https://www.producthunt.com/products/figma",
+      "story_id": "story_97679ed5dd68",
+      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+      "url": "https://osaidefense.org",
+      "primary_url": "https://osaidefense.org",
+      "source": "osaidefense.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_en": null,
+          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "osaidefense.org"
+      ],
+      "items": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_en": null,
+          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
+          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5687,
+      "importance": 0.5687,
+      "importance_score": 0.5687,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9884,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:16:32Z",
+      "latest_at": "2026-12-27T07:43:21.776000Z",
+      "primary_item": {
+        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "title_en": null,
+        "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://osaidefense.org",
+        "source": "osaidefense.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T08:41:29.154509Z"
+      }
+    },
+    {
+      "story_id": "story_0b07d1313cfa",
+      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T08:00:37Z",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-27T08:24:57Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
           "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T10:06:17.092000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -342,66 +493,66 @@
       ],
       "items": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T08:00:37Z",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-27T08:24:57Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
           "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T12:07:26.243000Z",
+          "published_at": "2026-12-26T10:06:17.092000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5939,
+      "importance": 0.5939,
+      "importance_score": 0.5939,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9997,
+        "recency": 0.9984,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T08:00:37Z",
+      "earliest_at": "2026-12-26T10:06:17.092000Z",
+      "latest_at": "2026-12-27T08:24:57Z",
       "primary_item": {
-        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "summary": "Design, spec and hand off to code without leaving ChatGPT",
+        "id": "423a451c993415707edcc0d69e42b589b42e8614",
+        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "summary": "OpenAI's security model for exploits, patches and binaries",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/figma",
+        "url": "https://www.producthunt.com/products/openai",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -409,7 +560,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -527,15 +678,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.558,
-      "importance": 0.558,
-      "importance_score": 0.558,
+      "score": 0.5568,
+      "importance": 0.5568,
+      "importance_score": 0.5568,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.929,
+        "recency": 0.9223,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -560,7 +711,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -645,15 +796,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5462,
-      "importance": 0.5462,
-      "importance_score": 0.5462,
+      "score": 0.5452,
+      "importance": 0.5452,
+      "importance_score": 0.5452,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7331,
+        "recency": 0.7278,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -678,7 +829,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -763,15 +914,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5375,
-      "importance": 0.5375,
-      "importance_score": 0.5375,
+      "score": 0.5363,
+      "importance": 0.5363,
+      "importance_score": 0.5363,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.954,
+        "recency": 0.9471,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -796,7 +947,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -914,15 +1065,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5364,
-      "importance": 0.5364,
-      "importance_score": 0.5364,
+      "score": 0.5353,
+      "importance": 0.5353,
+      "importance_score": 0.5353,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8088,
+        "recency": 0.8029,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -947,125 +1098,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
-      }
-    },
-    {
-      "story_id": "story_97679ed5dd68",
-      "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org",
-      "primary_url": "https://osaidefense.org",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
-          "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070257",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:16:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5363,
-      "importance": 0.5363,
-      "importance_score": 0.5363,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9472,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:16:32Z",
-      "latest_at": "2026-12-27T04:16:32Z",
-      "primary_item": {
-        "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-        "title": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能 / OSAI Defense: AI You Control, Not AI That Controls You",
-        "title_zh": "OSAI 防御：你控制的人工智能，而不是控制你的人工智能",
-        "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-        "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://osaidefense.org",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -1183,15 +1216,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5347,
-      "importance": 0.5347,
-      "importance_score": 0.5347,
+      "score": 0.5337,
+      "importance": 0.5337,
+      "importance_score": 0.5337,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7996,
+        "recency": 0.7938,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1216,46 +1249,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
-      "story_id": "story_0b07d1313cfa",
-      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
+      "story_id": "story_984b71104373",
+      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "primary_url": "https://www.producthunt.com/products/figma",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/figma",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
+          "published_at": "2026-12-15T17:55:40Z",
           "updated_at": "2026-12-27T08:00:37Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
           "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/figma",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
+          "published_at": "2026-12-26T12:07:26.243000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1267,66 +1300,66 @@
       ],
       "items": [
         {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/figma",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
+          "published_at": "2026-12-15T17:55:40Z",
           "updated_at": "2026-12-27T08:00:37Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
           "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/figma",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T10:06:17.092000Z",
+          "published_at": "2026-12-26T12:07:26.243000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5929,
+      "importance": 0.5929,
+      "importance_score": 0.5929,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9997,
+        "recency": 0.9925,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T10:06:17.092000Z",
+      "earliest_at": "2026-12-26T12:07:26.243000Z",
       "latest_at": "2026-12-27T08:00:37Z",
       "primary_item": {
-        "id": "423a451c993415707edcc0d69e42b589b42e8614",
-        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "summary": "OpenAI's security model for exploits, patches and binaries",
+        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "summary": "Design, spec and hand off to code without leaving ChatGPT",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
+        "url": "https://www.producthunt.com/products/figma",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1334,243 +1367,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
-      }
-    },
-    {
-      "story_id": "story_98ab8f987a61",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a610c63b080fe078846c67df6825fa2d996eddf1",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "a610c63b080fe078846c67df6825fa2d996eddf1",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5188,
-      "importance": 0.5188,
-      "importance_score": 0.5188,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8503,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T20:47:43.093000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_en": null,
-        "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
-      }
-    },
-    {
-      "story_id": "story_d7f5bbeaf54a",
-      "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "primary_url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
-          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-          "title_zh": "德国配音演员担心被人工智能称为不复存在",
-          "title_en": "German voice actors who fear being dubbed out of existence by AI",
-          "title_original": "German voice actors who fear being dubbed out of existence by AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T13:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
-          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-          "title_zh": "德国配音演员担心被人工智能称为不复存在",
-          "title_en": "German voice actors who fear being dubbed out of existence by AI",
-          "title_original": "German voice actors who fear being dubbed out of existence by AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51060978",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T13:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
-          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-          "title_zh": "德国配音演员担心被人工智能称为不复存在",
-          "title_en": "German voice actors who fear being dubbed out of existence by AI",
-          "title_original": "German voice actors who fear being dubbed out of existence by AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T13:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
-          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-          "title_zh": "德国配音演员担心被人工智能称为不复存在",
-          "title_en": "German voice actors who fear being dubbed out of existence by AI",
-          "title_original": "German voice actors who fear being dubbed out of existence by AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51060978",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T13:48:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5042,
-      "importance": 0.5042,
-      "importance_score": 0.5042,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7687,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T13:48:56Z",
-      "latest_at": "2026-12-26T13:48:56Z",
-      "primary_item": {
-        "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
-        "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
-        "title_zh": "德国配音演员担心被人工智能称为不复存在",
-        "title_en": "German voice actors who fear being dubbed out of existence by AI",
-        "title_original": "German voice actors who fear being dubbed out of existence by AI",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     },
     {
@@ -1655,15 +1452,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
+      "score": 0.5304,
+      "importance": 0.5304,
+      "importance_score": 0.5304,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.921,
+        "recency": 0.9144,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1688,7 +1485,243 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T08:11:17.695532Z"
+        "scored_at": "2026-12-27T08:41:29.154509Z"
+      }
+    },
+    {
+      "story_id": "story_98ab8f987a61",
+      "title": "Ask HN: 你希望如何在人工智能时代创业？",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "primary_url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_en": null,
+          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T20:47:43.093000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a610c63b080fe078846c67df6825fa2d996eddf1",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
+          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
+          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T17:23:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_en": null,
+          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T20:47:43.093000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a610c63b080fe078846c67df6825fa2d996eddf1",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
+          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
+          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T17:23:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5177,
+      "importance": 0.5177,
+      "importance_score": 0.5177,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8441,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T17:23:59Z",
+      "latest_at": "2026-12-26T20:47:43.093000Z",
+      "primary_item": {
+        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+        "title": "Ask HN: 你希望如何在人工智能时代创业？",
+        "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+        "title_en": null,
+        "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51063812",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T08:41:29.154509Z"
+      }
+    },
+    {
+      "story_id": "story_d7f5bbeaf54a",
+      "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "primary_url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "title_zh": "德国配音演员担心被人工智能称为不复存在",
+          "title_en": "German voice actors who fear being dubbed out of existence by AI",
+          "title_original": "German voice actors who fear being dubbed out of existence by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T13:48:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "title_zh": "德国配音演员担心被人工智能称为不复存在",
+          "title_en": "German voice actors who fear being dubbed out of existence by AI",
+          "title_original": "German voice actors who fear being dubbed out of existence by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51060978",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T13:48:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "title_zh": "德国配音演员担心被人工智能称为不复存在",
+          "title_en": "German voice actors who fear being dubbed out of existence by AI",
+          "title_original": "German voice actors who fear being dubbed out of existence by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T13:48:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "title_zh": "德国配音演员担心被人工智能称为不复存在",
+          "title_en": "German voice actors who fear being dubbed out of existence by AI",
+          "title_original": "German voice actors who fear being dubbed out of existence by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51060978",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T13:48:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5032,
+      "importance": 0.5032,
+      "importance_score": 0.5032,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7632,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T13:48:56Z",
+      "latest_at": "2026-12-26T13:48:56Z",
+      "primary_item": {
+        "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
+        "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+        "title_zh": "德国配音演员担心被人工智能称为不复存在",
+        "title_en": "German voice actors who fear being dubbed out of existence by AI",
+        "title_original": "German voice actors who fear being dubbed out of existence by AI",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T08:41:29.154509Z"
       }
     }
   ]
