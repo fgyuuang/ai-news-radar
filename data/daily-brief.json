@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T10:31:42.393681Z",
+  "generated_at": "2026-12-27T11:01:42.078298Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 15,
   "items": [
     {
       "story_id": "story_62ace855bc18",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8195,
-      "importance": 0.8195,
-      "importance_score": 0.8195,
+      "score": 0.8184,
+      "importance": 0.8184,
+      "importance_score": 0.8184,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8192,
+        "recency": 0.8133,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -139,21 +139,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7504,
-      "importance": 0.7504,
-      "importance_score": 0.7504,
+      "score": 0.7492,
+      "importance": 0.7492,
+      "importance_score": 0.7492,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9043,
+        "recency": 0.8978,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-27T03:33:35Z",
       "latest_at": "2026-12-27T03:33:35Z",
@@ -173,7 +172,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
+      }
+    },
+    {
+      "story_id": "story_dc76ee4e1b97",
+      "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "url": "https://github.com/lusor-ai/lusor",
+      "primary_url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "lusor-ai /      lusor",
+          "title_zh": null,
+          "title_en": "lusor-ai /      lusor",
+          "title_original": "lusor-ai /      lusor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T10:49:49.993000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "lusor-ai /      lusor",
+          "title_zh": null,
+          "title_en": "lusor-ai /      lusor",
+          "title_original": "lusor-ai /      lusor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T10:49:49.993000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T10:49:49.993000Z",
+      "latest_at": "2026-12-27T11:01:42.078298Z",
+      "primary_item": {
+        "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+        "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+        "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/lusor-ai/lusor",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -197,7 +314,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T10:13:28Z",
+          "updated_at": "2026-12-27T10:48:21Z",
           "recency_basis": "updated_at"
         },
         {
@@ -236,7 +353,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T10:13:28Z",
+          "updated_at": "2026-12-27T10:48:21Z",
           "recency_basis": "updated_at"
         },
         {
@@ -258,15 +375,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5934,
-      "importance": 0.5934,
-      "importance_score": 0.5934,
+      "score": 0.5936,
+      "importance": 0.5936,
+      "importance_score": 0.5936,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9956,
+        "recency": 0.9968,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -274,7 +391,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T12:07:26.243000Z",
-      "latest_at": "2026-12-27T10:13:28Z",
+      "latest_at": "2026-12-27T10:48:21Z",
       "primary_item": {
         "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
         "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -291,7 +408,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
+      }
+    },
+    {
+      "story_id": "story_0803ea6a2b9d",
+      "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+      "url": "https://github.com/openai/whisper",
+      "primary_url": "https://github.com/openai/whisper",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "title_zh": "开放/耳语",
+          "title_en": "openai /      whisper",
+          "title_original": "openai /      whisper",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T10:49:49.993000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "title_zh": "开放/耳语",
+          "title_en": "openai /      whisper",
+          "title_original": "openai /      whisper",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T10:49:49.993000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T10:49:49.993000Z",
+      "latest_at": "2026-12-27T11:01:42.078298Z",
+      "primary_item": {
+        "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
+        "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+        "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/openai/whisper",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -409,15 +644,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5637,
-      "importance": 0.5637,
-      "importance_score": 0.5637,
+      "score": 0.5624,
+      "importance": 0.5624,
+      "importance_score": 0.5624,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9603,
+        "recency": 0.9534,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -442,7 +677,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -527,15 +762,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5878,
-      "importance": 0.5878,
-      "importance_score": 0.5878,
+      "score": 0.5865,
+      "importance": 0.5865,
+      "importance_score": 0.5865,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9643,
+        "recency": 0.9574,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -560,7 +795,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -678,15 +913,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5521,
-      "importance": 0.5521,
-      "importance_score": 0.5521,
+      "score": 0.5509,
+      "importance": 0.5509,
+      "importance_score": 0.5509,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.896,
+        "recency": 0.8896,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -711,7 +946,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -796,15 +1031,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5426,
-      "importance": 0.5426,
-      "importance_score": 0.5426,
+      "score": 0.5413,
+      "importance": 0.5413,
+      "importance_score": 0.5413,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9821,
+        "recency": 0.975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -829,125 +1064,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
-      }
-    },
-    {
-      "story_id": "story_570ef72d3e62",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://news.ycombinator.com/item?id=51070459",
-      "primary_url": "https://news.ycombinator.com/item?id=51070459",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5314,
-      "importance": 0.5314,
-      "importance_score": 0.5314,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9202,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T04:46:00Z",
-      "primary_item": {
-        "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-        "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51070459",
-        "source": "hackernews",
-        "source_name": "NewsNow"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -1065,15 +1182,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5312,
-      "importance": 0.5312,
-      "importance_score": 0.5312,
+      "score": 0.5302,
+      "importance": 0.5302,
+      "importance_score": 0.5302,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7801,
+        "recency": 0.7745,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1098,7 +1215,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
+      }
+    },
+    {
+      "story_id": "story_570ef72d3e62",
+      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://news.ycombinator.com/item?id=51070459",
+      "primary_url": "https://news.ycombinator.com/item?id=51070459",
+      "source": "hackernews",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5302,
+      "importance": 0.5302,
+      "importance_score": 0.5302,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9135,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T04:46:00Z",
+      "primary_item": {
+        "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+        "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+        "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51070459",
+        "source": "hackernews",
+        "source_name": "NewsNow"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -1216,15 +1451,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5296,
-      "importance": 0.5296,
-      "importance_score": 0.5296,
+      "score": 0.5286,
+      "importance": 0.5286,
+      "importance_score": 0.5286,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7712,
+        "recency": 0.7657,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1249,7 +1484,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -1334,15 +1569,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5134,
-      "importance": 0.5134,
-      "importance_score": 0.5134,
+      "score": 0.5124,
+      "importance": 0.5124,
+      "importance_score": 0.5124,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8201,
+        "recency": 0.8142,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1367,7 +1602,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -1452,15 +1687,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4993,
-      "importance": 0.4993,
-      "importance_score": 0.4993,
+      "score": 0.4983,
+      "importance": 0.4983,
+      "importance_score": 0.4983,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7415,
+        "recency": 0.7361,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1485,7 +1720,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     },
     {
@@ -1570,15 +1805,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5257,
-      "importance": 0.5257,
-      "importance_score": 0.5257,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8884,
+        "recency": 0.882,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1603,7 +1838,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T10:38:07.121328Z"
+        "scored_at": "2026-12-27T11:07:18.073422Z"
       }
     }
   ]
