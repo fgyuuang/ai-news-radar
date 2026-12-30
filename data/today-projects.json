@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-30T10:36:26.015019Z",
+  "generated_at": "2026-12-30T11:07:06.281933Z",
   "date": "2026-12-30",
   "total_items": 4,
   "items": [
+    {
+      "id": "project_1fb256ce62b7",
+      "project_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「Cursor plugin specification and official plugins」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Cursor plugin specification and official plugins\") and judge whether it fits a task you have on hand.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-30T11:01:42.423035Z"
+    },
+    {
+      "id": "project_6314c0cc0c3d",
+      "project_name": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "summary": "Build reusable AI workflows for image, video and 3D",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「Build reusable AI workflows for image, video and 3D」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Build reusable AI workflows for image, video and 3D\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T09:56:25Z",
+      "updated_at": "2026-12-30T11:05:45Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-30T11:06:48.939811Z"
+    },
     {
       "id": "project_89c956ab1bb3",
       "project_name": "0x0funky/agent-sprite-forge",
@@ -15,49 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-30T10:31:42.902539Z"
+      "observed_at": "2026-12-30T11:01:42.423035Z"
     },
     {
-      "id": "project_6314c0cc0c3d",
-      "project_name": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "summary": "Build reusable AI workflows for image, video and 3D",
+      "id": "project_01d212683d74",
+      "project_name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Build reusable AI workflows for image, video and 3D」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Build reusable AI workflows for image, video and 3D\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-29T09:56:25Z",
-      "updated_at": "2026-12-30T10:11:26Z",
+      "recommend_reason_zh": "体验它主打的「Schedule recurring AI coding tasks in JetBrains IDEs」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Schedule recurring AI coding tasks in JetBrains IDEs\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T07:13:40Z",
+      "updated_at": "2026-12-30T10:30:52Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-30T10:36:07.060361Z"
-    },
-    {
-      "id": "project_48e2323d9000",
-      "project_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「Autonomous Hacking Agent for Red Team」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": "Take a look at what this open-source project offers (\"Autonomous Hacking Agent for Red Team\") and judge whether it fits a task you have on hand.",
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-30T10:31:42.902539Z"
-    },
-    {
-      "id": "project_f9404fa179d1",
-      "project_name": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "summary": "Coding-agent harnesses, adapted to control robots",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Coding-agent harnesses, adapted to control robots」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Coding-agent harnesses, adapted to control robots\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-28T13:25:05Z",
-      "updated_at": "2026-12-30T10:31:30Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-30T10:36:07.060361Z"
+      "observed_at": "2026-12-30T11:06:48.939811Z"
     }
   ],
   "sources": [
@@ -65,8 +65,8 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 11,
-      "duration_ms": 1457,
+      "item_count": 16,
+      "duration_ms": 1772,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 699,
+      "duration_ms": 784,
       "error": null
     }
   ]
