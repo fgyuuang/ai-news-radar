@@ -1,24 +1,81 @@
 {
-  "generated_at": "2026-12-30T16:40:36.478228Z",
+  "generated_at": "2026-12-31T01:36:07.700599Z",
   "date": "2026-12-31",
-  "total_items": 0,
-  "items": [],
+  "total_items": 4,
+  "items": [
+    {
+      "id": "project_1fb256ce62b7",
+      "project_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「Cursor plugin specification and official plugins」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Cursor plugin specification and official plugins\") and judge whether it fits a task you have on hand.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-31T01:31:53.672384Z"
+    },
+    {
+      "id": "project_f9404fa179d1",
+      "project_name": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "summary": "Coding-agent harnesses, adapted to control robots",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「Coding-agent harnesses, adapted to control robots」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Coding-agent harnesses, adapted to control robots\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-28T13:25:05Z",
+      "updated_at": "2026-12-30T19:36:16Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-31T01:35:57.247419Z"
+    },
+    {
+      "id": "project_89c956ab1bb3",
+      "project_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": "Take a look at what this open-source project offers (\"Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser\") and judge whether it fits a task you have on hand.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-31T01:31:53.672384Z"
+    },
+    {
+      "id": "project_6314c0cc0c3d",
+      "project_name": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "summary": "Build reusable AI workflows for image, video and 3D",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「Build reusable AI workflows for image, video and 3D」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Build reusable AI workflows for image, video and 3D\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T09:56:25Z",
+      "updated_at": "2026-12-31T00:05:47Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-31T01:35:57.247419Z"
+    }
+  ],
   "sources": [
     {
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 24813,
-      "error": "HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /trending?since=daily (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+      "ok": true,
+      "item_count": 16,
+      "duration_ms": 837,
+      "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 24814,
-      "error": "HTTPSConnectionPool(host='www.producthunt.com', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+      "ok": true,
+      "item_count": 50,
+      "duration_ms": 568,
+      "error": null
     }
   ]
 }
