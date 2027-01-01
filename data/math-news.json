@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T05:21:42.838388+00:00",
+  "generated_at": "2027-01-01T05:45:08.976765+00:00",
   "window_hours": 168,
   "archive_days": 90,
   "ranking_policy": "Source priority plus recency; curated view balances topics and caps each source. Not popularity or proof verification.",
-  "recent_count": 348,
+  "recent_count": 414,
   "sources": [
     {
       "id": "terrytao",
       "name": "Terence Tao — What’s New",
       "url": "https://terrytao.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
@@ -19,7 +19,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-21T21:14:51+00:00",
       "note": null,
-      "duration_ms": 2221,
+      "duration_ms": 1376,
       "recent_count": 0
     },
     {
@@ -27,7 +27,7 @@
       "name": "Proofs and Prompts",
       "url": "https://proofsandprompts.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -36,7 +36,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-23T15:00:00+00:00",
       "note": null,
-      "duration_ms": 1963,
+      "duration_ms": 2369,
       "recent_count": 0
     },
     {
@@ -44,7 +44,7 @@
       "name": "VibeMathed",
       "url": "https://vibemathed.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -53,7 +53,7 @@
       "item_count": 30,
       "latest_published_at": "2026-12-27T12:00:00+00:00",
       "note": null,
-      "duration_ms": 1008,
+      "duration_ms": 2269,
       "recent_count": 7
     },
     {
@@ -61,7 +61,7 @@
       "name": "Gowers’s Weblog",
       "url": "https://gowers.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
@@ -70,7 +70,7 @@
       "item_count": 25,
       "latest_published_at": "2026-10-16T10:29:30+00:00",
       "note": null,
-      "duration_ms": 1760,
+      "duration_ms": 2209,
       "recent_count": 0
     },
     {
@@ -78,7 +78,7 @@
       "name": "Xena Project",
       "url": "https://xenaproject.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "formal"
       ],
@@ -87,7 +87,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-22T10:24:59+00:00",
       "note": null,
-      "duration_ms": 1857,
+      "duration_ms": 1795,
       "recent_count": 0
     },
     {
@@ -95,7 +95,7 @@
       "name": "MathArena",
       "url": "https://matharena.ai/blogs",
       "method": "matharena",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -103,168 +103,168 @@
       "ok": false,
       "item_count": 0,
       "error": "ValueError",
-      "duration_ms": 2076,
+      "duration_ms": 1691,
       "recent_count": 0
     },
     {
       "id": "arxiv-math-nt",
       "name": "arXiv · 数论",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1618,
-      "recent_count": 48
+      "duration_ms": 1191,
+      "recent_count": 56
     },
     {
       "id": "arxiv-math-co",
       "name": "arXiv · 组合数学",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1906,
-      "recent_count": 48
+      "duration_ms": 1340,
+      "recent_count": 56
     },
     {
       "id": "arxiv-math-ag",
       "name": "arXiv · 代数几何",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1534,
-      "recent_count": 48
+      "duration_ms": 1094,
+      "recent_count": 56
     },
     {
       "id": "arxiv-math-pr",
       "name": "arXiv · 概率",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1791,
-      "recent_count": 48
+      "duration_ms": 1298,
+      "recent_count": 56
     },
     {
       "id": "arxiv-math-na",
       "name": "arXiv · 数值分析",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1981,
-      "recent_count": 40
+      "duration_ms": 1085,
+      "recent_count": 48
     },
     {
       "id": "arxiv-math-lo",
       "name": "arXiv · 数理逻辑",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
       "ok": true,
       "item_count": 8,
-      "latest_published_at": "2026-12-31T00:00:00+00:00",
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
       "note": null,
-      "duration_ms": 2289,
-      "recent_count": 40
+      "duration_ms": 896,
+      "recent_count": 48
     },
     {
       "id": "arxiv-cs-ai",
       "name": "arXiv · AI for Math · cs.AI",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 0,
-      "latest_published_at": null,
-      "note": "no_matching_updates",
-      "duration_ms": 1500,
-      "recent_count": 24
+      "item_count": 3,
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
+      "note": null,
+      "duration_ms": 3445,
+      "recent_count": 26
     },
     {
       "id": "arxiv-cs-lg",
       "name": "arXiv · AI for Math · cs.LG",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 0,
-      "latest_published_at": null,
-      "note": "no_matching_updates",
-      "duration_ms": 1396,
-      "recent_count": 19
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
+      "note": null,
+      "duration_ms": 2276,
+      "recent_count": 27
     },
     {
       "id": "arxiv-cs-cl",
       "name": "arXiv · AI for Math · cs.CL",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
       "ok": true,
-      "item_count": 0,
-      "latest_published_at": null,
-      "note": "no_matching_updates",
-      "duration_ms": 1599,
-      "recent_count": 25
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T05:00:00+00:00",
+      "note": null,
+      "duration_ms": 2639,
+      "recent_count": 33
     },
     {
       "id": "quanta-math",
       "name": "Quanta · Mathematics",
       "url": "https://www.quantamagazine.org/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
@@ -273,7 +273,7 @@
       "item_count": 5,
       "latest_published_at": "2026-12-23T15:18:59+00:00",
       "note": null,
-      "duration_ms": 666,
+      "duration_ms": 729,
       "recent_count": 0
     },
     {
@@ -281,7 +281,7 @@
       "name": "Gil Kalai · Combinatorics and more",
       "url": "https://gilkalai.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "frontier"
       ],
@@ -290,7 +290,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-25T14:08:38+00:00",
       "note": null,
-      "duration_ms": 1135,
+      "duration_ms": 1945,
       "recent_count": 1
     },
     {
@@ -298,7 +298,7 @@
       "name": "Google DeepMind · 数学研究",
       "url": "https://deepmind.google/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -307,7 +307,7 @@
       "item_count": 4,
       "latest_published_at": "2026-11-23T16:59:40+00:00",
       "note": null,
-      "duration_ms": 1215,
+      "duration_ms": 1952,
       "recent_count": 0
     },
     {
@@ -315,7 +315,7 @@
       "name": "Google Research · 数学研究",
       "url": "https://research.google/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -324,7 +324,7 @@
       "item_count": 1,
       "latest_published_at": "2026-12-18T19:40:00+00:00",
       "note": null,
-      "duration_ms": 1847,
+      "duration_ms": 2128,
       "recent_count": 0
     },
     {
@@ -332,7 +332,7 @@
       "name": "Microsoft Research · 数学与证明",
       "url": "https://www.microsoft.com/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "ai_math"
       ],
@@ -341,7 +341,7 @@
       "item_count": 2,
       "latest_published_at": "2026-11-12T21:31:57+00:00",
       "note": null,
-      "duration_ms": 2136,
+      "duration_ms": 1944,
       "recent_count": 0
     },
     {
@@ -349,7 +349,7 @@
       "name": "Lean 4 · Releases",
       "url": "https://github.com/leanprover/lean4/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "formal",
         "tools"
@@ -359,7 +359,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-19T11:49:11+00:00",
       "note": null,
-      "duration_ms": 960,
+      "duration_ms": 1042,
       "recent_count": 0
     },
     {
@@ -367,7 +367,7 @@
       "name": "LeanDojo · Releases",
       "url": "https://github.com/lean-dojo/LeanDojo/",
       "method": "rss",
-      "checked_at": "2027-01-01T05:21:42.838388+00:00",
+      "checked_at": "2027-01-01T05:45:08.976765+00:00",
       "topics": [
         "formal",
         "tools",
@@ -378,11 +378,1800 @@
       "item_count": 10,
       "latest_published_at": "2025-06-13T16:25:33+00:00",
       "note": null,
-      "duration_ms": 1828,
+      "duration_ms": 1662,
       "recent_count": 0
     }
   ],
   "items": [
+    {
+      "id": "2c27859898df8ca1d824",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Proof of the Polynomial Identity Underlying the $\\vec M$-Versions of the Andrews-Gordon Identities",
+      "url": "https://arxiv.org/abs/2612.49327",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We prove Conjecture 3.2 of arXiv:2609.07490, the polynomial identity underlying the $\\vec M$-versions of the Andrews-Gordon identities, for general $\\nu$. Both sides satisfy the same recurrence in $\\mathbf u=\\boldsymbol{l}-\\widetilde{\\mathbf M}$, the same degree bound in $\\mathbf u$, and a symmetry exchanging $\\mathbf u$ and $\\widetilde{\\mathbf M}$. These properties reduce the identity to its scalar case, the Berkovich-Paule identity. As a consequence, the $\\vec M$-versions themselves (Conjecture 4.1 of arXiv:2609.07490) hold for general $\\nu$. Apart from the Berkovich-Paule identity and the Foda-Quano identification of its scalar factors, the proof uses only the $q$-Pascal rules, a degree estimate, and the behavior of $q$-binomial coefficients under $q\\mapsto1/q$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Alexander Berkovich, Aritram Dhar",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "35a5d89a44b7babd7710",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Ramanujan's finite part method and its applications to divergent series",
+      "url": "https://arxiv.org/abs/2612.49487",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Yet another method of finding a finite value from sum of divergent series is formulated according to Ramanujan, which is a kind of projection operator method using Euler-Maclaurin expansion. Together with many known results, several new formulas are obtained such as general expressions of Stieltjes constants in terms of Bernoulli numbers, and extensions of elliptic double series such as the Kronecker's first and second limit formulas.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Kiyoshi Sogo",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "bd54c30348f214de6551",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Semistable $\\mathbb{Z}_p$-local systems and relative Breuil modules",
+      "url": "https://arxiv.org/abs/2612.49543",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Let $p\\geq 3$ be a prime, and $K/\\mathbb{Q}_p$ be a $p$-adic field with absolute ramification index $e$. We extend Liu's integral classification of lattices in semistable representations to the setting of $p$-adic local systems on affinoid rigid analytic varieties admitting semistable formal models. For a small semistable base ring $R$ over $\\mathcal{O}_K$, we define a category of relative Breuil modules over the associated Breuil ring $S_R$. When $eh<p-1$, we establish an equivalence of categories between semistable $\\mathbb{Z}_p$-local systems with Hodge--Tate weights in $[0,h]$ and relative Breuil modules of weight $h$. The proof combines Moon's classification of strongly divisible lattices over the completed Shilov points with the purity theorem for prismatic semistability of Du, Liu, Moon, and Shimizu.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Nicolas Diaz-Wahl",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "c9c08bd22a3ec24bdf65",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Hybrid Fibonacci-Tribonacci sequence and its unranked primes",
+      "url": "https://arxiv.org/abs/2612.49555",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We introduce an integer valued sequence, built from the same initial starting point as the Fibonacci sequence, alternating one Fibonacci rule with two tribonacci rules. We obtain a sequence which has many similar properties to the Fibonacci sequence. In this paper we show that there are infinitely many primes that do not appear in the factorization of any of the terms of our sequence. We characterize these primes through a geometric/dynamic description: the orbit structure of a M\\\"obius map on the projective line over the field of integers mod $p$. Using the Chebotarev density theorem, we obtain a positive lower bound for the density of these primes.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Eugen J. Iona\\c{s}cu, Victor F. Sirvent",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "ad2dcd708b407403f001",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "The sign of the square-root terms in the limiting variance of Fricke-Hecke traces",
+      "url": "https://arxiv.org/abs/2612.49616",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We prove that in weight two the limiting variance of the normalized Fricke--Hecke trace has a negative square-root term at $y=m^2/4$ for every positive integer $m$. The coefficient $V_m$ of $\\sqrt{y-m^2/4}$ satisfies $-V_m\\asymp\\sqrt m$. The corresponding term in the mean is positive. We take the trace of $-T_pW_N^{\\rm Fr}/N$ on the newspace of trivial character, giving equal weight to squarefree $N\\in(X,X+X^\\theta]$ prime to $p$. Here $X=p/y$. For fixed $y>0$ and $1/5-\\eta\\le\\theta<1$, with some absolute $\\eta>0$, both limits exist as the prime $p$ tends to infinity. The proof uses covariances of Hurwitz class numbers and a finite calculation by interval arithmetic.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Yifan Luo, Tianze Wang, Haigang Zhou",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "c0961a08742a04421e25",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Fourth-moment asymptotics for Hecke--Maass forms in shrinking cusp strips",
+      "url": "https://arxiv.org/abs/2612.49713",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Let $(u_j)$ be a real orthonormal basis of Hecke--Maass cusp forms of fixed parity on the modular surface $X$, with Laplace eigenvalues $1/4+t_j^2$ and hyperbolic area element $\\,\\mathrm{d} A$. For a cusp strip $S=\\{0\\le x<1,\\ Y\\le y<\\rho<1/2$. In spectral windows $(T,T+G]$, with sums normalized by $TG$, the mean of $\\sup_{T^{1/2}\\le Y<\\rho<1/2$, $I_j(S)/m=27/\\pi^2+O(t_j^{-\\rho/2+o(1)})$ uniformly for $t_j^{1/2}\\le Y<\\eta<1/2$, the mean absolute global fourth-moment error from $9/\\pi$ is $O_{\\eta,\\epsilon}(T^{-\\min(\\eta,1/12)+\\epsilon})$. On the same density-one set, $\\int_X|u_j|^4\\,\\mathrm{d} A=9/\\pi+O(t_j^{-1/12+o(1)})$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Seokho Jin, Sihun Jo",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "17aa08703fa2c8d7051c",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Bounds for the Real Sum-Product Exponent",
+      "url": "https://arxiv.org/abs/2612.49722",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "For a finite set $A$ of real numbers, let $M(A)=\\max\\{|A+A|,|AA|\\}$. We prove that the lower limit of $\\log M(A)/\\log|A|$, minimized at each cardinality, lies strictly between $1.338794$ and $1.897789$. For the lower bound, we use a third-moment estimate for additive convolution and keep track of both the number of slopes and the number of points on a slope when adding points on nearby rays. For the upper bound, we use a family of number fields constructed by Yu. We count the exceptional pairs for sums and products separately. A random displacement at each complex place permits an angular integral even though both inputs use the same translation.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Xingde Jia, Jian Shen",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "17111ba9027ced56edca",
+      "source_id": "arxiv-math-nt",
+      "source": "arXiv · 数论",
+      "title": "Explicit adelic index and local congruence bounds for abelian varieties of GL_2-type",
+      "url": "https://arxiv.org/abs/2612.49784",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Let $A$ be an abelian variety over a number field $K$ with $\\operatorname{End}_K(A)=\\operatorname{End}_{\\overline K}(A)=\\mathcal{O}_E$, where $E$ is a totally real field of degree $\\dim A$. We obtain an explicit upper bound for the index of the adelic Galois image in the group of integral $\\mathcal{O}_E$-linear automorphisms with scalar determinant. For each prime $\\ell$, including $\\ell=2$ and the primes ramified in $E$, we determine an explicit level at which the principal congruence subgroup of $\\mathrm{SL}_2(\\mathcal{O}_E\\otimes_{\\mathbb{Z}}\\mathbb{Z}_\\ell)$ lies in the closed derived group of the $\\ell$-adic image. The proof combines isogeny estimates with a study of commutators in the local Galois images. For elliptic curves without complex multiplication we improve Lombardo's local bounds at every prime.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Junyun Chen",
+      "source_refs": [
+        {
+          "id": "arxiv-math-nt",
+          "name": "arXiv · 数论"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "92f254b9fe24ee7ff080",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Integer homology of random flag complexes and bouquets of 3-spheres",
+      "url": "https://arxiv.org/abs/2612.49161",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Let $X(n,p)$ be the flag complex of the Erd\\H{o}s-R\\'enyi graph $G(n,p)$. We prove that for every fixed $\\varepsilon>0$ and $K>0$, if $p\\ge n^{-2/7+\\varepsilon}$ then $H_2(X(n,p);\\mathbb{Z})=0$ with probability at least $1-n^{-K}$. Combined with Malen's collapsibility theorem and Kahle's theorem on simple connectivity, this shows that for $n^{-2/7+\\varepsilon}\\le p\\le n^{-1/4-\\varepsilon}$ the complex $X(n,p)$ is, with high probability, homotopy equivalent to a bouquet of $(1+o(1))\\binom n4p^6$ spheres of dimension $3$. This proves Kahle's bouquet-of-spheres conjecture for $k=3$ in that range. Along the way we prove that $H_1(X(m,r);\\mathbb{Z})=0$ with probability at least $1-\\exp(-m^{c'})$ whenever $(m-2)r^2\\ge m^{c}$, and, by an induction on the degree through common neighbourhoods, that $X(n,p)$ is $k$-connected for $p\\ge n^{-2/(4k-1)+\\varepsilon}$ for every $k\\ge2$, improving the exponent $1/(2k+1)$ of Kahle. The proof of the main theorem combines an a priori bound on the order of $H_2$, read off from the vertex filtration, with a potential argument along the edge process in the spirit of Hoffman, Kahle and Paquette, and with a re",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Meet Mehta",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "660d49bd4b54bfec521b",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Improved bounds for multiple covering codes via parity and spectral methods",
+      "url": "https://arxiv.org/abs/2612.49172",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Classical lower bounds count the covering balls, but often lose information about their overlaps. For simple radius-one coverings we combine local parity constraints with the least eigenvalue of a multigraph whose edge multiplicities measure ball intersections. When the alphabet size and length are even, we obtain two spectral bounds on the covering density, quadratic for even multiplicity and linear for odd multiplicity. For binary twofold coverings at several even lengths, we improve the bounds of Krotov and Potapov (2021) and the parity refinement of Yang (2026). For some ordinary nonbinary coverings, we strengthen a bound of van Wee (1991). Next we propose a complementary linear programming method which extends a result of Shi, Wu, and Krotov (2022). We show that for an infinite family of parameters, equality in the bound for even multiplicity is equivalent to the existence of a maximum distance separable (MDS) code of minimum distance three. Finally, we show that our parity and eigenvalue arguments extend beyond the Hamming metric and yield, for instance, improved lower bounds for twofold coverings of certain quotients of the bin",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Aida Abiad, Denis S. Krotov, Harper Reijnders",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "37da4e02657335a263b2",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Revisiting the tropical Riemann-Roch theorem",
+      "url": "https://arxiv.org/abs/2612.49202",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In 2007, the author and Norine asked whether the Riemann--Roch formula for graphs could be interpreted as the computation of an Euler characteristic, and whether there is an analogue of Serre duality for graphs. We give a positive answer to both questions for metric graphs. We define the evaluation dimension of a tropical module of functions by asking how many pointwise inequalities imply all the others. For a divisor $D$ on a metric graph of genus $g$, we prove that the evaluation dimension $h^0(D)$ of the module $H^0(D)$ of global sections is $r(D)+1$. We construct $H^1(D)$ using a tropical analogue of principal parts and prove a tropical Serre duality theorem in which multiplication followed by trace gives a perfect pairing between $H^1(D)$ and $H^0(K-D)$. Defining $h^1(D)$ to be the evaluation dimension of the dual of $H^1(D)$, we obtain $h^1(D)=h^0(K-D)$. By computing $h^0(D)$ and $h^1(D)$ simultaneously, we obtain a new proof of the tropical Riemann--Roch formula $h^0(D)-h^1(D)={\\rm deg}(D)+1-g$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Matthew Baker",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "0df056530d82dc06ce7b",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "A proof of Ishikawa's determinant formulas for half-turn symmetric alternating sign matrices",
+      "url": "https://arxiv.org/abs/2612.49267",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Ishikawa conjectured two determinant formulas for the refined enumeration of half-turn symmetric alternating sign matrices, one for even orders and the other for odd orders. We prove both formulas by establishing divisibility properties of a common family of bordered determinants. We then prove the fourth conjecture of Mills, Robbins and Rumsey~(1986) by showing that Ishikawa's determinants also enumerate the fixed points of an involution on triangular shifted plane partitions.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Chen Zhang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "26d7e656b1d4b05a6221",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Locally Sparse, Globally Complex: Hidden Dimension in Height-Two Posets",
+      "url": "https://arxiv.org/abs/2612.49316",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Deleting comparabilities can increase the dimension of a poset dramatically: the complete bipartite poset $K_{n,n}$ has dimension $2$, but deleting a perfect matching from it produces the standard example $S_n$ of dimension $n$. The \\emph{hidden dimension} of a height-two poset is the largest dimension of a poset obtained from it by deleting comparabilities. We study it for posets whose comparability graph contains no $K_{t,t}$. If such a poset has dimension at most three, then its hidden dimension is bounded in terms of~$t$. In dimension four, however, the hidden dimension can be arbitrarily large, even if the comparability graph has large girth. If the dimension may grow logarithmically with the number $n$ of points, then the hidden dimension can even be a power of $n$. Our main tool is an elementary counting lemma: every bipartite graph of average degree $x$ has a subgraph whose poset has dimension greater than $x/20$. It also shows that height-two posets on $n+n$ points without the standard example $S_3$ can have dimension $\\Omega(n^{1/3})$, and those without $S_4$ can have dimension $\\Omega(n^{1/2})$, which improves the best know",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Marcin Witkowski",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "da4a42ca786b906e0ba6",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Poset dimension characterizes bounded expansion",
+      "url": "https://arxiv.org/abs/2612.49318",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Joret, Micek and Wiechert proved that posets of bounded height whose cover graphs belong to a fixed class with bounded expansion have bounded dimension. They conjectured that this property characterizes bounded expansion among classes of graphs closed under taking subgraphs. We prove this conjecture in a quantitative form. We show that if every poset of height at most $2d+2$ whose cover graph is in the class has dimension at most $k$, then every depth-$d$ minor of a graph in the class has edge density less than $6k\\log_2(2k)$. In particular, dimension bounds that are polynomial in the height force polynomial expansion, and hence strongly sublinear separators. So no polynomial bound exists for classes that contain bounded-degree expanders, such as the graphs of book thickness at most $3$. The main ingredient is a short counting argument, which answers a question of Joret and Wiechert. It shows that every bipartite graph with average degree $x$ has a subgraph whose associated height-two poset has dimension at least $x/(2\\log_2(1+x))$. The characterization also holds for interval dimension and for Boolean dimension.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Marcin Witkowski",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "35d48dd0b33a2bbc92a7",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Counting Contacts in Connected Partitions of Graphs",
+      "url": "https://arxiv.org/abs/2612.49321",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In 1966, Bowen found the maximum sum of the degrees of $m$ vertices in a planar graph on $q$ vertices. In 1991, Erd\\H{o}s and Griggs asked how many vertices of such a graph can have degree at least $r$, and the answer is known for all large $q$. We solve both problems in a more general setting, where the vertices of a planar graph are divided into $q$ connected parts. A vertex has a contact with another part if it has a neighbor in this part, and we count contacts instead of neighbors. If every part is a single vertex, then the number of contacts of a vertex is its degree. For all $m,q\\ge3$, we find the maximum total number of contacts of $m$ vertices. For $m\\le q$, it is Bowen's maximum, and for $m\\ge q$, it is $2m+4q-12$. For each fixed $r\\ge3$ and all large $q$, we also find the maximum number of vertices with at least $r$ contacts. For $r\\ge6$, it is the same as for degrees, but for $r\\le5$, it increases from $q$ to $\\lfloor(4q-12)/(r-2)\\rfloor$. For every proper minor-closed class of graphs, we find the smallest integer $s\\ge0$ such that any $m$ vertices have at most $sm+O(q)$ contacts in total. For graphs without a $K_t$ minor a",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Wojciech Wawrzyniak",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "fb70d49ec227dfdec1f8",
+      "source_id": "arxiv-math-co",
+      "source": "arXiv · 组合数学",
+      "title": "Max-sum matchings and intersecting homothets in the plane",
+      "url": "https://arxiv.org/abs/2612.49330",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In a normed plane, the diametral ball of a segment is the closed ball centered at its midpoint with radius equal to half its length. We prove that if a perfect matching of a finite point set has maximum total length, then the diametral balls of its edges have a common point. Fix a triangle $T$ and measure lengths in the norm with unit ball $(T-T)/2$. For every perfect matching of maximum total length, one can choose either $T$ or $-T$ so that the smallest positive homothets of the chosen triangle containing the respective edges have a common point. We also introduce a directed distance associated with $T$. For this distance we prove the analogous result for red-blue perfect matchings and directed Hamiltonian cycles of maximum total length, allowing the choice between $T$ and $-T$ to depend on the edge.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Parker Carrus, Griffin Johnston, Olimjoni Pirahmad, Alexander Polyanskii",
+      "source_refs": [
+        {
+          "id": "arxiv-math-co",
+          "name": "arXiv · 组合数学"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "dfe37bc2065c0a726da0",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Zhou Valuations, Asymptotic Jumping Numbers and Quasi-Monomiality",
+      "url": "https://arxiv.org/abs/2612.49227",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We prove that, up to rescaling, Zhou valuations are precisely the real valuations computing an asymptotic jumping number or, equivalently, the quasi-monomial valuations. This proves the algebraic Jonsson-Musta\\c{t}\\u{a} conjecture.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Shijie Bao, Qi'an Guan, Zhitong Mi, Xun Sun, Zheng Yuan, Xiangyu Zhou",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "d9b99a78fd151a54acfb",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "A counterexample to the Oblomkov-Rasmussen-Shende conjecture",
+      "url": "https://arxiv.org/abs/2612.49281",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We disprove the conjecture of Oblomkov, Rasmussen and Shende relating Khovanov-Rozansky homology to the weight polynomials of nested punctual Hilbert schemes. For the plane branch $x=u^{32}$, $y=u^{56}+u^{115}$, the link coefficient in Hochschild degree zero at $t=1$ exceeds the predicted coefficient by at least $58\\,140$ in every colength $r\\ge2118$. Cutting the braid along eight strands gives a derived intersection on a product of Hilbert schemes of points. Its expected dimension is $31$. A component of dimension $32$ yields, by duality, at least $29\\,070$ odd classes in the reduced bottom row. Each contributes two to the discrepancy. These classes also disprove the KhR-vs-Quot conjecture of Kivinen and Trinh for this branch.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Tao Su",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "31e7795e984e051bc90c",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "Punctured cones in the complex affine space are homologically singular",
+      "url": "https://arxiv.org/abs/2612.49397",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In 1967, D. Prill proved that if $V$ is a $d$-dimensional homogeneous algebraic set such that $\\pi_j(V\\setminus \\{0\\})=0$ for $0\\leq j\\leq 2d-2$, then $V$ is a linear subspace. In this note, we present a proof of the homological version of that result, i.e., we prove that if $V$ is a $d$-dimensional homogeneous algebraic set such that $\\tilde H_j(V\\setminus \\{0\\})=0$ for $0\\leq j\\leq 2d-2$, then $V$ is a linear subspace.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Jos\\'e Edson Sampaio",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "1899c2c09cdd6003c587",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "K-stability of moduli spaces of rank-two bundles over curves",
+      "url": "https://arxiv.org/abs/2612.49442",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Ivan Cheltsov, Julius Ross",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "c8a4bcbf9911b408e110",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$",
+      "url": "https://arxiv.org/abs/2612.49694",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "The Landau--Ginzburg/Landau--Ginzburg closed string mirror symmetry predicts the equivalence of FJRW theory for invertible singularities $W$ with the maximal diagonal symmetry $G_W$ and the Saito-Givenral theory of $W^T$. In this paper we study a matrix factorization version of orbifold Landau-Ginzburg mirror symmetry for the plane curve singularities $W=x^p+y^q$, $p,q\\geq 2$, and every admissible diagonal symmetry group $G\\subset G_W$. The $A$-model we study here is the Polishchuk--Vaintrob theory, constructed via matrix factorization and conjecturally equivalent to FJRW theory. The $B$-model is constructed from the noncommutative unfolding of the dual orbifold. We identify this $B$-model with Tu's categorical Saito theory and establish genus-zero mirror symmetry through WDVV reconstruction and explicit computations of four-point invariants involving broad and twisted sectors. We further prove generic semisimplicity, which yields the all-genus correspondence by Givental--Teleman reconstruction.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Weiqiang He, Si Li",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "4f2ead450adcad90ab8f",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "A criterion for quasi-Galois points",
+      "url": "https://arxiv.org/abs/2612.49695",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "This paper is devoted to a study of quasi-Galois points for smooth hypersurfaces of degree 4 or higher in a projective space. We show that the associated birational automorphism group is cyclic and compute its order from divisibility relations among the polar hypersurfaces. This gives a criterion to determine whether a given point is quasi-Galois. We also explain why the criterion fails for cubic surfaces, demonstrating that the divisibility condition characterizes Eckardt points.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Shingo Taki",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "c07f0d83ca55c6142d43",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "The characteristic cycle of an embedded scheme",
+      "url": "https://arxiv.org/abs/2612.49774",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We realize the characteristic cycle of a proper closed subscheme of a nonsingular complex algebraic variety as the push-forward of the characteristic cycle associated with a complex of sheaves of vanishing cycles determined by a corresponding `Cayley hypersurface'. This result provides a more conceptual explanation and a sharpening of a known formula for the Chern-Schwartz-MacPherson class of an embedded scheme.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Paolo Aluffi",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "fbc1bbaacd17295ef646",
+      "source_id": "arxiv-math-ag",
+      "source": "arXiv · 代数几何",
+      "title": "The Euclidean distance degree of lightning self-attention",
+      "url": "https://arxiv.org/abs/2612.49834",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We use classical complex algebraic geometry to compute the Euclidean distance degree of the decision boundary of a lightning self-attention layer with scalar rank-one weights, for every number of tokens $t$ and embedding dimension $d$. For general weights with nonzero readout bias, and the Frobenius metric, it is $3$, $9$ and $12$ for $t=1$, and $7$, $17$ and $20$ for $t\\ge2$, where $d=1$, $d=2$ and $d\\ge3$ respectively, in agreement with the numerical computations of Alexandr, Duan and Mont\\'{u}far. Our strategy is to consider the projective closure of the boundary and to analyse the singularities and Euler characteristic of the locus added at infinity, allowing an application of the Euler characteristic formula of Maxim, Rodriguez and Wang.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Scott Mullane",
+      "source_refs": [
+        {
+          "id": "arxiv-math-ag",
+          "name": "arXiv · 代数几何"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "dc2d159455e2d0277af2",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Sharp identification bounds for diffusion rates in cyclic relative measurements",
+      "url": "https://arxiv.org/abs/2612.49237",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Two Brownian sources can exchange diffusion rates without altering the joint observation law. Summing readings round a cycle cancels vertex offsets but not a common field, whose summed response lies at distance \\(\\rho\\) from the reference span. Under a mean-square increment bound, \\(\\rho=0\\) is necessary and sufficient for every admissible law to determine all rates. As \\(\\rho\\downarrow0\\), the worst-case discrepancy between models sharing a law shrinks quadratically for the total rate but linearly for each fixed non-zero contrast. With three frames, \\(\\rho>0\\) and unknown readout covariance, law-preserving rate changes form a convex, non-closed set; as exposure vanishes, uncalibrated-to-calibrated width ratios approach the sharp suprema \\(7/2\\) for totals, and \\(3\\) for balanced group contrasts.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Shubhobrata Rudra",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "fd7ec1cbd1bd878d5a59",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Strip confinement probabilities and equilibrium measures for elliptic Ginibre ensembles",
+      "url": "https://arxiv.org/abs/2612.49298",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We determine the planar equilibrium measure of the elliptic Ginibre potential confined in a strip with two arbitrary walls, allowing either wall to be infinite. For the Ginibre case with one hard wall, Armstrong, Serfaty and Zeitouni in 2014 characterized the regime when all eigenvalues are confined in this wall, leaving the equilibrium measure outside this regime undetermined. Our single wall Ginibre result settles this problem. We show that the bulk region and the line densities on the walls can be reconstructed from a one dimensional equilibrium measure. We compute the constrained planar logarithmic energy from this measure and obtain large deviation rate functions at speed $n^2$ for the real, complex, and quaternion elliptic Ginibre ensembles. Moreover, we prove that the next order in asymptotic expansion is $n\\log n$ with coefficient given by the mass of equilibrium measure on the walls. The single wall case of real elliptic Ginibre ensemble resolves several open problems raised by Ben Arous, Fyodorov and Khoruzhenko in 2021.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Siyu Wang, Qiang Zeng",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "70bb609fcfbd8252574d",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Determinantal and Pfaffian representations of $p$-adic eigenvalue correlations",
+      "url": "https://arxiv.org/abs/2612.49314",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We determine when the correlations of the $\\mathbb{Q}_p$-valued eigenvalues of an $n\\times n$ matrix with independent additive Haar entries in $\\mathbb{Z}_p$ admit a determinantal or Pfaffian representation. On every nonempty open ball in $\\mathbb{Z}_p$, a single complex scalar kernel represents all correlation orders if and only if $n=1$, while a single complex $2\\times 2$ block Pfaffian kernel does so if and only if $n\\le 2$. Neither representation exists for the limiting correlations as $n\\to\\infty$. We allow nonsymmetric scalar kernels and impose no positivity, continuity, or operator bounds. For $n\\ge 4$ and in the limit, a geometric condition on the singularities of six-variable multilinear forms yields an eight-point obstruction uniform in $n$. When $n=3$, both types of kernel exist through order two and fail at order three. For the explicit densities in size three, we also determine the smallest obstructing sample when the matrix may depend on the sample and all subsets are tested. Every four-site sample admits a block Pfaffian realization, whereas every open ball contains five disjoint subballs such that no choice of one poin",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Ye Luo",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "4512aece2acc42749f30",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Convergence of Stationary Markov Perfect Equilibria in Finite-State Ergodic Games",
+      "url": "https://arxiv.org/abs/2612.49337",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We study the convergence problem in finite-state ergodic mean-field games. Under the Lasry-Lions monotonicity condition, we prove that symmetric stationary Markov perfect equilibria converge to the unique stationary mean-field equilibrium. Although finite-player equilibria need not be unique, we establish a convergence rate of $O(n^{-1/2})$ for both the stationary empirical distribution and the long-run average cost, uniformly over all such equilibria, where $n$ is the number of players. We show by example that both rates are sharp under our assumptions. Our proof is probabilistic and does not rely on the master equation.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Asaf Cohen, Felix H\\\"ofer",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "288b9df53c9cf4b45efb",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Cycle statistics of butterfly permutations",
+      "url": "https://arxiv.org/abs/2612.49419",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Butterfly permutations are generated by cyclic block shifts on a rooted tree, and in the binary case they arise from Gaussian elimination with partial pivoting (GEPP) on random butterfly matrices. For prime arity $p$, they form a $p$-Sylow subgroup of $S_{p^n}$, so the cycle statistics of a uniform butterfly permutation are those of a uniform element of any $p$-Sylow subgroup. GEPP counts the cycles of a permutation through its pivot movements, and running it on the block structure shows how the cycles split level by level, which for iid labels gives exact recursions and a branching process for the cycles. For uniform labels, the number of cycles is a Bienaym\\'e-Galton-Watson process, as in the orbit tree of Ab\\'ert and Vir\\'ag, and we describe its non-Gaussian limit, which, up to scaling, is the centralizer limit law of P\\'alfy and Szalay. For biased binary labels, which give a Mallows measure, the cycles form a branching process with infinitely many types and a reducible mean matrix. We find the exact growth of the cycle count and its limit law, with two phase transitions in the bias. Between them, the growth comes from cycles of ar",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "John Peca-Medlin, Chenyang Zhong",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "443f256a08d612c0debc",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Well-posedness of calibrated stochastic volatility models via mutual information",
+      "url": "https://arxiv.org/abs/2612.49511",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "A local volatility model reproduces given marginal distributions. To add a stochastic variance $Y$ without changing these marginals, one divides $Y_t$ by its conditional expectation given the current position. The resulting equation, $dX_t=\\sigma(t,X_t)\\,\\sqrt{\\frac{Y_t}{\\mathbb{E}[Y_t\\mid X_t]}}dW_t$, is singular, because the conditional expectation is not continuous in the unknown law of $(X_t,Y_t)$. We prove that it has a strong solution when $Y$ is a diffusion process which is independent of $X_0$ and $W$ and takes values in a compact subset of $(0,\\infty)$, when $\\sigma$ is bounded from above and below and Lipschitz in space, and when $X_0$ has a continuous positive density. There is no condition on the size of the range of $Y$. Both marginals of $(X_t,Y_t)$ are known in advance, so that the only unknown is their coupling. We measure it by the mutual information of $X_t$ and $Y_t$, and show that its dissipation controls the derivative of $x\\mapsto\\mathbb{E}[Y_t\\mid X_t=x]$ in $L^2$. This is the regularity needed for the pathwise uniqueness argument of Yamada and Watanabe. We also prove that the solution is unique if the ratio of ",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Scander Mustapha",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "02275977a8b665eee845",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Nonequilibrium free energy for a reaction-diffusion model with a localised reaction",
+      "url": "https://arxiv.org/abs/2612.49531",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We consider the symmetric simple exclusion process on the $d$-dimensional discrete torus with $N=n^d$ sites, $d\\ge 1$, accelerated by $n^2$ and superposed with a Glauber dynamics which creates and annihilates particles at the origin only, at rates multiplied by $n^b\\,\\upsilon_d(n)$, where $b<d$ and $\\upsilon_d(n)=1$, $1/\\log n$ and $n^{2-d}$ for $d=1$, $d=2$ and $d\\ge 3$, respectively. This dynamics is in general not reversible. We prove a static large deviations principle for the empirical measure under the stationary state. The rate function of the empirical measure is the nonequilibrium free energy of the macroscopic fluctuation theory. It is explicit, and it is the sum of the equilibrium free energy of the exclusion process, which is local, and of a function of the total mass which, in general, is not affine. The nonequilibrium free energy is thus non-local.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Claudio Landim, Jianan Shi",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "0b6d2217f2da3cd2d8d3",
+      "source_id": "arxiv-math-pr",
+      "source": "arXiv · 概率",
+      "title": "Infinite WARM graphs II: Critical regime",
+      "url": "https://arxiv.org/abs/2612.49542",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We examine the behaviour of a class of reinforcement models (called WARMs) which are among the models loosely described as ``interacting Polya urns''. Of particular interest is the graphical setting in which the edges represent different colours of balls. Independent Poisson processes are associated to the vertices of the graph, and when a Poisson firing occurs at a vertex $v$, one of the edges incident to $v$ is (selected and) reinforced. The strength of reinforcement is expressed via a parameter $\\alpha$, which in this paper is set to the ``critical'' value $\\alpha=1$ (corresponding to \\emph{linear reinforcement}). The main quantity of study in such models is the limiting linear growth rate of the number of times that each colour is selected (and in particular for which colours this is non-zero). For finite colour sets $E$ we prove in complete generality that the a.s. limit exists and is supported on the set of (non-linearly unstable) equilibria of a deterministic dynamical system. The limit can be deterministic or random (with explicit criteria for each), but the set of colours that vanish is deterministic. We provide a ``checkable",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mark Holmes, Victor Kleptsyn",
+      "source_refs": [
+        {
+          "id": "arxiv-math-pr",
+          "name": "arXiv · 概率"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "09d8b3fa89189c604fce",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Continuum limit of Timoshenko beam networks",
+      "url": "https://arxiv.org/abs/2612.49168",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We study the continuum limit of Timoshenko beam networks on random geometric graphs, a simplified model for fiber-based materials such as paper. The nodes are $k$ independent samples from a density on a three-dimensional domain, and all pairs of nodes within distance $\\epsilon$ are joined by beams with identical fiber laws. A weight depending on the position and direction of each beam models spatially varying fiber orientations. We prove a pointwise consistency result for the graph operators, which identifies the limit as a heterogeneous, anisotropic linear Cosserat (micropolar) continuum. Convergence of the discrete solutions is shown variationally: the rescaled graph energies $\\Gamma$-converge, and the discrete solutions converge almost surely to the solution of the Cosserat problem. This holds just above the connectivity threshold of the graph, i.e., for $\\epsilon\\gg(\\log k/k)^{1/3}$. For smooth solutions and $\\epsilon\\gg(\\log k/k)^{1/5}$, consistency and a discrete Poincar\\'e inequality additionally yield a convergence rate. Numerical experiments illustrate the scaling regimes and the effect of spatially varying fiber orientations",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Moritz Hauck, Axel M{\\aa}lqvist, Lucia Swoboda, Johan W{\\\"a}rneg{\\aa}rd",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "e68bf7d9bb928b6a0e85",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "A Flux-Constrained Generalized Finite Difference Method for Fractured Reservoir Simulation",
+      "url": "https://arxiv.org/abs/2612.49360",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Meshless methods based on generalized finite difference formulations (GFDM) offer compelling advantages for reservoir simulation by eliminating global mesh generation and enabling arbitrary point placement. However, standard GFDM implementations fail to enforce local mass conservation. We develop a flux-constrained GFDM (FC-GFDM) that achieves local mass conservation through constrained meshless operators without sacrificing geometric flexibility, and extend it to fractured reservoirs via the embedded discrete fracture modeling (EDFM) framework. For each node, the method defines a local support domain and performs Delaunay triangulation within this region to construct control volumes as dual cells connecting circumcenters or centroids of sharing tetrahedra. This local construction requires no global mesh connectivity, enabling arbitrary point addition or removal without re-meshing. The perpendicular bisector (PEBI) nature of circumcenter-based dual cells provides natural orthogonality for efficient two-point flux approximations. Meshless operators are formulated through constrained Moving Least Squares where stencil coefficients minim",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Aaron Tellez, Aymen Laadhari, Hadi Hajibeygi, Mohammed Al-Kobaisi",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "428fcdae05198191c288",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Dynamic Multicontinuum Homogenization for Two-Phase Reactive Flow in Porous Media",
+      "url": "https://arxiv.org/abs/2612.49374",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In this paper, we derive a multicontinuum macroscopic model for two-phase reactive flow in porous media. We consider a pore-scale model described by the Stokes equations coupled with a convection equation for the phase variable and a convection-diffusion-reaction equation for the chemical species. In such problems, the distribution of fluid phases evolves in time and affects the transport and reaction processes. The main idea of our approach is to use the fine-scale phase variable to define continua associated with different fluid phases. This leads to a dynamic multicontinuum representation of the underlying problem. To derive the macroscopic equations, we apply the recently developed Multicontinuum Generalized Multiscale Finite Element Method (MC-GMsFEM). For this purpose, we construct multiscale basis functions and represent them in terms of average and gradient components. To account for the Henry condition at the interface between the fluid phases, we introduce an auxiliary concentration variable that is continuous across the interface. We formulate the corresponding constrained problems such that the macroscopic concentration va",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mohammed Al-Kobaisi, Dmitry Ammosova, Yalchin Efendiev",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "622ddd2299efc050e524",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "A Comparison of Sampling Methods for Inverse Biharmonic Scattering by Free Plate Cavities from Far-Field Data",
+      "url": "https://arxiv.org/abs/2612.49381",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We consider the inverse problem of reconstructing a cavity in a thin elastic plate with free plate boundary conditions from far-field measurements of flexural waves, which are governed by the biharmonic wave equation. We study three qualitative methods: the linear sampling method (LSM), the direct sampling method (DSM), and the factorization method (FM). We prove far-field reciprocity for the free plate, show that the regularized LSM densities blow up outside the cavity, derive decay bounds for two DSM indicators away from the cavity, and adapt the factorization method of Zhu, Ge and Wu to our framework, extending it, under a well-posedness assumption, to Poisson's ratios $\\nu\\in(-1,1/2]$. Using high-order boundary integral solvers for the free plate, we provide, to our knowledge, the first numerical comparison of the LSM, DSM and FM for free plate cavities with far-field data, examining the effects of wavenumber, noise, Poisson's ratio, multiple obstacles, and the plate boundary condition. All methods locate the cavities of the free plates and recover their overall shape.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Carlos Borges, Rafael Ceja-ayala, Peter Nekrasov, Angela Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "f82b288009989ff3859b",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Linear-Span Toeplitz-Solving Algorithms",
+      "url": "https://arxiv.org/abs/2612.49462",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Toeplitz systems, characterized by matrices with uniform diagonals, arise in signal processing, time series analysis, and other numerical linear algebra settings. The Durbin and Levinson algorithms solve important Toeplitz systems using $\\Theta(N^2)$ arithmetic operations, but their usual formulations have span $\\Theta(N \\log N)$ because each recursion step contains inner products. Linear-span Toeplitz solvers are already known through Schur, Bareiss, and hybrid Schur-Levinson formulations. This paper gives lower-work specializations of that recurrence-based strategy for the Durbin and Levinson recurrences, and extends the same shifted-reduction construction to the split and two-step (double-split) Durbin and Levinson recurrences. Relative to the Schur-Levinson hybrid, the proposed linear-span Durbin algorithm reduces multiplications by about $57\\%$, while the split and two-step split Durbin variants reduce them by about $79\\%$ and $71\\%$. For the general Levinson problem, the proposed linear-span Levinson algorithm reduces multiplications by about $29\\%$, while the split Levinson and two-step even--odd split Levinson variants reduce ",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "William Scarbro, Sanjay Rajopadhye",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "ae51e1ea0ff1f1002b73",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Two-level integral-equation preconditioning for scattering by trapping obstacles",
+      "url": "https://arxiv.org/abs/2612.49498",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Long-range multiple scattering, which is particularly severe for obstacles exhibiting trapping, such as cavities, aircraft nacelles and multi-component scattering systems, typically leads to large numbers of iterations in Krylov-subspace iterative solvers for boundary integral equations. This paper introduces a two-level integral-equation preconditioning framework in which these global multiple-scattering effects are represented, for preconditioning purposes, on a coarse discretization of limited accuracy, while the solution itself is produced on a fine discretization that meets a prescribed error tolerance. The two discretizations rest on a two-level decomposition of the scattering surface into coarse patches, each of which may span several wavelengths, and fine patches, each of which is uniquely associated with a parent coarse patch. A localized variant restricts the two-level preconditioner to the regions responsible for strong wave trapping. The framework applies to a broad class of Green-function-based integral operators; it is presented here for the acoustic combined-field integral equation, on the basis of rectangular-polar dis",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Oscar P. Bruno, Sebastian A. Lamas, Manuel A. Santana",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "7fb9d9c3fd8394315540",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Stability and convergence of the method of fundamental solutions for three-dimensional Helmholtz problems",
+      "url": "https://arxiv.org/abs/2612.49530",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "The method of fundamental solutions (MFS) is a meshless numerical method for solving boundary value problems. This method approximates solutions as linear combinations of fundamental solutions with source points located outside the physical domain. Despite its effectiveness, the MFS often suffers from ill-conditioned linear systems and large source coefficients, which may compromise numerical stability. In this paper, we investigate the convergence and stability of the MFS for the three-dimensional Helmholtz equation, with particular emphasis on the relationship between analytic continuation and the placement of source points. For a ball, we employ spherical harmonic analysis to establish constructive convergence estimates and explicit bounds on the source strength, identifying sufficient conditions on the source radius that ensure both convergence and stability. We extend the analysis to general analytic domains using analytic single-layer representations and Gaussian quadrature, obtaining root-exponential convergence with uniformly bounded source strength. We also establish a necessary analytic continuation condition for bounded tot",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Shutong Hou, Yunxin Gao",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "343fdb4f90f830cba374",
+      "source_id": "arxiv-math-na",
+      "source": "arXiv · 数值分析",
+      "title": "Two-Sided Bounds on Minimal Lifted Backward Errors and Bright-Dark Geometry of Lanczos Ghost Clusters",
+      "url": "https://arxiv.org/abs/2612.49607",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Classical backward error analysis interprets a computed output as exact output on a slightly perturbed problem. For unreorthogonalized symmetric Lanczos on a nonzero real symmetric matrix, this fails once orthogonality collapses or steps reach the matrix dimension, even as clustered \"ghost\" Ritz values yield accurate approximations. We embed finite-precision runs in a Hilbert space of identical physical sheets whose fixed self-adjoint core preserves the spectrum identically, while rounding errors enter through a bounded self-adjoint perturbation. Using Davis's norm-minimal symmetric completion, we construct a finite-rank realization minimizing the perturbation norm for the specified stacked frame with run-independent observation, improving on zero-block perturbations, and characterize when this fixed-frame minimum supports coupled continuous-spectrum realizations from prescribed tail densities (full width under finite endpoint inverse moments) with non-terminating continuation. Model-independent Krylov singular-value and minimal-polynomial floors certify run specific near-optimality over all lifts and ensure strict positivity once ste",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Andrew V. Knyazev",
+      "source_refs": [
+        {
+          "id": "arxiv-math-na",
+          "name": "arXiv · 数值分析"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "3701d7f90f7ebc5852d1",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Strings First, then Arithmetic Can Make Incompleteness Much Easier",
+      "url": "https://arxiv.org/abs/2612.49278",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs. We establish them first for character strings and then as corollaries for natural numbers. The diagonal lemma becomes almost trivial. The most complicated result needed from number theory is that every divisor of a prime power is a prime power. The only major ingredient left to be proved elsewhere is that Turing machines can compute any partial function whose computation can be described precisely in words. Along the way, we present a remarkably simple proof of a version of Tarski's undefinability theorem for character strings.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Antti Valmari",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "8fcb496572c199fbc0b0",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "True Second-order Arithmetic in the Real-Algebraic Structure of Models of Intuitionistic Elementary Analysis (version 2)",
+      "url": "https://arxiv.org/abs/2612.49287",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Mikl\\'os Erd\\'elyi-Szab\\'o",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "69aca8f3490ba116def7",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Algebraic Criteria for Pseudofiniteness and Saturated Pseudofinite Abelian Groups",
+      "url": "https://arxiv.org/abs/2612.49357",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We study two questions about an infinite abelian group $A$: when is $A$ pseudofinite, and when is $A$ \\emph{isomorphic}, not merely elementarily equivalent, to a nonprincipal ultraproduct of finite abelian groups indexed by $\\mathbb{N}$. For the first question we prove that $A$ is pseudofinite if and only if, for every prime $p$ and every $k\\ge 0$, multiplication by $p$ on $p^kA$ has kernel and cokernel that are both infinite or both finite of the same order. Equivalent forms use integer matrices acting on pp-definable subgroups, or the Ulm invariants of $A$ and the dimensions of $A/(tA+pA)$ and $Div(A)[p]$. All these criteria are stated directly in terms of $A$; the proofs use Szmielew's classification and explicit finite abelian groups built from $\\lambda$--$L$ tables. For the second question we show that $A$ is such an ultraproduct if and only if $A$ is algebraically compact, its Ulm invariants and its $p$-adic and Pr\\\"ufer multiplicities lie in $\\mathbb{N}_0\\cup\\{\\mathfrak{c}\\}$, the four invariants $b_p,c_p,s_p,q_p$ coincide for every $p$, and the torsion-free rank of the divisible part of $A$ is $0$ or $\\mathfrak{c}$ according a",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Fazyl Zhebey, Markhabatov Nurlan",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "22b48a78d2b451581972",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Strong Borel Asymptotic Dimension and Commuting Function Graphs",
+      "url": "https://arxiv.org/abs/2612.49509",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In this paper we study the strong Borel asymptotic dimension and some related notions. The strong Borel asymptotic dimension is a natural generalization of Borel asymptotic dimension, which was originally introduced to study hyperfiniteness and combinatorial properties of locally finite Borel graphs. In this paper we consider locally countable Borel graphs. We first establish some equivalent characterizations of finite strong Borel asymptotic dimension in the context of Borel extended metric spaces with countable finite-distance equivalence relations. Then we obtain further characterizations in the context of graphs generated by commuting countable-to-one Borel functions. We also characterize the finiteness of a related notion, the Borel asymptotic separation index, for commuting function graphs. These characterizations give many sufficient conditions for the relevant equivalence relations to be hyperfinite; in both contexts we prove some more sufficient conditions for hyperfiniteness which do not involve strong Borel asymptotic dimension.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Su Gao, Xiangxi Hu, Jie Zou",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "f9215043a58a9729bdbc",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Kolmogorov complexity of prime ratios and the prime number theorem",
+      "url": "https://arxiv.org/abs/2612.50320",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We prove the prime number theorem by studying limits of rescaled Liouville averages. For each oracle we choose ratios of primes that converge to a multiplicative period whose fractional part is Martin-L\\\"of random relative to that oracle. Two such periods have incommensurable logarithms if the second is chosen relative to the first. This forces the limiting average to vanish. We also study the prefixes of $q/p-1$ for primes $p <\\eps<1$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Liang Yu",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "171cdb07aa39891f48b2",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "On the complexity of finite-fold and singlefold Diophantine representations of exponentiation",
+      "url": "https://arxiv.org/abs/2612.50358",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "We construct two systems of polynomial equations over the natural numbers representing exponentiation $c=b^n$ with variable base $b\\geqslant2$: the first is finite-fold, with five equations in eleven auxiliary unknowns, and the second singlefold, with six equations in twelve. Both have maximum total degree five, including the parameters. Combined with Matiyasevich's singlefold exponential Diophantine representation theorem, the second yields a new proof that every listable set admits a singlefold Diophantine representation. We compare two Lucas terms of the same index with parameters $2+bu$ and $2+u$, where $u=2^{16}(c+n+1)$. A corrected comparison tests the proposed power and bounds the admissible indices of multiples of $(4,5)$ on $y^2=x^3-15x+21$. An identity involving three consecutive numerators of their abscissae lets us select a unique index using only two reduced abscissae. We count the witnesses of the first system to within one without evaluating the Lucas terms, give sufficient conditions for an exact count, and determine the asymptotic growth of their number. We also give two growth conditions under which a Diophantine rel",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Domenico Cantone, Eugenio G. Omodeo",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "4ce509522d25194aad86",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "Characterizing finitely generated algebras by a first-order sentence",
+      "url": "https://arxiv.org/abs/2612.50362",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Extending work of Aschenbrenner, Kh\\'elif, Naziazeno and Scanlon for finitely generated rings, we show that for many rings $A$, every finitely generated $A$-algebra is characterized up to isomorphism within the class of such algebras by a single first-order sentence in the language of rings with constants from $A$. We prove this by first showing that for any finitely presented extension $A\\subseteq B$ of infinite integral domains with transcendental fraction field extension $L/K$, the pair $(B,A)$ is bi-interpretable with $A$ together with a structure encoding the finite subsets of $K$.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "Philip Dittmann, Arno Fehm, Aaron Iden",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "cb6a40eaab654d71db81",
+      "source_id": "arxiv-math-lo",
+      "source": "arXiv · 数理逻辑",
+      "title": "One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders",
+      "url": "https://arxiv.org/abs/2612.49686",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "A prisoner stands at each point of a nonempty linearly ordered set. Each prisoner sees the hats to the right and hears the guesses to the left. Even on $[0,1]$, a fixed strategy can admit several compatible guess sequences for the same hats. We prove that, for any set of at least two colours, the prisoners can choose their rules so that every hat assignment admits a unique compatible guess sequence and at most one guess is incorrect. This settles a conjecture of Heged\\H{u}s and Kov\\'acs for subsets of the real line. If there is a first prisoner, every strategy attaining this bound makes all later prisoners guess correctly. If there is no first prisoner, we can arrange that exactly one guess is incorrect on every assignment and that its possible positions form any prescribed coinitial set. The main ingredient is a linear extension of finite summation whose values on the initial segments of a sequence determine the sequence.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "frontier"
+      ],
+      "content_type": "paper",
+      "priority": 72,
+      "recency_basis": "announced",
+      "authors": "D\\'aniel Heged\\H{u}s",
+      "source_refs": [
+        {
+          "id": "arxiv-math-lo",
+          "name": "arXiv · 数理逻辑"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 91.9
+    },
+    {
+      "id": "b65ad9d3af34449a2afb",
+      "source_id": "arxiv-cs-ai",
+      "source": "arXiv · AI for Math · cs.AI",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math",
+        "formal"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-ai",
+          "name": "arXiv · AI for Math · cs.AI"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "0c7651882c9784e23491",
+      "source_id": "arxiv-cs-ai",
+      "source": "arXiv · AI for Math · cs.AI",
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from be",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-ai",
+          "name": "arXiv · AI for Math · cs.AI"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "86d553fa19109206d83e",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "url": "https://arxiv.org/abs/2612.49345",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $\\pi_\\theta$ on structured rubric critiques, either in critic-only mode (zero gradient on answers) or jointly with on-policy answer generation. We observe that training the model on the critic task alone directly translates into quality improvement at serving time. On competition mathematics, grading of original versus automatically corrupted self-solutions raises Qwen3-1.7B accuracy on AIME 2024-2026 from 41.3% to 47.2% without reference answers or answer-token gradients, whereas ground-truth GRPO yields no gain. These transferred gains hold on held-out AIME 2024+2025, HMMT 2025, and Math Prize for Girls problems. On open-ended preference alignment (HelpSteer2), critic-only grading matches DPO quality in domain and out of domain on MT-Be",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Jun Qin, Moustafa Alzantot, Zhen Lin, Chu-Cheng Lin, Yunting Song",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-ai",
+          "name": "arXiv · AI for Math · cs.AI"
+        },
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "93c4b43c61116721a75f",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+      "url": "https://arxiv.org/abs/2612.49175",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models. CFG substantially improves sample quality, off-policy training allows multiple updates on the same samples, and few-step models enable real-time generation. However, these settings complicate fine-tuning because rollouts are generated by a guided velocity, an earlier policy, or a few large jumps, not by the velocity of the current model. Updates relative to this velocity can add a reward-independent force and destabilize training. Inspired by Score Centering, we formalize two key properties, namely offset invariance and pointwise reward ascent. The former requires the expected update at each intermediate state to vanish when the rewards used for it are equal. The latter requires the update to move each sample in a direction that increases its own reward. We develop two methods, FlowSFC and FlowSEC, that satisfy both properties. They improve the sampling policy by centering each directio",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math",
+        "formal"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Jaemoo Choi, Wei Guo, Molei Tao, Arash Vahdat, Julius Berner, Yongxin Chen",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "011ae3cae223326fdcb6",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+      "url": "https://arxiv.org/abs/2612.49359",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and SFT followed by RL on two small Qwen base models, always testing with the same plain prompt. This matters because the chat prompt used in training lowers the Qwen2.5-Math-1.5B base model from 61.5% to 34.8% on MATH-500 and makes RL gains look 25-28 points large. Under the plain prompt, RL on this model raises reliability by 0.7-3.1 points, while coverage stays within 0.6 points of the base model's 93.2%. The gains concentrate on problems that the base model already solves some of the time. SFT depends on its training solutions. Long worked solutions from NuminaMath raise coverage by 2.4 points on MATH-500 and 4.8 points on OlympiadBench, whereas short solutions from MATH cut reliability by ",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "7f25e18f50717869c6b0",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "Identifying Optimal Decisions from Local Information in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.49488",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "An action can change future state visitation without changing expected return under the reference continuation, yet become decisive after downstream policy improvement. We formalize decision observability in fully observed Markov decision processes (MDPs) with horizon $H$, showing how local reward derivatives factorize into visitation, reward-independent influence, and task-dependent contrasts that can mask such influence. Second-order task information identifies the objective at almost every reference policy, but recovery is not uniformly stable; under a fixed-reference oracle, worst-case decision identification requires order $H$. Adaptive local scalar-return queries can require exponentially many episodes, whereas complete reference trajectories suffice with polynomially many on the same family. A single centered reward probe reduces the worst-case sufficient order to two, enabling stable \\emph{Decision Reconstruction} without altering the task objective. Estimating influence from offline trajectories improves return in 58 of 60 matched-critic runs and ties in two across 17 task configurations.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math",
+        "formal"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Zuyuan Zhang, Sizhe Tang",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "19d0e4718725b0cd4340",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "Across Prompts or Within Groups? Selective Continuation for Group-Relative Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.49920",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "A math model can give the right answer long before it stops writing. With a fixed token budget, should we finish all responses to some prompts or select responses within each group? We decompose the group-centered policy gradient by how many completions each term requires. This yields an unbiased estimator and a criterion for when finer selection helps. In a frozen audit of 768 groups of eight math responses, reallocating tokens across prompts reduces gradient mean squared error by 29.50% relative to PAIR at similar cost. A learned prior and one draw per prompt reduce it by 39.04%. Finer selection reduces the remaining error by 2.54% (97.5% CI $[-1.24,6.30]$). At a 384-token cap, a stratified prior for unboxed responses reduces group-centered residual variance by 13.22% in replay. Online, we combine one draw per prompt with a binary first-box prior at a 719-token cap. At half budget, our mean accuracy across three seeds exceeds that of full generation by 4.952 percentage points. At full budget we lead both baselines on one seed and trail both on another. A gradient safeguard stops the third run at 73.568% of budget.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Xiang Chen, Kong Wang",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "8133ba01246faac7d5d3",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?",
+      "url": "https://arxiv.org/abs/2612.50015",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Large language models store the keys and values of past tokens in a KV cache, which can be compressed to 2 bits per stored number. Mixed-precision methods keep a few key channels at 4 bits, and an offline method chooses these channels once, from a calibration text. We ask whether this text must match the text the model will later process, and if not, why. We calibrate three small instruction-tuned models on web text, code, mathematics, dialogue and random tokens. Compared with calibration on web text, 5-13% of the 4-bit channels change when we calibrate on another domain, and 22-26% when we calibrate on random tokens. Perplexity rarely changes. At the largest budget, calibrating on the domain used for testing gives perplexity within +/-0.5% of calibrating on web text for 8 of 9 model-domain combinations. This robustness does not mean that any channels would work, because random channels increase perplexity by 2.7-12.5% and lower accuracy by 3.9-14.2 points in a passkey test. Channel-swap experiments suggest that high-ranked channels selected by every calibration text carry much of the benefit. On two 7-8B models, in-domain calibration",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Yusuf Talha \\c{C}etinkaya, Ayse Yilmazer-Metin",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "8f7460592cb89aed9f3b",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "Information Required to Preserve Past Learning",
+      "url": "https://arxiv.org/abs/2612.50215",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "In continual learning and post-training, a learner must preserve performance on old tasks while learning new ones, yet the future task is often unknown when history is compressed. We ask how much historical information is required at fine old-task accuracy while fitting a new query exactly, and how query timing and structural features change this cost. Motivated by those questions, we introduce a shared-response framework that quantifies how large a collection of histories a single future response can simultaneously serve. For protective updates, the framework yields a general-rank fine-accuracy memory law tight within three logarithmic factors. For partially observed outputs, we obtain a sharp tolerance window, and at its center delaying the query until after compression raises the cost from $\\Theta(N)$ to $\\Theta(N^{3/2})$ bits for fixed rank $r\\ge2$ and dimensions of order $N$. We also obtain sharp separations for shared associations, private loss metrics, and individual ($\\Theta(Kn)$) versus average ($\\Theta(n)$) protection of $K$ tasks with $n$-dimensional inputs. The framework also applies beyond protective updates: (1) Viewing ",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Pinang Xu",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "3b0dd7341b76275a2c1e",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression",
+      "url": "https://arxiv.org/abs/2612.50540",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Reasoning models spend many tokens on chain-of-thought, which raises inference cost. Several length-aware variants of GRPO center the length signal, so long but correct traces receive a negative advantage. We observe that under strong compression such a rule loses accuracy: with the literal L-GRPO formula, MATH-500 accuracy falls from 90.2% to 70.8% between 150 and 200 episodes. We propose BB-GRPO, which adds a non-negative, non-centered brevity bonus to the advantage of correct traces including in groups that also contain incorrect ones, proportional to how much shorter a trace is than the longest correct trace in its group; a single coefficient weights the bonus. The bonus and the policy loss are computed on reasoning tokens only, which reduces the number of tokens in each update. With Qwen3.5-4B and LoRA under an 8,192-token budget, BB-GRPO increases MATH-500 accuracy from 50.0% to 91.6-93.2% and cuts the median reasoning length from 7,475 to 508-534 tokens in two runs, without degradation over the same training budget. In the same protocol, it is 2.7x shorter and 2.6-4.2 points more accurate than the DDCA rule, and matches or exce",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Anar Lavrenov",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "fbcb1fee719eb68aedf8",
+      "source_id": "arxiv-cs-lg",
+      "source": "arXiv · AI for Math · cs.LG",
+      "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+      "url": "https://arxiv.org/abs/2612.50600",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant conservation laws exist, and whether the neuron laws account for all of them. For fully connected networks of any depth and width with biases and a non-affine real-analytic activation, a nonconstant law exists if and only if the activation is a shifted power or an exponential. In both cases every conservation law is, near a generic parameter, a function of the neuron laws. Without biases only monomials remain, and we count all laws for scalar output. The proof reduces the question to a single neuron. The gradient of a law acts on each hidden neuron through one number, and perturbing the neuron shows that this number vanishes unless the activation is a power or an exponential. The same idea classifies the laws of a recurrent layer, and it shows that deep convolutional networks have no laws for activations such as softplus, GELU, and $\\tanh$. We also describe how the laws behave when a",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Alexandru Cr\\u{a}ciun, Debarghya Ghoshdastidar, Harish Guruprasad Ramaswamy",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv · AI for Math · cs.LG"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "08dd8350cf59835cfbc8",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "url": "https://arxiv.org/abs/2612.49352",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user message to a chatbot), then reports the gain under that same template. We show that this setup can make RL look far more effective than it is. The chat template by itself breaks Qwen base models: on the MATH-500 benchmark, Qwen2.5-Math-1.5B drops from 61.5% to 34.8% accuracy, as many answers drift into unrelated text (we call this derailing). RL training under the chat template quickly removes this damage, and that repair is counted as an RL gain. We make this precise with a three-part split of any reported gain: the base model's prompt penalty, the fair gain measured when both models see the same neutral prompt, and the trained model's remaining prompt effect. Across six Qwen base models (1.5B-8B), the chat template lowers accuracy by 11-26 points under the sampling settings used in training. In matched training runs on Qwen3-1.7B-Base that differ only in the pro",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "bff80304b05438387a6e",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "url": "https://arxiv.org/abs/2612.49677",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose Overthinking Contagion Collapse under token-level Exact-RKL. Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%. This failure is persistent. It survives longer horizons, LR/KL damping, exact float64 simplex Stop-Shield, official $T=0.6$ sampling, Forced-$\\langle/\\mathrm{think}\\rangle$, and 8B to 1.7B transfer. Fixed-prefix probing uncovers a 3.97-4.63x pre-closing hesitation surge on closed Base prefixes, while a common-closed principal-stratum audit traces OOD IFEval losses primarily to truncation spillover. Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales. Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@204",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Yuanshuo Wang, Xiaolei Hou",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "dce5dbacb3d8253ad3dd",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Externalization: spectral encoding of morphosyntax, parameter setting, and vocabulary insertion",
+      "url": "https://arxiv.org/abs/2612.49870",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "This paper develops some aspects of Externalization within the mathematical model of Minimalism in generative linguistics, where Externalization is broadly understood as the bridge between the universal core mechanism of structure formation (Merge action on workspaces) to language specific parametric filtering, planarization, and vocabulary insertion. We encode the syntactic and morphological objects, through spectral graph theory applied to the leaf-distance-matrix (for the syntactic case) and vertex-distance-matrix (for the morphological case), as points in Euclidean spaces, so that the filtering by syntactic and morphological parameters can be implemented as separation of points via hyperplane arrangements. In order to incorporate word-order parameters in syntax and ordering of morphemes in morphology, we use the sign structure of the spectrum to also encode choices of planar structures. The tree-size limits to the faithfulness of the spectral embedding are compatible with reasonable bounds on the size of typical structures needed for setting parameters by positive examples in a learning process. We use our previous model of the sy",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Isabella Senturia, Matilde Marcolli",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "e6411206bb56c4160693",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Turning Disagreement Into Supervision: Clipped-Token Suppression in On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.50068",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "On-policy self-distillation (OPSD) typically gives the teacher privileged access to a reference solution. How can students improve without one? Pointwise clipping turns teacher--student disagreement into supervision, outperforming forward KL more often under stronger initial disagreement. We decompose clipped updates into clipped-token suppression and preference matching among the remaining tokens. Although the teacher assigns clipped tokens higher probabilities than the student does, suppression lowers their logits. On Shortest Path with neutral text, restoring suppression alone at otherwise masked positions raises Qwen3-4B-Instruct-2507 accuracy by 8.4 percentage points, versus 0.5 for preference matching alone. Suppression alone thus recovers most of clipping's early gains. We prove that student entropy bounds suppression strength at each position. Token-level analysis shows that suppression concentrates at high-entropy positions and that teacher predictions guide update locations and directions. Relocating or reversing simplified top-token updates reduces accuracy. Across three procedural tasks, reference solutions offer no consis",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Yuan Lei, Jian Xue, Shun Mao, Hao Wu, Yi Liu, Ke Lu",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "88031fffa7da27c6d560",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "Activation Programming for Reasoning Repair in Language Models",
+      "url": "https://arxiv.org/abs/2612.50108",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "A recurring reasoning error can require a different token on each input. Activation Programming (AP) uses Output Perturbation Probing to rank neurons by their activation differences after two candidate tokens, weighted by the gradient of the logit gap. AP applies signed offsets one position earlier, before the frozen model chooses. On 48 new SQL schemas, eight fixed offsets raised correct Qwen2.5-Coder queries from seven to 16, compared with 17 when we supplied the required token. To test what the edit changes after the choice, we replay each candidate with and without the edit. On 240 new Tulu SQL requests, copying AP's newline reproduced 21 of 59 repairs. Supplying a single comma-plus-newline token reproduced 54 and gave 165 correct queries overall against 167 for AP. In a separate study of dense steering on 240 MATH problems, testing the native opening as well as the steered one raised the number of problems with a detected grade change from 44 to 72.",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Hongliang Liu, Hongnian Huang, Tung-Ling Li",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "40e72ac6cd99ed2badd6",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+      "url": "https://arxiv.org/abs/2612.50633",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMem stores all turns verbatim alongside selective human-turn anchors, fuses both views without LLM planning, and combines a one-token semantic router with deterministic temporal alignment, participant scoping, and conditional symbolic verification. Across all ten settings, EasyMem improves over raw-turn retrieval by 2.2-13.2 percentage points and leads each setting's strongest external temporal baseline by 5.3-24.8 points, reaching up to 84.6% on LoCoMo and 81.8% on LongMemEval-S. Even at compact s",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Beichen Huang, Zongxi Li, Haoran Xie",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
+    {
+      "id": "5bbb18a5d0b683ad72c2",
+      "source_id": "arxiv-cs-cl",
+      "source": "arXiv · AI for Math · cs.CL",
+      "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+      "url": "https://arxiv.org/abs/2612.50644",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "date_precision": "datetime",
+      "excerpt": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairnes",
+      "summary_kind": "source_excerpt",
+      "domain": "mathematics",
+      "topics": [
+        "ai_math"
+      ],
+      "content_type": "paper",
+      "priority": 78,
+      "recency_basis": "announced",
+      "authors": "Hadi Al Khansa, Chaymaa Abbas, Mariette Awad",
+      "source_refs": [
+        {
+          "id": "arxiv-cs-cl",
+          "name": "arXiv · AI for Math · cs.CL"
+        }
+      ],
+      "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
+      "discovery_score": 97.9
+    },
     {
       "id": "a4d8c04124816ee21e88",
       "source_id": "arxiv-math-nt",
@@ -408,7 +2197,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "逆向数学以及伯奇和斯温纳顿-戴尔猜想",
       "excerpt_zh": "对于 $\\mathbb{Q}$ 上的固定椭圆曲线，Birch 和 Swinnerton-Dyer 猜想在显式计算和下降约定下允许纯粹的一阶算术公式。通过统一正确的中心导数程序和固定的规范高度，秩相等具有 $\\Pi^0_2$ 形式。相对于完整的 Selmer-Kummer 表示及其语义充分性，Tate-Shafarevich 群的见证有限性断言具有 $\\Sigma^0_3$ 上限。一旦提供了所需的算术不变量和计算数据，数值首项恒等式为 $\\Pi^0_1$。我们校准主要成分的基本成本（模块化、Gross-Zagier、Kolyvagin、Kato、Skinner-Urban、Serre）、区分语句复杂性、所提供包装的验证及其内部生产。在 Iwasawa 理论中，相对于有效的单变量局部代数包，在 $\\mathsf{ACA}_0$ 中从见证的扭转表示中验证了有限生成的扭转 $\\Lambda$ 模直至伪同构的结构定理。提供普瓦图-塔特和欧拉特征证书"
     },
@@ -437,7 +2226,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "小数部分约旦和的多项式",
       "excerpt_zh": "我们研究 $F_{B,f}(n)=\\sum_{m\\geq1}f(m)B(\\{n/m\\})$，其中 $B$ 是右连续阶跃函数，具有有限多次跳跃，在零附近消失。对于每个整数$r\\geq1$，我们证明$F_{B,J_r}(n)$是$n$中的多项式当且仅当$B$是函数$\\lfloor qx\\rfloor$、$q\\geq2$的有限线性组合。在所有其他情况下，$F_{B,J_r}$ 的生成函数都以单位圆作为自然边界。相反，在$f(1)=1$的乘法函数中，$B(x)=\\lfloor2x\\rfloor$和$B(x)=\\lfloor3x\\rfloor$的多项式表征了Jordan totient函数$J_r$、$r\\geq0$和M\\\"obius函数。"
     },
@@ -466,7 +2255,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "无平方自商校正的同余预测",
       "excerpt_zh": "对于无平方 $m$ 和变量素数 $q$，我们研究校正 $C_m(q)$，它消除了具有 $mq$ 循环自商的复杂椭圆曲线的类数计数中的重数。我们证明，当 $m\\in\\{1,2,3,5\\}$ 时，固定的同余模精确地确定了所有足够大素数的校正。对于每 $m$，我们将最小可能的错误密度表示为环类域组合的阿贝尔化上的条件最大值之和。外积准则检测换向器坐标之间的依赖性。在 $m=17$ 处，两个这样的坐标被限制为对角子组。可用的附加信息模 $16$ 将减少的属数据的最佳误差从 $15402440983/24461180928$ 降低到 $14960314303/24461180928$。"
     },
@@ -495,7 +2284,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "以 2 为底的有限和公式",
       "excerpt_zh": "对于整数 $m\\geq 0$，我们证明了一个以 2 为基数表示的 $\\mathbb{R}$ 或 $\\mathbb{Q}_2$ 中 $m$ 任意数字的加法公式。该公式将和的数字表示为我们称为 1 的 $m$ 二元分区的加权生成函数。该生成函数采用布尔多项式的规范多线性形式。我们证明这些分区具有递归结构，我们使用某些树来解释该结构。本文以 \\cite{DeFranco} 以及 \\cite{Dai} Dai、Dai 和 Xu 的工作为基础，他们考虑了两个任意数的 $p$-adic 加法的公式。"
     },
@@ -524,7 +2313,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "删除了二阶点的投影线上的德林菲尔德模的模空间",
       "excerpt_zh": "设 $\\A$ 为 $\\Fq$ 上的投影线的坐标环，并删除了二次闭点。我们研究通用特征中的rank-$r$ Drinfeld $\\A$-模块。在每个前导系数分支上，附加到动机的 $2\\times2$ 矩阵的唯一交替因式分解通过扭曲多项式的有序序列产生显式参数化。这些多项式的次数定义了粗略模空间的分层，该分层由 $r$ 的组合索引为奇数部分。 $(1,\\ldots,1)$ 类型的层是维度为 $r-1$ 的密集开环。每个层的闭合精确地由通过将奇数大小的组中的连续部分合并而获得的层组成。有序因子决定并由相关向量束周期链与弗罗贝尼乌斯和区分生成元的同构类决定。"
     },
@@ -553,7 +2342,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "$\\Gamma_1(q)$-自守$L$-函数族在$s=1/2$处的不消失",
       "excerpt_zh": "我们证明，与相对于 $\\Gamma_1(q)$ 的固定权重 $k$ 的全纯模形式的基础相关的 $L$ 函数中，至少 $\\frac{1}{2}$ 不会在中心值处消失，就像 $q\\to\\infty$ 通过素数一样。这改进了 Djankovi\\'c 工作中先前最著名的 $\\frac{1}{3}$ 比例。"
     },
@@ -582,7 +2371,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "古拉克猜想和最后一个高斯周期的常态",
       "excerpt_zh": "令$q=p^r$ 与$p$ 素数，并令$\\eta_e$ 为$e\\mid q-1$ 阶在$\\mathbb{F}_q$ 上的最后一个高斯周期。我们证明，如果$r$是素数幂且$p\\nmid r$，则$\\eta_e$在$\\mathbb{Q}$上有度$e/\\gcd(e,(q-1)/(p-1))$，并且它的共轭形成$\\mathbb{Q}(\\eta_e)$在$\\mathbb{Q}$上的正规基。当 $r$ 是素数幂时，我们建立了 $p>e$ 的 Gurak 猜想。当$e$为素数幂时，$\\eta_e$的度数公式和正态性对于所有满足$e\\mid p^r-1$的$p$和$r$都成立。最后，我们表明，当且仅当 $e\\mid p-1$ 时，$e$ 高斯周期是成对不同的，在这种情况下，所有成对差异都具有 $p$-adic 估值 $r/e$。"
     },
@@ -611,7 +2400,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "excerpt_zh": "令 $g(p)$ 和 $G(p)$ 为最小正数和最小素数原根模素数 $p$。假设 Dedekind zeta 函数为 GRH，我们证明 \\[ \\log\\frac{\\#\\{p\\le x:G(p)>y\\}}{\\#\\{p\\le x:g(p)>y\\}} \\sim\\kappa\\,\\frac{y}{(\\log y)^3},\\qquad \\kappa=0.97069\\ldots, \\] 一致为$x,y\\to\\infty$ 与 $y/\\log y\\le c_*\\log x$ 对于足够小的 $c_*>0$。相应比例的对数首先在第三项上不同。我们通过将每个大素数的倍数一起筛选来获得它。在数域上，当窄类数超过 1 时，全正原根范数的主导项恰好不同。我们还证明了 Elliott 和 Murata 对 $p$ 的均值猜想以及他们对 $2p$ 的类似猜想。",
       "title_zh": "论最小原根和狭隘理想类"
     },
@@ -640,7 +2429,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "接近二的幂的模子集和集的半径和枚举",
       "excerpt_zh": "设$N=2^n+t$为固定整数$t$。我们研究 Cambie、Gao、Kim 和 Liu 提出的关于 $n$ 元素模 $N$ 的子集和的两个问题。对于每个固定的 $A>0$，具有至少 $(1-n^{-A})2^n$ 不同总和的集合中最小可能的最大正元素的阶数为 $N\\sqrt{\\log n/n}$。当所有子集的这一部分必须具有唯一表示的总和时，相同的顺序成立。构造限制二进制进位寿命，而下限使用第一个傅立叶系数。在精确区分的情况下，对于 $n\\ge3$，第三班的最小值为 $3\\cdot2^{n-3}+1$。对于每个具有复合奇数部分的正移位 $t$，精确集合的数量除以 $N^{2+v_2(t)}$ 趋于无穷大。除数链可防止碰撞并区分符号和单位膨胀下的集合族。"
     },
@@ -669,7 +2458,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "作为三次展开器的对称群",
       "excerpt_zh": "卡萨博夫证明了交替群和对称群是具有有限数量生成元的扩展器。从他的生成器开始，我们将这个数字减少到两个，其中一个是对合。因此，所有这些组都具有具有均匀两侧谱间隙的非二分三次凯莱图。对于$S_n$，我们还获得二分的。生成器的数量和度数都是尽可能最小的。这解决了Breuillard、Green、Guralnick 和Tao、Breuillard 和Lubotzky、Parzanchevski 和Puder 讨论过的一个悬而未决的问题。"
     },
@@ -698,7 +2487,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "四色定理的两个扩展",
       "excerpt_zh": "我们用四色定理来证明以下两个扩展。 \\begin{enumerate} \\setlength{\\itemsep}{.35em} \\setlength{\\parskip}{0pt} \\item \\emph{同态。} 对于每个整数 $k\\geq2$，有符号平面图映射到有符号射影立方体 $\\SPC(k)$ 当且仅当其每个循环都映射到有符号射影立方体 $\\SPC(k)$。 \\item \\emph{边缘着色。} 对于每个正整数 $q$，如果至少有 $q$ 边离开每组奇数基数的顶点，则无环 $q$-正则平面多重图允许适当的 $q$-边缘着色。 \\end{enumerate} 对于 $q=k+1$，已知这两个语句是等效的。我们给出单独的归纳证明。四色定理给出了 $k=2$ 的情况，并且在 Tait 的公式中，给出了 $q=3$ 的情况。这两个证明的关键是以下关于肯普互换的定理。 \\begin{kempeA} 设 $q\\geq3$ 为整数，$X$ 为具有适当 $q$ 着色 $f$ 的连通图。令$A$ 为$V(X)$ 的非空子集，并令$t$ 为$A$ 外部$X$ 的顶点。对于 A$ 中的每个 $a\\in，令 $h(a)$ 为调色板中除 $f(a)$ 之外的颜色。有一系列 Kempe 交换，$A$ 的每个顶点的颜色始终保持不变，在后面"
     },
@@ -727,7 +2516,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "队列号不受堆栈号或树宽多项式的限制",
       "excerpt_zh": "堆栈号和队列号是测量堆栈和队列数据结构各自幂的图形参数。 Heath、Leighton 和 Rosenberg [SIAM J. Discrete Math., 1992] 问堆栈号是否受队列号限制，反之亦然。 Dujmovi\\'c、Eppstein、Hickingbotham、Morin 和 Wood [Combinatorica，2022] 表明 4 队列图具有无界堆栈数，这意味着堆栈数不受队列数限制。我们证明 3 堆栈图具有无界队列号，这意味着队列号不受堆栈号限制。这样就完成了Heath、Leighton和Rosenberg问题的解决。我们从作为树宽函数的队列数的超多项式下界推导出这个定理，它回答了 Dujmovi\\'c、Morin 和 Wood 的问题 [SIAM J. Comput., 2005]。"
     },
@@ -756,7 +2545,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "多面体周环",
       "excerpt_zh": "Clader、Damiolini、Eur、Huang、Li 和 Ramadas 在一系列论文中引入了多重排列 Chow 环，用于研究具有循环对称性的模空间。它类似于 $A$ 型全六面体变体的 Chow 环，并且概括了 $B$ 型的 Chow 环。在这项工作中，我们通过显式的 Gr\\\"obner 基建立了多置换 Chow 环的组合结构，产生了 Feichtner-Yuzvinsky 型单项式基。根据这个基础，我们推导出了一个用乱序多项式表示的希尔伯特级数公式，并推导出 $\\gamma$-正性。我们计算两个自然群作用下的等变希尔伯特级数，并构造组合和等变映射，建立回文性和单峰性。"
     },
@@ -785,7 +2574,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "每个固定度数 $d\\ge 3$ 的常规图形的周长高于 $4/3$ 基准",
       "excerpt_zh": "对于每个固定整数 $d\\ge 3$，我们构造一个连接的简单二分 $d$ 正则图序列，其顶点为 $n$，$n\\to\\infty$，周长至少为 $(69/50)\\log_{d-1} n-O_d(1)$。这里$n$ 计算两个部分并且没有规定顺序。对于每个素数幂 $q$，我们的度 $q+1$ 算术图的周长为 $(3/2)\\log_q n+O_q(1)$。当 $q$ 为素数时，这些相同的图就是拉马努金图。特别是，我们在 $\\mathrm{SL}_3(\\mathbb Z/17^j\\mathbb Z)$ 的两个副本上给出显式立方拉马努扬族，并确定每个 $j\\ge1$ 的周长和完全自同构群。我们通过将 $g-1$ 的约简范数与分支酉树上同余元素 $g$ 的位移联系起来，证明算术周长下界。我们通过规定 $g$ 的迹来获得这些算术族的匹配上限。对于每个足够大的固定 $d$，我们可以通过 $|\\lambda|\\le 2\\sqrt{d-1}+C d^{21/80}$ 达到 $69/50$ 下界，对于除 $\\pm d$ 之外的每个邻接特征值 $\\lambda$，其中 $C$ 为绝对值。我们通过矩阵差异和积分流选择规则生成子图。"
     },
@@ -814,7 +2603,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "$4$-均匀单纯形和最大单纯形循环的图尔数",
       "excerpt_zh": "如果每个 $5$ 集合跨越偶数条边，则 $4$ 图是一个共循环。 Kalai 推测 $n$ 个顶点上的余循环的最大尺寸等于 Tur\\'a 数 $K_5^{(4)}$。我们证明存在一个整数 $n_0$，使得对于每个 $n\\ge n_0$，Kalai 等式成立，并且每个极值 $K_5^{(4)}$-free $4$-图都是余循环。我们对这些极值图进行分类，并表明每个极值图与 Giraud 图最多的不同之处在于一个 $2$ 集合的链接。我们通过证明对于无限多个 $n$ 存在极值 $K_5^{(4)}$-free $4$ 图（不是 Giraud 图）来反驳 Markstr\\\"om 的猜想。我们还证明了两个问题中的最大边密度为 $11/16+3/(4n)+o(1/n)$，回答了 Mackey 的问题。"
     },
@@ -843,7 +2632,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "路径能量猜想的反例",
       "excerpt_zh": "图的路径矩阵（也称为连通矩阵）是这样的矩阵，其非对角线 $v$-$w$ 条目是顶点 $v$ 和 $w$ 之间的内部顶点不相交路径的最大数量，并且其对角线上只有零。路径能量是该矩阵的特征值的绝对值之和。 Shikare、Malavadkar、Patekar 和 Gutman 推测 $n$ 个顶点上的连通图的路径能量至多为 $2(n-1)^2$。在这篇文章中，我们通过一个明确的反例来反驳这个猜想。"
     },
@@ -872,7 +2661,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "Boroczky 配置和遏制问题",
       "excerpt_zh": "我们提供了一个概念证明，证明在任何 12 条或更多线的 Boroczky 配置中，三点理想的第三个符号幂在其第二普通幂中是不包含的。为此目的开发的新方法可能对类似问题感兴趣。"
     },
@@ -901,7 +2690,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "$d$ 度曲面模中的特殊低维轨迹",
       "excerpt_zh": "我们证明，在通用皮卡德秩大于 2 的 $\\mathbb{P}^3_{\\mathbb{C}}$ 中，5 阶曲面的模中只有有限多个 Noether-Lefschetz 轨迹。我们还证明，对于 6 阶曲面，同样如此，而且，小于 $h^{2,0}$ 的余维数只有有限多个 Noether-Lefschetz 分量。关键投入是巴尔迪、克林格勒和乌尔莫在非典型交叉口领域的最新进展，以及具有不可分解 IVHS 的霍奇结构 Mumford-Tate 群的关键技术成果。"
     },
@@ -930,7 +2719,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "分级点良模空间的有限性",
       "excerpt_zh": "我们给出一个简短的概念性证明，即给定一个具有良好模空间 $X$ 的准紧代数栈 $\\mathcal X$，$\\mathrm{Grad}(\\mathcal X)$ 的每个准紧连通分量的良好模空间在 $X$ 上是有限的。我们的主要中间结果表明，如果堆栈 $\\mathcal Y$ 是一个 $\\Theta$ 动作，收缩到具有良好模空间 $Z$ 的堆栈 $\\mathcal Z$ 上，那么 $Z$ 是 $\\mathcal Y$ 的分类模空间。"
     },
@@ -959,7 +2748,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "一参数族超特殊超椭圆曲线的全等条件和特征界",
       "excerpt_zh": "令$r \\ge 3$ 为整数，并令$p > 2$ 为不整除$r$ 的质数。我们研究由 $y^2=(x^r-1)(x^r-\\lambda)$ 定义的 $\\overline{\\mathbb{F}}_p$ 上的单参数族中的超特殊超椭圆曲线，其中 $\\lambda \\ne 0, 1$。我们证明，如果该族中的一条曲线是超特殊的，则 $p$ 与 $1$ 或 $-1$ 模 $2r$ 全等。对于 $\\lambda = -1$，当且仅当 $p \\equiv -1 \\pmod{2r}$ 时，曲线是超特殊的。对于 $\\lambda \\ne -1$，我们为两个同余类给出 $p$ 的显式下界，并且这些下界在 $r$ 中是二次的。作为同余条件的结果，我们证明了Ohashi和Kudo关于四格超特殊超椭圆曲线的猜想的一部分。同余条件来自于 Frobenius 态射对与 $\\mathbb{F}_{p^2}$ 上的模型上的无穷远两个点相对应的点的作用，该模型是一条最大曲线，下界来自于 Cartier-Manin 矩阵条目的三项递推以及附加到该递推的三对角行列式。"
     },
@@ -988,7 +2777,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "赫尔维茨--布里尔--诺特理论中单性要素的构建",
       "excerpt_zh": "Hurwitz--Brill--Noether 轨迹参数化曲线上的特殊线束，这些曲线是 $\\mathbb{P}^1$ 的 $k$ 覆盖度。当通用 Hurwitz--Brill--Noether 轨迹一般是 $k$ 模空间的有限覆盖 $\\mathbb{P}^1$ 覆盖时，我们证明它们的单峰群包含由 $k$ 核心画面上的某些组合自然运算生成的排列子群。"
     },
@@ -1017,7 +2806,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "代数对应对应",
       "excerpt_zh": "我们以 fpqc 堆栈等价形式在任意基环上建立一般代数 Krichever 对应关系。这种对应关系将某些几何数据与佐藤格拉斯曼函子的某些点相关联。我们还通过 Tate $R$ 模块中离散格的概念来定义后者，其中 $R$ 是任意交换环。我们证明 Sato Grassmannian 由分离的代数空间表示，并且对于基本 Tate $R$ 模块，由分离的方案表示。将 Krichever 对应关系与这些可表示性结果相结合，我们证明了三元组和五元组的模函子可以用单独的格式表示。最后，使用 Krichever 对应关系，我们在三元组和五元组的模方案上构造某些 ind 方案的动作。"
     },
@@ -1046,7 +2835,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "有限域上超曲面线性族的几何不可约性",
       "excerpt_zh": "对于每个素数幂 $q$，我们确定 $\\mathbb{P}^n$ 上 $\\mathbb{F}_q$ 上 $\\mathbb{P}^n$ 的 $d$ 度超曲面线性系统的最大投影维数，其中 $\\mathbb{F}_q$ 有理成员都是几何不可约的。对于 $n,d\\ge 2$，我们证明这个维度是 $\\binom{n+d-1}{n-1}-1$，除非 $d=2$ 且 $n$ 是奇数，在这种情况下它是 $\\binom{n+1}{2}-2$。"
     },
@@ -1075,7 +2864,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "$G$ 星座的模空间和商曲面的双有理几何",
       "excerpt_zh": "我们证明了石井猜想，即 Craw-Ishii 猜想的非蠕动模拟，对于每个有限子群 $G \\subset GL_2(\\mathbb{C})$： $\\mathbb{C}^2/G$ 的分辨率是稳定 $G$ 星座的模空间当且仅当它由商对的最大分辨率主导时$(\\mathbb{C}^2/G,B)$，其中$B$是由商图确定的边界除数。更一般地说，我们证明 $\\mathbb{C}^2/G$ 上的法向表面射影和双有理是半稳定 $G$ 星座模空间的归一化相干分量，当且仅当它由最大分辨率主导时。我们还通过几何不变量理论的变化实现了这些分辨率的双有理收缩。"
     },
@@ -1104,7 +2893,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "QuasiP：一个基于 COCO 的工具箱，用于非线性 ODE 中准周期解的连续性",
       "excerpt_zh": "我们引入了一个基于 COCO 的工具箱，用于一阶和二阶非线性 ODE 中准周期解的数值延拓。它能够计算具有自主和非自主动力系统的环面倍增特性的准周期解分支。它目前集成了两种最先进的数值方法：即多步变系数公式（m-VCF），它直接求解控制不变环面的偏微分方程；以及基于傅立叶级数展开的射击方法（FSE-SHT），它搜索满足庞加莱图的不变轨迹。采用稳健的相位条件来解决由未知基频引起的不变环面的相位模糊。李亚普诺夫稳定性分析作为连续后的后处理步骤进行。数值算例表明，m-VCF具有很强的鲁棒性和准确性，适合深入分析，而FSE-SHT具有未知量少、支持并行计算的特点，适合高维系统。此外，工具箱自然减少到co"
     },
@@ -1133,7 +2922,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "弹性材料随机均匀化中微观几何随机变化的形状摄动方法",
       "excerpt_zh": "我们关注复合材料微观结构中形状不确定性的量化。我们考虑多孔材料，其中各个孔是随机扰动的，但基础统计数据是周期性的。我们通过二阶形状泰勒展开将有效张量相对于晶胞上的随机形状变化进行线性化，以获得可以通过确定性均质化解决的问题。通过考虑细胞簇，我们获得了所考虑的随机均质化问题的更准确的近似值，尽管数值计算可以主要在单位细胞上执行。数值结果证实，这种方法提供了非常准确的近似值，而不需要很高的计算成本。事实上，线性化的有效张量以高精度逼近真实有效张量的期望和方差，即使对于较大的扰动参数值也是如此。"
     },
@@ -1162,7 +2951,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "稀疏设计：门控极限学习机的块预处理器",
       "excerpt_zh": "极限学习机 (ELM) 将线性微分问题的物理信息网络训练减少为单个线性最小二乘问题。生成的矩阵是密集且病态的，因此难以求解：密集分解的成本是特征数量的立方，并且迭代求解器停滞。在这项工作中，我们证明，将神经元乘以单位的平顶分区（称为门）的函数可以使特征矩阵稀疏，并且它的块自然地提供预处理器。此外，在均匀细胞上，在任何维度和任何激活中，特征及其导数的 Gram 矩阵的每个块都是细胞大小乘以有限多个参考块之一的幂，这些参考块在一维中形成块托普利茨矩阵。我们进一步分析根据局部奇异值分解构建的预处理器。我们表明高原块从下方限制了光谱；块雅可比从上面对其进行限制，并使预条件正规方程带状，以便直接以线性成本求解；重叠门块上的加法 Schwarz 方法有一个缺点"
     },
@@ -1191,7 +2980,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "非线性 GMRES 的渐近收敛：急剧速率和不规则残差行为",
       "excerpt_zh": "为了解决表征外推方法渐近收敛性的开放问题，我们研究了解附近的非线性 GMRES，并表明其长期收敛性可能比其逐步残差最小化所暗示的要微妙得多。在局部平滑度和矫顽力假设下，我们在有限维度上建立了尖锐的均匀局部收敛率，并将其连接到线性化残差迭代。对于正态线性化，剩余折减因子沿每个足够小的非终止轨道收敛，而非正态性可能导致更复杂的行为。通过明确的例子，我们表明有限的收敛历史可以掩盖最坏情况渐进率的实质性变化。我们还构建了一个平滑问题，其渐近行为敏感地依赖于初始残差方向：即使使用局部收缩的基础迭代，根收敛因子也不需要存在。尽管存在残余折减因子的共同限制分布，这种情况仍可能发生。这些现象已经在深度一出现，这是一个最小的设置，也"
     },
@@ -1220,7 +3009,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "一维半离散波动方程均匀边界可观性的传播条件",
       "excerpt_zh": "我们研究了当网格细化时，一维波动方程的哪些空间半离散化可以从边界一致地观察到。我们采用一种节点方法，考虑一个重复单元的方案，并根据该单元上的传播条件 (PC) 证明一般定理。 If (PC) holds, waves cross every mesh without reflection, and the scheme is uniformly observable on any mesh. If it fails, the observability constant grows at least exponentially on uniform meshes.在（PC）下，我们还证明了规则网格上最后一个单元的能量的两侧不等式，这允许更一般的观察设计。 To show the power of the method, we apply it to Gauss collocation and finite elements of arbitrary order.我们证明高斯配置在每个阶上都是一致可观的，而具有一致质量和谱元素的有限元在任何程度都不是一致可观的。"
     },
@@ -1249,7 +3038,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "传播直到成功：通过形状空间中的水平随机游走进行精细形状配准",
       "excerpt_zh": "考虑到一组具有相似特征但具有微妙几何变化的形状，在整个集合中建立一致的对应关系是具有挑战性的。现有的配准方法通常依赖于成对对齐，独立处理形状，忽略了集合内的内在关系。此外，通过限制与现有采样点的对应关系，他们可能会错过样本之间更准确的对应关系。在本文中，我们介绍了通过水平随机游走迭代重加权形状配准（IRSR），该框架将配准问题从单个形状转移到整个形状空间的几何形状。 IRSR 以水平扩散图 (HDM) 为基础，利用联合光谱表示来捕获形状内的几何形状和交叉形状的关系。通过迭代投影和加权回拉过程，该方法在每个形状上生成新的采样点，同时细化学习的形状空间几何形状。这建立了一种反馈机制，其中改进的注册导致了更精细的表示"
     },
@@ -1278,7 +3067,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "鲁棒$H(\\mathrm{div})$-不可压缩纳维-斯托克斯方程的一致分裂方案",
       "excerpt_zh": "这项工作为不可压缩的纳维-斯托克斯方程建立了一种高阶 $H(\\mathrm{div})$ 一致的一致分裂方法。该公式将速度的 Raviart--Thomas 有限元与不连续压力近似相结合，并对 Navier--Stokes 系统进行解耦。由此产生的方案允许连续求解动量和压力更新，避免使用最少步数的鞍点系统，具有一致的边界条件，并提供有效的线性化变体。与投影方案相比，没有观察到分裂误差，允许任意高阶时间积分。符合 $H(\\mathrm{div})$ 的方法显示出良好的能量守恒特性，并且与使用相同数量单元的可比阶数的相关 $L^2$ 符合方法相比，产生的自由度较小。使用解析解的数值实验证明了预期的空间收敛速度和高达三阶的时间收敛，减少了时间步细化下的发散误差，以及网格变形下的鲁棒性。 Benchmark problems, such as the 3D Taylor"
     },
@@ -1307,7 +3096,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "低秩近似的快速动态误差估计",
       "excerpt_zh": "本文描述了一种快速随机方法，用于在完全计算低秩近似的因子之前估计其 Frobenius 范数误差。应用包括自适应排名选择和筛选廉价但可能不可靠的近似方案。该方法评估$\\operatorname{ran}(F)$捕获$\\operatorname{ran}(A)$对于高矩阵$F$的捕获程度，例如通过随机范围查找或对$A$的列进行采样。通过草图最小二乘法将一个小的独立高斯探针样本 $AG$ 拟合到 $F$，并在原始空间中评估残差。对于大小为 $m\\times r$ 的 $F$，快速草图可降低从 $O(mr^2)$ 获取 $AG$ 正交化到近 $O(mr)$ 加上小型最小二乘解后的成本。由于正交投影最小化了给定探针的残差范数，因此无论草图的质量如何，通常的误差置信上限仍然有效。如果独立于探针将列添加到 $F$，则可以使用相同的探针在每一步测试固定公差，并具有与单次检查相同的置信度保证。测量"
     },
@@ -1336,7 +3125,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "$\\mathcal{P}(\\omega)/\\mathrm{fin}\\not\\simeq \\mathcal{P}(\\omega_1)/\\mathrm{fin}$",
       "excerpt_zh": "结果表明$\\mathcal{P}(\\omega)/\\mathrm{fin}$和$\\mathcal{P}(\\omega_1)/\\mathrm{fin}$在ZFC中不是同构的。"
     },
@@ -1365,7 +3154,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "哥德巴赫型 {\\L}ukasiewicz 矩阵中的同义反复、说谎者和二的幂",
       "excerpt_zh": "在“{\\L}ukasiewicz's Logics and Prime Numbers”中，A.S. Karpenko 通过 {\\L}ukasiewicz 类型的有限逻辑矩阵来表征素数、素数幂、偶数和奇数，并提出了一个矩阵，其重言式对于两个素数之和的偶数应该精确存在，而充分性方向保持开放。我们回答这个问题。在其字面读法下，所提出的矩阵具有同义反复，当且仅当 $n$ 是偶数或 $\\Omega(n)\\le2$，并且在自然读法中当且仅当 $n$ 是 $2$ 的幂。两种读数都没有看到哥德巴赫对。 $n\\neq2^k$ 的障碍是一组不变的倍数，它避免了“骗子”值 $n/2$，即 {\\L}ukasiewicz 否定的固定点；对于 $n=2^k$，通过重复加倍，明确的同义反复到达了说谎者。对于用任意谓词 $P$ 代替“两个素数”的矩阵族，我们给出一个精确的标准：当且仅当 $P$ 满足 $n$ 的每个素数约数的一个局部条件时，存在同义反复，因此无法检测到奇数的属性。盲目性仅涉及有效性：即使 $n\\ge8$ ，单个单变量公式 $\\tau$ 在第 $n$ 个矩阵中是可满足的，当且仅当 $n$ 是两个 dis 的和"
     },
@@ -1394,7 +3183,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "乘法可以由加法和 Collat​​z 可达性定义",
       "excerpt_zh": "当 $n$ 为偶数时，Collat​​z 映射将 $n$ 发送到 $n/2$；当 $n$ 为奇数时，Collat​​z 映射将 $n$ 发送到 $3n+1$。当 $x$ 通过映射迭代到达 $y$ 时，Collat​​z 可达性关系 $R(x,y)$ 成立。 Collat​​z 猜想自 20 世纪 30 年代以来一直存在，指出每个正整数通过 Collat​​z 图的迭代达到 $1$。自 1972 年以来，数学家们已经得出了有关 Collat​​z 类函数的不可判定性结果，尽管没有一个结果属于规范映射。据我们所知，本文给出了与规范 Collat​​z 图相关的第一个不可判定性结果：我们证明乘法在结构 $\\mathfrak{R}=(\\mathbb{N};0,1,+,\\leq,R)$ 中是一阶可定义的。因此，$\\operatorname{Th}(\\mathfrak{R})$ 图灵等价于真正的算术并且是不可判定的。这保证了涉及 Collat​​z 可达性的一阶句子的存在，而这些一阶句子在皮亚诺算术或 ZFC 等健全有效的公理化系统中是无法证明的。由于这个结论适用于完整的理论$\\operatorname{Th}(\\mathfrak{R})$，它并没有解决属于该理论的特定句子的独立性，这意味着我们不证明"
     },
@@ -1423,7 +3212,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "超现实价值遗传功能分析的基础",
       "excerpt_zh": "康威的超现实数 $\\mathrm{No}$ 形成了一个类大小的字段，为具有丰富模型理论结构的两人游戏引入。 Gonshor 为 $\\mathrm{No}$ 配备了自然指数，Ehrlich 和 van den Dries 表明这使其成为带有指数的实数类大小模型。当 $\\alpha$ 是 epsilon 数时，序数 $\\alpha$ 的截断给出了实数幂模型。集合大小的模型作为子结构嵌入到 $\\mathrm{No}$ 中，因此从这个意义上来说它是通用的。我们询问这些截断结果在多大程度上扩展到遗传功能的扩展。我们研究指数、$\\omega$ 映射、其正域上的对数以及其他递归定义的函数。我们修改了先前工作中遗传函数的构造，以便函数组合并恢复 $\\exp$。复杂性通过世代（追踪对早期遗传功能的依赖）和维勃伦等级（原始固定 epsilon 输入增长不变量）来衡量。我们添加了贝伦贝姆 - 凡勃伦等级 (BVR)，用于衡量凡勃伦高度树木的保存情况。对于一组 $\\mathcal{G}$ 承认的带有 joi 的构造代码"
     },
@@ -1452,7 +3241,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "具有三个可数模型的有限公理化完整理论",
       "excerpt_zh": "我们构造一个有限关系语言的句子，该语言的理论是完整的，只有无限个模型，并且具有直到同构的恰好三个可数模型。这回答了 Peretyat'kin 的问题。稠密线性阶带有递增序列，其项通过有限派测试一一恢复。三角形局部规则的有限系统强制扩展到任意大的有限集。然后通过序列上方的切割对可数模型进行分类。句子模型之间的每个同态都是一个基本嵌入，因此其理论是模型完备的。对于每个 n $\\geq$ 3，一个变体给出了一个具有恰好 n 个可数模型的有限公理化完整理论。"
     },
@@ -1481,7 +3270,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "用微分代数整函数的零点定义实线",
       "excerpt_zh": "我们从复数域上的可定义性的角度研究由线性方程$F_{zz}=(1+x^2)(4F_x-z^2F)+xF$确定的两个变量的整个函数$F$，其中$F(x,0)=0$和$F_z(x,0)=1$。 $F$ 是微分代数函数，与 Weierstrass 的 sigma 函数密切相关；我们称之为格子正弦。对于每个 $x$，$F(x,\\cdot)$ 的零点形成复数的离散子群，并且每个二阶晶格都会出现缩放。我们从 $F$ 的零集推导出实线的两个无参数定义。人们仅使用 $F$ 一次，以及整数的谓词，并且在无限逻辑中变得通用；另一个是一阶逻辑中的普遍性。该函数、其零集以及实数和整数的一对谓词是可相互定义的，因此当且仅当实数线是时，$F$ 在复指数域中是可定义的。 $F$ 的值定义了复数幂的存在性，但没有一个由 exp 或某个变量的其他刘维尔函数构建的项给出 $F$。"
     },
@@ -1510,7 +3299,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "度数末端的星型或膨胀替代方案的独立性 $\\aleph_1$",
       "excerpt_zh": "我们证明了 Geschke、Kurkofka、Melcher 和 Pitz 问题的答案与 ZFC 无关。他们询问 $\\aleph_1$ 度数的每个末端是否包含一个 $\\aleph_1$ 射线星，或者 Aronszajn 树上稀疏图的射线膨胀的细分，且稀疏图满足其有限边界条件。在 $\\diamondsuit_{\\omega_1}$ 下，我们构造一个只有一端的连通图，度为 $\\aleph_1$。该图既不包含 $\\aleph_1$ 射线星，也不包含 $\\omega_1$ 树上任何稀疏图的射线膨胀细分。如果 $\\mathfrak p>\\aleph_1$，则没有这样的星的度 $\\aleph_1$ 的每个末端都包含特殊 Aronszajn 树上稀疏图的射线膨胀的细分。稀疏图满足有限边界条件，细分的每条射线都属于给定端。肯定结果的证明使用伪交集来获取构造细分的顶点着色。"
     },
@@ -1539,7 +3328,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "极化的 Erd\\H{o}s-Rado 定理",
       "excerpt_zh": "我们证明，对于任何 $c: \\omega_2\\times \\omega_3\\to \\omega$，存在无限的 $A\\subseteq \\omega_2$ 和 $B\\subseteq \\omega_3$，使得 $c\\restriction (A\\times B)$ 是常数。"
     },
@@ -1568,7 +3357,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "基准、技能和工作流程：材料模拟的代理 AI",
       "excerpt_zh": "人工智能 (AI) 代理现在可以自主执行不同复杂性的任务，从高级软件工程任务到前沿数学问题。我们评估计算凝聚态物理和材料科学所需的能力，目标是根据第一原理预测材料特性，并最终启动自主材料发现活动。我们强调需要专门的基准来测试代理在常规和高级模拟中的极限，并引入一个衡量代理计算电子能带结构和声子频率的准确度和效率的基准。为了帮助代理选择模拟参数并协调多个步骤，而无需额外的强化学习，我们提供了来自传统工作流引擎的特定领域技能和可执行配方。我们发现智能体已经可以高精度地估计许多属性，但这些计算的效率仍需要改进以应用于前沿材料模拟。"
     },
@@ -1598,7 +3387,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "CausalMix：使用语言模型对混合因果发现进行基准测试",
       "excerpt_zh": "经典的因果发现方法从数值数据推断结构。大型语言模型（LLM）还可以利用有关变量和因果机制的先验知识。组合这些来源是否可以改善图形恢复？当变量名称和样本显示相同的图表时，仅靠正确的预测无法揭示模型使用的来源。我们将混合因果发现形式化为从语义信息、数字证据或两者中进行图恢复。为了衡量每个来源的贡献，我们引入了 CausalMix，这是一种模拟和评估套件，可让我们在保持另一个来源固定的同时改变一个来源。我们在 31 个因果图上对 7 个法学硕士进行了基准测试。将样本添加到元数据可以将 GPT-6-Astra 的平均有向边 $F_1$ 从 53.32% 提高到 62.63%，高于 GIES 所达到的 59.48%，GIES 是在每个图上评估的最强的纯数据方法。在两种方法都使用相同的完整样本预算的 21 个图表中，GPT-6-Astra 在仅使用元数据时落后于 GIES（59.18% 对 69.61%），但在使用样本时表现优于 GIES（74.65%）。 GPT-6-Astra 在小型图上领先，在中型图上可与经典方法相媲美。其准确度在 la 上急剧下降"
     },
@@ -1627,7 +3416,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "人工智能通信流程的数学理论",
       "excerpt_zh": "20世纪40年代，Shannon和Weaver将沟通问题分为三个层次，即符号层（A级）、语义层（B级）和有效性层（C级）。然而，这些层次仍然缺乏统一的理论框架。在这里，人工智能〜（AI）Flow开发了一个统一的图熵公式来表征实现每个级别的通信目标所需的信息，这揭示了连接所有三个级别的信息压缩的新原理。在此基础上，我们进一步将计算复杂性引入到理论框架中，这是经典信息论中没有考虑到的。此外，由于信息压缩容量和计算成本之间的权衡在理论上仍未得到探索，因此我们基于图熵制定了人工智能流的三个定律。具体来说，信息容量定律量化了系统相对于计算成本的信息压缩能力，衡量系统以计算换取带宽的效率。然后，当算力不足时，小机器和大机器之间的协作"
     },
@@ -1656,7 +3445,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "论证中的战略视角激活：阻止攻击的移除与逆转",
       "excerpt_zh": "许多决定都是通过权衡一组固定的论点做出的，而参与评估的观点各不相同。控制哪些观点处于活跃状态的代理人可以在不改变任何论点的情况下改变结果。我们在观点标记的论证框架中研究这个杠杆，其中主体选择积极的观点，机构确定其优先级。关闭视角会阻止其攻击。被阻止的攻击可以被消除，或者针对其来源进行逆转；我们将逆转视为举证责任规则。在四参数审查中，目标在其自己的观点处于活动状态时在每个优先级下都会被拒绝，但可以通过在适当的优先级下关闭该观点来接受。删除会删除沉默参数的攻击，并可以接受相互攻击的参数。逆转可以使扩展保持无冲突，将沉默的反对意见转向其来源，并达到任何基于价值的受众都无法达到的结果。在恒定的优先级下，积极的论点在两种解读下都具有相同的有根据的、完整的和首选的接受状态。判断是否存在获胜选择"
     },
@@ -1686,7 +3475,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "OrganicBench：大型语言模型可以像化学家一样推理吗？",
       "excerpt_zh": "大型语言模型在编码和数学定理证明方面已经超越了人类专家。然而，他们仍然在努力解决现实世界中的自然科学问题，从而限制了他们自主科学发现的潜力。我们发现有机化学是一个丰富且具有挑战性的测试平台，以现实世界化学为基础，用于评估人工智能化学家。为此，我们推出了 OrganicBench，这是一个多模式基准，包含基于已发表研究文献的 1,200 多个具有挑战性的有机化学问题。给定图像、SMILES 字符串或分子图中的问题描述，模型的任务是预测反应产物、推断关键中间体以及推理反应机制。这些任务需要模型理解现实的反应条件，应用正确的知识，并在多步合成路线中执行复杂的推理，超越基于记忆的事实问答。我们的评估表明，前沿专有和开源模型无法在这些问题上实现具有竞争力的性能，并且它们表现出一致的故障模式。过程级"
     },
@@ -1716,7 +3505,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "更好的 Pass@k，更糟糕的决策：验证者引导选择的可识别性和审核"
     },
     {
@@ -1744,7 +3533,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "深思熟虑的思维可以取代事实验证者吗？将验证计算编译成零标签自我进化的权重",
       "excerpt_zh": "具有可验证奖励的强化学习 (RLVR) 改进了大型语言模型中的推理，在数学和代码方面产生了巨大的收益。然而，它依赖于黄金答案或单元测试沙箱；当最近的无标签方法用快速模式多数投票或令牌置信度取代它们时，它们强化了错误的多元性，并将 Qwen3-4B 和 Qwen3-8B 上的 Pass@N 缩小了 1.3 到 2.7 个点。然而，我们发现该策略中并没有缺少可靠的验证：在深思熟虑的思维下，相同的权重验证和修复候选推导比 Qwen3-4B 和 Qwen3-8B 的多数投票准确率高 9.6 到 11.1 个点（总体为 89.1%-89.3%），甚至解决了高达 22.6% 的所有快速推出失败的提示。因此，我们引入了计算权重（C2W），这是一个在线自我进化框架，具有（1）一致门控的盲目审议自我审核，跳过已掌握的一致提示，同时剥离计票并根据不明确的提示对不同候选人进行洗牌，以及（2）相同权重的 Self-LUFFY 整合，与无 KL 的 DAPO 一起在有界政策塑造下挽救低支持提示。广泛的数值结果"
     },
@@ -1773,7 +3562,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "优化器可以纠正自己的错误吗？为什么更好的预测并不总是带来更好的训练",
       "excerpt_zh": "在语言模型微调期间，优化器可以使用过去的预测错误来完善其对训练步骤将改变损失的程度的预测。更准确的预测是否有助于它为下一步选择更好的学习率？比较整个训练运行让这个问题悬而未决，因为一个决定可以改变许多后续的行动。我们在 AG News 上使用三种语言模型，通过 135 对 200 步的运行来调查这个问题。每对中的一次运行使用原始预测，另一次使用修正后的预测。我们在相同的记录状态下测试这两种预测，以确定重现校正运行所需的最小校正集。我们的证明假设确定性训练、匹配的输入和预测仅通过行动影响训练。 59 对的动作有所不同。尽管其中 21 对在几个步骤上存在差异，但对其中 35 个进行一次更正就足够了。在这个探索性子集中，更准确的预测导致 17 个案例中有 3 个案例的主要验证损失较高。不太准确的预测导致 18 组中有 10 组的损失降低。每组中有 8 对在两个验证集上都有所改善。我们也"
     },
@@ -1802,7 +3591,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "迷失在离散化中：哪些守恒定律在梯度步骤中仍然存在？",
       "excerpt_zh": "深度线性网络上的梯度流保留了相邻层之间的 Gram 差异，称为平衡。我们证明，只要平衡图具有最大微分等级，平衡就决定了产品上所有平滑损失所共有的每个连续局部守恒定律。当所有隐藏宽度至少为 2 并且输入和输出不都是标量时，这在任意深度都成立。对于相同的宽度，只有比两个相邻层的总和更宽的层才能贡献所有足够小的梯度步共享的法则。在宽度相等的情况下，每个这样的定律都是局部恒定的。势头改变了法律的生存。具有任何学习率的重球步都会将权重和动量的某些斜对称组合乘以一个常数因子，而 Nesterov 动量在至少两倍的相等宽度上不保持任何东西。对于一般网络，单个点的两个排名条件会产生所有这些规则的完整列表。在通用权重下，我们在 widt 的温和假设下，通过多头注意力、残差连接和 RMS 归一化（有或没有经过训练的增益）获得任何深度的变压器的这些列表"
     },
@@ -1831,7 +3620,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "教学强化学习：利用特权信息进行自学的教学模型",
       "excerpt_zh": "典型的 LLM 后训练算法运行 $\\textit{on-policy}$，因此在超出 LLM 能力的任务上样本效率低下。他们依赖于 $\\textit{特权信息}$（例如，标记的最终答案或执行反馈）来进行 $\\textit{evaluate}$ 部署，而不是首先值得学习的 $\\textit{finding}$ 部署。我们能否利用特权信息来主动采样策略强化学习想要通过纯粹的计算偶然发现的部署？我们引入了教学强化学习，这是一个简单的方法，用于训练法学硕士将对特权信息的访问转换为可自学的部署，即模型可以在没有特权信息的情况下实现每一步的正确尝试。对于正在接受训练的法学硕士来说，这在推理和代理任务上优于策略强化学习和策略自蒸馏，在大多数情况下，3B--14B 模型在回归、编码和竞争数学方面的改进超过 $\\textbf{10--40%}$，在分子生成和代理搜索方面的改进超过 $\\textbf{170--200%}$。"
     },
@@ -1860,7 +3649,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "SUTRA：健全的上游轨迹增强了准确性"
     },
     {
@@ -1888,7 +3677,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "草图影响受到阻尼影响加上草图噪声：平均投影可以解决什么问题，不能解决什么问题",
       "excerpt_zh": "TRAK、LoGra 和 TrackStar 等训练数据归因方法在求逆曲率矩阵之前通过随机投影来压缩每个示例的梯度。我们将投影对影响分数的影响分解为阻尼位移和草图噪声，并测试一个模型的平均投影恢复程度。首先，投影提供阻尼：在 LoGra 尺寸和脊的 64x64 Kronecker 投影下，测量的迹线 rho（每个草图坐标的投影曲率的有效尺寸）在 Pythia-14M 至 160M 上的模块上具有中值 0.589-0.799；根据密集阻尼定律，投影将提供大部分有效阻尼。两侧草图不遵循该定律：对于克罗内克积曲率，它们精确地在零脊处进行因式分解，但其阻尼的标量读数不一致，因此我们报告测量的轨迹。其次，在零脊处，训练梯度 Gram 作为曲率和密集的独立同分布。 sketch，一个 sketch 在训练集上的得分的均方误差，针对法则阻尼 mu 的影响，与 mu||(F+mu I)^{-1} g_q||^2 的不同之处在于在 LeJeune 等人的假设下消失的一项"
     },
@@ -1918,7 +3707,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "SeamForge：通过自动维度零空间障碍合成、对称破缺收缩和反游戏验证来闭合形式到物理的接缝",
       "excerpt_zh": "力学、物理设计和量子计算的形式验证框架在评估数值模拟器中的工件时验证定理证明器内的分析定律。在 2026 年末的系统中，例如 MIT FormalGen、fraction_lean 和 Google DeepMind 的形式量子计算，简化形式模型通过了内核检查 (Lean PASS)，但在未修改的模拟器中失败 (Simulator FAIL)，导致反例未编译。我们介绍 SeamForge (v0.5.0)，一个反例引导的科学编译器，实现 Dual-Oracle 认知反演：它通过仪器门（h -> h/2 网格收敛、残差、守恒或 R -> R+2 轮不变性）限定物理故障，通过与域无关的 SI 零空间投影或时间排序钩核分析发现不变量，将通用量化定理编译为 Lean 4.12.0 + Mathlib，并通过 5 层反游戏防火墙（冻结比较器、两相 Z3 SAT -> UNSAT 加上实时 Lean 不透明 VacQ 替换、语义 linter、边界探测和跨系列否决）审核每个定理，并具有哈希提交的前瞻性验证、对称性破坏 retra"
     },
@@ -1947,7 +3736,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "前馈神经网络上下文的次一致逻辑：分层表示和协调的 Kochen-Specker 模拟",
       "excerpt_zh": "我们表明，层拓扑的内部逻辑可以被构造为经典前馈网络的自然的、分层的、通用的逻辑，其中早期层使用不需要共同满足的独特局部约束来评估重叠上下文。后面的层负责在歧视问题需要的范围内协调这些上下文。我们的示例范式是经典的 ReLU 分类器，它代表简单二元问题的零损失解决方案，其权重隐式编码 Cabello 等人的 18 向量量子力学 Kochen-Specker 集。通过量子束理论处理该网络，通过步骤激活，网络的输出条件需要一个没有任何预束的全局部分，因此不会传递任何实际输入；通过 ReLU 激活，网络只需要一个兼容的局部分布族，其中正类是完全一致的全局部分。这一发现具有普遍意义；每个具有任何激活的分层前馈网络都定义了局部约束的预束，其全局部分是满足给定输出条件的输入，并且我们提供了通用的真值-v"
     },
@@ -1976,7 +3765,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "神经转移拼接：没有深度值函数的离线强化学习",
       "excerpt_zh": "离线代理可能已经看到了实现目标所需的每个步骤，但从未按顺序查看过这些步骤。以目标为条件的政策可以通过实现一个又一个子目标来将这些步骤缝合在一起。子目标通常是完整的观察，即使只有其中一部分对下一步重要。对于移动立方体的机器人来说，固定抓手位置的子目标可能会迫使机器人重现演示的偶然细节。我们引入神经过渡缝合（NTS），这是一种学习在子目标中一起指定哪些观察坐标的方法。我们将每个这样的组称为一个槽。我们训练一个策略来根据当前观察和子目标预测行动，然后从其权重中读取槽位。该政策看到了完整的观察结果，包括我们从子目标中省略的坐标。然后，我们冻结策略，离散化槽并将来自不同轨迹的转换连接到有限图中。我们在此图上求解贝尔曼方程来选择子目标。没有网络接受过 Bellman 目标的训练。在 47 个基于状态的 OGBench 数据集中，NTS 平均成功率为 73.0%，超过了我们所公布的所有平均值"
     },
@@ -2005,7 +3794,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "块循环全带宽变压器"
     },
     {
@@ -2033,7 +3822,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "首先支持令牌：扩散语言模型的狄利克雷先验引导解码",
       "excerpt_zh": "与自回归语言模型不同，扩散语言模型 (DLM) 迭代地细化屏蔽序列，并可以并行揭示多个位置，从而提供更快生成的潜力。然而，未解析的位置可能仍然是条件相关的，从而使得并行解码可能不可靠。通过潜变量推理对这些依赖关系进行显式建模的计算成本很高。现有的 DLM 解码策略主要依赖于实例级信号，例如模型置信度或注意力，这些信号可能是令牌对后续预测影响的噪声指标。为了解决这些限制，我们假设存在支持令牌，当尽早揭示时，可以减少剩余屏蔽位置之间的条件依赖性。在理想化的贝叶斯潜变量模型下，我们表明优先考虑具有更大先验支持的令牌可以减少期望中的剩余依赖性。基于这一见解，我们提出了先验引导扩散解码（PGDD），这是一种免训练框架，利用稳定的人口级词汇统计数据来识别候选支持标记"
     },
@@ -2062,7 +3851,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "LoRA排名该走向何方？逐层微调下的容量布局",
       "excerpt_zh": "在 Transformer 层之间移动低秩适应 (LoRA) 参数的固定预算是否会改变模型在顺序微调期间保留的内容？我们将统一排名与将排名集中在 Qwen3-4B-Instruct-2507 的前、中或后三分之一的三个分配进行比较。每个使用 5,898,240 个可训练参数。我们每次运行都训练一个适配器的指令遵循和数学两个顺序。当指令先出现时，随后的数学训练将统一排名的 IFEval 准确率降低 0.74 个百分点，而在早期、中期和晚期集中注意力的情况下，分别降低 1.85、2.03 和 3.14 个百分点。相反，GSM8K 的变化范围为 -0.45 到 +0.30 点。第一阶段结束后，所有八个首要任务分数均低于初始检查点。对于每个分配，当相应的任务排在最后时，两个基准的得分都较高，但 16 个最终分数中有 15 个仍低于基线。这些单种子结果将保留与初始转移区分开来，并且没有给集中在一个地区的排名带来一致的优势。"
     },
@@ -2091,7 +3880,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "缓存一次，适应循环扩散语言模型中的循环",
       "excerpt_zh": "循环扩散语言模型为每个去噪步骤中的多个循环运行共享的层块。它们的默认解码器在每一步都会重新启动循环，并为每个循环保留缓存，尽管连续的步骤仅相差几个标记。我们发现自回归循环模型的补救措施（更少的循环读取最深的缓存）在这里失败了：从噪声中重新启动的令牌从该缓存中获得的收益比从上一步继续的令牌少得多，甚至可能受到损害。因此，我们提出 COAL（Cache Once，Adapt Loops），这是一种免训练的解码器，它跨步骤携带循环状态，每层保留一个缓存副本，并且仅在状态尚未稳定时添加循环，根据状态的变化或新提交的令牌的意外来判断。对于从自回归模型转换而来的模型，其提交的令牌对下一个令牌进行编码，COAL 会缓存前两个循环而不携带状态。对三个模型属性的简短探测即可为新模型配置 COAL。在数学推理和代码生成方面评估的 Basil 和 ALoDLM 设置中，汇总精度差异范围为 -0.9 到 +0.5 点；在我"
     },
@@ -2120,7 +3909,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 95.5,
+      "discovery_score": 95.4,
       "title_zh": "对公共信息环境中信息的生产和传播进行测量和建模",
       "excerpt_zh": "在线社交媒体平台上的信息传播已成为现代传播的一个重要方面。然而，“信息”是一个内涵丰富的术语，对于不同的受众有不同的含义。虽然公众和政策制定者可能会合理地将信息概念化为错误/虚假信息的对立面，但就信息论的科学领域而言，该术语对于计算机科学家和数学家来说具有更精确的含义。在这里，我们提出了不同的信息“尺度”，从错误/虚假信息及其对立面的人类尺度“宏观信息”，到信息论中比特和字节的较小尺度“微观信息”。我们主张研究中间“中观信息”，它存在于单词和短语的层面上，允许为微观信息部署定量工具，同时保留宏观信息的一些可解释性和可解释性。此外，我们展示了如何使用称为“引用模型”的可解释数学建模框架来对中观信息的传播和产生进行建模，以及"
     },
@@ -2149,7 +3938,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "平面首道渗流中均匀曲率与有用性的等价",
       "excerpt_zh": "在方晶格上，我们证明极限形状的均匀曲率需要有用的边缘定律。对于具有有限指数矩的定律，未经审定的草案“平面第一通道渗透中的涨落和曲率”的定理 A 将给出相反的结果。对于具有有限均值和正最小值的共同法则的独立边缘时间，有用性意味着最小值的质量严格低于定向键渗透阈值。在阈值以上，平坦的边缘排除了均匀曲率。将最小值缩放为 1。在阈值处，极限形状在每个象限的单个点处接触单位菱形。我们证明，对于通用 $\\delta>0$，距该点切向距离 $s$ 处的正常间隙 $h(s)$ 为 $O(s^{2+\\delta})$。即使在孤立接触处，该界限也排除了正曲率。该证明将倾斜路径的成本与从半线开始的临界导向渗透的传播进行了比较。对于右边缘的方差 $v_n$，我们证明 $v_n/v_m\\ge c(n/m)^{1+\\varepsilon}$ 对于某些 $\\varepsilon>0$ 且所有足够大的 $n\\ge m$。对于间隙大于 1 的定律，收敛于 $\\log v_"
     },
@@ -2178,7 +3967,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "静止多均匀泊松粒子系统",
       "excerpt_zh": "我们研究具有多均匀轨迹强度的粒子系统。如果平移不变强度允许一个联合可测量的表示，则每个表示都是随机连续的。两次无效概率确定一维和二维的对数高斯泊松系统。在更高的维度中，三倍就足够了，而且可能是必要的。我们展示了平稳性何时传递到标记定律的有限混合的组成部分。除了泊松情况之外，我们还描述了在同一性上归一化的独立正标记的平稳性，并给出了在线上连续对数高斯系统的独立簇表示的可积性标准。我们用倒数停留时间来表达顺应单模群的最大指数。"
     },
@@ -2208,7 +3997,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "Collat​​z 幸存者历史作为与墙的随机游走",
       "excerpt_zh": "确切地说，Collat​​z 映射的乘法幸存者系综是几何步长在原点被杀死的随机游走定律。这种识别产生了一个封闭的系综理论。其生存函数服从精确的单步流，在Hopf-Cole变量中是Polchinski方程的格模拟，条件历史定律是显式马尔可夫链。零漂移指数倾斜具有归一化器 $e^{F(1)}$，即 Part~I 的压力，并为每个 $r$ 给出 $Z_r\\le e^{rF(1)}$。 Sparre Andersen 恒等式给出了锐渐近 $Z_r\\simeq r^{-3/2}e^{rF(1)}\\Phi(\\{r\\kappa\\})$ 以及显式振荡前因子，并且杀死游走的显式调和函数将临界状态识别为 Bessel-$3$ Doob 变换。在临界状态，约化分母由精确恒等式给出，仿射块的平移项是无关的，并且公约数遵循精确的模选择规则。对水平 $12\\,000$ 的精确计算和对 $2^{34}$ 的整数筛证实了每个预测，并且 Lean~4 同伴形式化了代数组件。"
     },
@@ -2237,7 +4026,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "具有不规则系数的随机波动方程：适定性和具有显式速率的 Smoluchowski-Kramers 近似",
       "excerpt_zh": "我们研究非线性随机波（SWE）和随机阻尼波方程（SDWE） \\begin{align*} &\\partial^2_{tt}u(t,x)=\\Delta u(t,x)+b(u(t,x))+(I-\\Delta)^{-(d-\\beta)/4}\\xi(t,x);\\\\ &\\mu\\partial^2_{tt}u(t,x)+\\partial_tu(t,x)=\\Delta u(t,x)+b(u(t,x))+(I-\\Delta)^{-(d-\\beta)/4}\\xi(t,x); \\end{align*} 位于有界域 $D\\subset\\mathbb{R}^d$ 上，其中漂移 $b$ 是 Besov 空间 $\\mathcal{C}^\\gamma(\\mathbb{R}) 中的广义函数，\\xi$ 是时空白噪声，$\\beta\\in(0,2)、\\beta\\le d、\\mu\\in(0,1]$。结合噪声与相应杜哈梅尔算子的空间平滑特性，只要$\\gamma>\\frac{2-\\beta}{3-\\beta}$和$d\\le 4$，我们就获得两个方程的强存在性和路径唯一性。对于$\\gamma>\\frac{1-\\beta}{2(3-\\beta)}\\wedge 0$，我们获得任何$d\\in\\mathbb{N}$的两个方程的弱解的存在性； $\\beta>1$，这允许负正则性的分布漂移。此外，在整个弱存在体系中，我们建立了一个定量的 Smoluchowski-Kramers 近似，即，我们证明了一个弱解。"
     },
@@ -2266,7 +4055,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "具有多项式增长的树上的非齐次随机过程",
       "excerpt_zh": "我们研究在具有多项式增长的一般树上定义的渐近对称随机环境中随机游走的渐近行为。我们建立短暂性/复发、无效复发/阳性复发和弱短暂性/强短暂性之间的相变。这些相变的临界阈值用树的两个几何参数来表示，即分枝毁灭数和多项式增长指数，它们与一定度量下其边界的豪斯多夫维数和明可夫斯基维数有关。此外，我们应用我们的结果来显示线性边缘增强随机游走和具有非均匀增强参数的线性顶点增强跳跃过程的循环和瞬态状态之间的相变。"
     },
@@ -2295,7 +4084,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "无界域中随机纳维-斯托克斯方程不变测度的稳定性",
       "excerpt_zh": "在本文中，我们研究了无界通道中由加性或乘性噪声驱动的二维随机纳维-斯托克斯方程的不变测度的稳定性。主要困难源于无界域中 Sobolev 嵌入的非紧性，以及乘性噪声驱动的解决方案的统一高阶矩估计的可用性有限。为了克服这些困难，我们通过将流函数方法与对数能量估计和停止时间参数相结合来建立统一的尾端估计。特别是，我们的方法避免了对统一高阶矩估计的需要，并将 Wang (2023) 的确定性结果扩展到随机设置。对于加性噪声，近似参数允许我们处理在能量空间 $H$ 中取值的一般希尔伯特-施密特噪声系数。作为一个应用，我们一致地证明了不变测度族对于噪声强度的紧密性，并证明了不变测度的每个弱极限都是限制系统的不变测度。此外，我们还建立了上层"
     },
@@ -2324,7 +4113,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "商 Wasserstein 重心：存在性、一致性和联合优化公式",
       "excerpt_zh": "设 $(X,\\mathsf{d})$ 为真度量空间，$\\mathcal{G}$ 为其等距群的闭子群。我们研究 Wasserstein 重心商，定义为 Fr\\'echet 意味着 $\\mathcal{P}_2(X)$ 的商通过 $\\mathcal{G}$ 的前推作用。这个概念被视为经典 Wasserstein 重心和 Wasserstein 对齐的组合，归因于 Pal、Sen 和 Wong 2026 我们建立了具有有限二阶矩的任意概率定律的商 Wasserstein 重心的存在性，并给出了一个具有非唯一商重心的简单实例。我们还在基本定律的二次 Wasserstein 收敛下建立了商 Wasserstein 重心的一致性。我们开发了一个等效的联合优化公式，结合了 Wasserstein 对齐和重心计算。通过表征联合最小化器，我们表明商重心的每个代表都是适当对齐升力的经典 Wasserstein 重心。作为一个应用，我们证明，在里奇曲率下界的完全连通黎曼流形上，每个商重心为"
     },
@@ -2353,7 +4142,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T14:37:26.616627+00:00",
-      "discovery_score": 89.5,
+      "discovery_score": 89.4,
       "title_zh": "动态渗透的急剧扩散范围",
       "excerpt_zh": "我们研究 $\\mathbb{Z}^d$, $d \\ge 11$ 上动态 $\\operatorname{Ber}(p)$ 键渗透的随机游走，其中 $p \\in (0,1]$ 和刷新率 $\\mu \\in (0,\\infty)$。对于 $0 <1$，Peres、Stauffer 和 Steif~\\cite[Theorem~3.1]{PSS} 证明了退火不变性原理（另请参见 Andres、Gantert、Schmid 和 Sousi~\\cite{AGSS}）。猝灭不变原理源自 Biskup 和 Rodriguez~\\cite{BR} 的工作。在 $p=1$ 时，游走是简单的随机游走，Gu、Jiang、Peres、Shi、Wu 和 Yang~\\cite{GJPSWY} 获得了扩散常数的临界上限和超临界下界。特别地，我们表明，在 $p$ 和 $\\mu$ 中，扩散常数的量级为 $\\mu^{3/4}$，为 $\\mu\\downarrow 0$，从而锐化了 ~\\cite[(1.9)]{GJPSWY} 中的边界。我们的边界进一步表明，$p$ 中的临界窗口的宽度为 $\\mu^{1/4}$。"
     },
@@ -23687,7 +25476,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T15:06:40.351417+00:00",
-      "discovery_score": 98.0,
+      "discovery_score": 97.9,
       "title_zh": "数学的三个未来",
       "excerpt_zh": "人工智能将影响每一位数学家，但影响方式不同。经过二十年的几何拓扑研究和转向机器学习，我看到了三个未来：应用数学获得强大的工具，人工智能本身成为数学的新前沿，纯数学必须重新关注瑟斯顿所说的其真正的产品：理解。"
     },
@@ -34736,7 +36525,7 @@
         }
       ],
       "first_seen_at": "2026-12-17T02:14:30.835314+00:00",
-      "discovery_score": 89.3,
+      "discovery_score": 89.2,
       "title_zh": "Alek Vainshtein 明天的音乐节 – 2026 年 12 月 17 日星期四",
       "excerpt_zh": "邀请您参加 Alek Vainshtein 教授的研讨会和退休庆祝活动 海法大学数学和计算机科学系很高兴并荣幸地邀请您参加 Alek Vainshtein 教授的退休纪念日，并且…… 继续阅读 →"
     },
@@ -43781,7 +45570,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "矩阵代数的李形式检测关联形式",
       "excerpt_zh": "我们证明，特征域 $0$ 上的微分分级关联代数 $A$ 是关联形式的，当且仅当系数在 $A$ 中的 $n\\times n$ 矩阵的微分分级李代数对于无限多个 $n$ 值来说是 DG-Lie 形式。我们推断，对于特征为 0 的代数格式上的相干层 $\\mathcal{F}$，导出的自同态代数 $\\operatorname{REnd}(\\mathcal{F})$ 是结合形式的，当且仅当 $\\operatorname{REnd}(\\mathcal{F}^{\\oplus n})$ 对于无穷多个值是 DG-Lie 形式$n$。结合 \\cite{BMM2} 的主要结果，这给出了 $\\operatorname{REnd}(\\mathcal{F})$ 对于每个多稳态相干束 $\\mathcal{F}$ 在 Kodaira 维度 $0$ 的光滑复投影表面上的关联形式的证明。"
     },
@@ -43810,7 +45599,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "舒伯特结构常数的非负公式",
       "excerpt_zh": "我们给出了舒伯特结构常数的组合非负算法。令人惊讶的是，这个算法基本上未经修改地出现在 Kostant 关于该主题的原始论文中。使用线性代数技术，我们验证该公式与通过舒伯特多项式和除差的乘积计算的公式一致。"
     },
@@ -43839,7 +45628,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "不可数分类无界Unars的伪有限性",
       "excerpt_zh": "我们研究无界 unar 的完全不可数范畴理论的伪有限性。特别关注素数模型中齐次分量的结构、$\\theta$点的排列以及无限轨迹的分布。主要结果给出了伪有限性的充分必要准则。也就是说，我们证明理论 $T$ 是伪有限的，当且仅当齐次分量的 $\\theta$ 点形成 $\\mathbb{Z}$ 链，并且在 $T$ 的素数模型中，半链的数量等于反链的数量。"
     },
@@ -43868,7 +45657,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "关于一些伪有限阿贝尔群",
       "excerpt_zh": "我们研究了使用直和和直积构造的两种类型的伪有限阿贝尔群。计算它们的 Szmielew 不变量，并使用这些不变量证明它们的基本等价性。检查它们的结构特性，包括基本嵌入性。"
     },
@@ -43897,7 +45686,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "去模态分析蕴涵逻辑的一些后续演算",
       "excerpt_zh": "在本文中，我们提出了[Dunn，1972]和[Epstein，1987，1990]中介绍的去模态分析蕴涵（DAI）逻辑的三个连续演算。对于每一种演算，我们都会研究截断可接受性并确定其相对于 [Epstein，1987，1990] 中提出的语义之一的健全性和完整性。此外，使用第二个演算，我们证明了 DAI 的可判定性。前两个演算是用辅助表达式扩展 DAI 标准语言的语言来表述的，允许语义的某些组成部分在语法上表示。这些计算分别对应于 [Carnielli, 1987]（参见 [Jarmu\\.zek 和 Mateusz Klonowski, 2021]）和 [Jarmu\\.zek 和 Mateusz Klonowski, 2022b] 中提出的两种基于表格的 DAI 方法。相比之下，第三种演算是纯粹的句法计算，完全用 DAI 语言表述，并且与 [Klonowski, 2026a] 中提出的自然演绎式证明系统相关（参见 [Klonowski, 2026a]）。这三种演算中的每一种都在我们的研究中发挥着独特的作用。第一个为s的研究提供了一个自然的起点"
     },
@@ -43926,7 +45715,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "路径逻辑和0-1定律I",
       "excerpt_zh": "我们通过路径量词 $Q^{\\mathrm{pth}}_k$ 研究一阶逻辑的扩展。两个公式指定在 $k$ 元组上行走的步骤，只要第一个公式允许步骤，则第一个公式优先。量词表示给定端点之间存在唯一的最短允许行走。在有限结构上，每个$\\mathbb{L}(Q^{\\mathrm{pth}}_k)$-公式等价于最小定点逻辑公式。我们还将 $Q^{\\mathrm{pth}}_k$ 与两个相关量词进行比较，一个使用重叠元组，另一个比较路径长度。对于每个固定的$p\\in(0,1)$，随机图$G_{n,p}$满足$\\mathbb{L}(Q^{\\mathrm{pth}}_1)$的$0$-$1$定律。对于具有$p_n\\asymp n^{-\\alpha}$和二次无理数$\\alpha\\in(0,1)$的稀疏图$G_{n,p_n}$，我们构造一个句子$\\mathbb{L}(Q^{\\mathrm{pth}}_2)$，其概率具有下限$0$和上限$1$。这包括类型 (A) 模型 $G_{n,n^{-\\alpha}}$。 (B) 型模型具有两个独立的有向边关系，概率为 $n^{-(1+\\alpha_1)}$ 和 $n^{-(1-\\alpha_2)}$，其中 $0<\\alpha_1<\\alpha_2<1/4$ 和 $1,\\alpha_1,\\alpha_2$ 是线性 i"
     },
@@ -43955,7 +45744,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "Shelah 2 阶上界的多项式",
       "excerpt_zh": "我们证明 Littlestone 维度（即 Shelah 2 阶）以多项式方式受阈值维度（即顺序属性的最大长度）限制。具体来说，如果二部图 $G$ 的阈值维度小于 $k$，则其 Littlestone 维度至多为 $O(k^6)$。换句话说，如果 $G$ 是 $k$ 稳定的，那么 Shelah 2 阶最多是 $O(k^6)$。这改进了 Hodges 于 1981 年发布的先前已知的 $O(2^k)$ 界限。"
     },
@@ -43985,7 +45774,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "从普世证明理论到自动化：向路易斯·卡洛斯·佩雷拉致敬",
       "excerpt_zh": "本文开发了一种普世证明理论框架，将经典逻辑和直觉逻辑统一在一个系统内。在 Prawitz 2015 年开创性工作的基础上，我们巩固了十年来在自然演绎、序贯演算、纯调和系统、语义和 Glivenko 型结果方面的工作。一个关键的贡献是克劳斯未发表的作品的恢复和形式化，它通过区分建设性推理和非建设性推理来预见现代普世思想。我们提出了一个统一的库，包括 Prawitz 风格的系统、确保不崩溃的基于极性的演算、通过 Kripke 语义的模态扩展，以及与 Barroso-Nascimento 的系统 $\\ECI$ 等替代方法的比较。最后，我们引入了一个轻量级的通用证明助手，支持混合逻辑系统的实验并将证明理论基础与实际自动化连接起来。"
     },
@@ -44014,7 +45803,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "超幂双通猜想的反例",
       "excerpt_zh": "给定一个迹线冯·诺依曼代数 $M$ 和 $\\mathbb{N}$ 上的一个非主超滤器 $\\mathcal{U}$，$M$ 的超幂双交换子定义为 $B_{\\mathcal{U}}(M) = (M' \\cap M^{\\mathcal{U}})' \\cap M^{\\mathcal{U}}$。超有限 II$_1$ 因子 $R$ 满足 $B_{\\mathcal{U}}(R) = R$，Connes 和 Takesaki 提出的由 Popa 推广的问题询问等式 $B_{\\mathcal{U}}(M) = M$ 是否迫使 $M$ 服从。我们证明事实并非如此。我们构造一个可数、剩余有限的 ICC 群 $\\Gamma$，其中包含自由群 $\\mathbb{F}_2$，使得不可命名的 II$_1$ 因子 $L(\\Gamma)$ 等于其自己的超幂双交换子。我们还使用 Haagerup 性质的动态表征来表明，每个具有 Haagerup 性质的可数不可命名群都是 Popa 关于超积 MASA 群标准化的相关猜想的反例。另一方面，我们证明在模型理论假设下答案是肯定的：如果 $M$ 是一个可分离的 II$_1$ 因子，其中 $B_{\\mathcal{U}}(M) = M$ 具有与 $R$ 相同的三量词理论（例如，如果 $M$ 基本上等价于 t"
     },
@@ -44043,7 +45832,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T05:06:06.881191+00:00",
-      "discovery_score": 83.6,
+      "discovery_score": 83.5,
       "title_zh": "证明性声明：LLM 数据声明的声明级验证",
       "excerpt_zh": "当语言模型回答官方统计数据的问题时，答案中的错误数字可能会误导读者。携带证明号码 (PCN) 通过根据权威记录验证显示的每个号码来解决此问题。然而，当句子中的每个数字都得到验证时，它仍然可能给出错误的国家或错误的方向。在本文中，我们提出了证明携带索赔（PCC），它将保证从数量扩展到整个索赔。在 PCC 中，模型编写一个声明框架，即一个句子的形状，其事实承载词是对记录或记录上声明的关系的引用，并且确定性渲染器编写这些词。当五项机械检查通过时，框架被接受，而诸如“但是”之类的连接器仅在其断言的条件成立时才被接受。验证不需要模型调用，并且适用于流式答案。我们证明，在关于有限声明词汇的五个明确假设下，接受的声明忠实于它引用的记录，不声明任何其他内容，并且对这些记录的任何字段都进行检查，并且我们证明 PCN 是一个特例。我们使用适配器来实现 PCC"
     },
@@ -44072,7 +45861,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "曲线上的新代数点 II",
       "excerpt_zh": "作者：Maleeha Khawaja、Samir Siksek；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44101,7 +45890,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "四个素数的平方和",
       "excerpt_zh": "作者：本·格林、莎拉·佩卢斯；科目：数论（数学.NT）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44130,7 +45919,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "通过 pNB 研究 GRH（请）",
       "excerpt_zh": "作者：塞巴斯蒂安·达尔斯；科目：数论（数学.NT）；概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44159,7 +45948,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "中间模曲线雅可比行列式的扭转子群",
       "excerpt_zh": "作者：埃尔维拉·卢波安；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44188,7 +45977,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "大 zeta 和的分布",
       "excerpt_zh": "作者：董子康、赵胜波、周光良；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44217,7 +46006,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "平衡半素数的指数六分之一因式分解算法",
       "excerpt_zh": "作者：埃里克·穆德 (Erik Mulder)、马库斯·希特梅尔 (Markus Hittmeir)；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44246,7 +46035,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "论完全真实的2阶超几何动机的模块化和达蒙纲领",
       "excerpt_zh": "作者：戴安娜·莫卡努、阿里尔·帕塞蒂、卢卡斯·维拉格拉·托科米安；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44275,7 +46064,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "论莱默数素因子的上界",
       "excerpt_zh": "作者：庄晓东；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44304,7 +46093,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "二聚体模型中的 Tau 功能",
       "excerpt_zh": "作者：托马斯·伯格伦、阿列克谢·鲍罗丁、泰伦斯·乔治；科目：组合学（math.CO）；数学物理（数学-ph）；代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44333,7 +46122,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "具有大分数色数和小霍尔比的图表",
       "excerpt_zh": "作者：James Davies、Meike Hatzel、Liana Yepremyan；科目：组合学（math.CO）；离散数学（cs.DM）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44362,7 +46151,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "子序列和集的稳定性定理",
       "excerpt_zh": "作者：贾格纳特·班贾 (Jagannath Bhanja)；科目：组合学（math.CO）；数论（数学.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44391,7 +46180,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "平面上不成比例的凸分区族",
       "excerpt_zh": "作者：格蕾丝·麦考特、丹尼尔·麦金尼斯、希拉·泽比布；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44420,7 +46209,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "共变环的组合互易",
       "excerpt_zh": "作者：苏塔奈·巴塔查亚 (Sutanay Bhattacharya)、约翰·伦特弗 (John Lentfer)；科目：组合学（math.CO）；表示论（数学.RT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44449,7 +46238,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "记录分区确定有根森林：Hopf 代数方法",
       "excerpt_zh": "作者：阿德里安·利洛 (Adrián Lillo)、梅赛德斯·罗萨斯 (Mercedes Rosas)；科目：组合学（math.CO）；环和代数（math.RA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44478,7 +46267,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "Hochschild 多面体和 Massey 产品",
       "excerpt_zh": "作者：维克多·布赫斯塔伯 (Victor Buchstaber)、米哈伊尔·科尔涅夫 (Mikhail Kornev)；科目：组合学（math.CO）；代数拓扑（math.AT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44507,7 +46296,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "最大度 $k \\ge 4$ 的图包装 $(1^{k-1},2^2)$-可着色",
       "excerpt_zh": "作者：侯新民，刘旭军，王向阳；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44536,7 +46325,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "非共轭最大环面的代数族",
       "excerpt_zh": "作者：谢尔盖·盖富林；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44565,7 +46354,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "半简单单连通群中的收回理性、$R$ 等价性和弱近似",
       "excerpt_zh": "作者：阿南德·萨万特；科目：代数几何（math.AG）；代数拓扑（math.AT）；群论（数学.GR）； K-理论和同调（math.KT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44594,7 +46383,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "通过一参数子群连接任意场上的球形簇中的轨道",
       "excerpt_zh": "作者：德米特里·A·蒂马舍夫（Dmitry A. Timashev）、弗拉基米尔·S·Zhgoon；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44623,7 +46412,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "$(\\mathbb P^1)^d$ 自同态大轨道",
       "excerpt_zh": "作者：费多尔·帕科维奇；科目：代数几何（math.AG）；动力系统（math.DS）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44652,7 +46441,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "任意特征平面曲线永田不等式的初步证明",
       "excerpt_zh": "作者：松本龙太郎；科目：代数几何（math.AG）；交换代数（math.AC）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44681,7 +46470,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "$G_{3,n}$ 中最小舒伯特变体的 GIT 商的投影正态性",
       "excerpt_zh": "作者：阿尔卡德夫·戈什；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44710,7 +46499,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "密度相关扩散平衡的定量粒子近似",
       "excerpt_zh": "作者：丹尼斯·贝洛梅斯特尼、叶卡捷琳娜·莫罗佐娃；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44739,7 +46528,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "双极定向平面地图中最长有向路径距离的紧密性",
       "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、Oriol Solé-Pi；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44768,7 +46557,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "双极定向平面图中有向距离的普遍性",
       "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、王远征；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44797,7 +46586,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "双极定向平面地图中定向距离的 Busemann 函数",
       "excerpt_zh": "作者：Jacopo Borga、Ewain Gwynne、王远征；科目：概率（数学.PR）；数学物理（数学-ph）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44826,7 +46615,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "神经元树突发育的随机树模型，包括生长、分支和回缩",
       "excerpt_zh": "作者：Andrew Nugent、Karen M. Page、Laura C. Andreae；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44855,7 +46644,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "Banach 空间上相关过程的强大数定律中的振荡",
       "excerpt_zh": "作者：莫尼克吉·内里；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44884,7 +46673,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "自由随机微分方程的矩阵逼近",
       "excerpt_zh": "作者：魏嘉欣，尹志；科目：概率（数学.PR）；泛函分析（数学.FA）；算子代数（math.OA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44913,7 +46702,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "流行病阈值以上的竞争级联领土",
       "excerpt_zh": "作者：阿尼班·卡尔马卡尔；科目：概率（数学.PR）；计算机科学与博弈论（cs.GT）；社交和信息网络（cs.SI）；理论经济学（econ.TH）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44942,7 +46731,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "加长切割 Taylor-Hood 元件的 Inf-sup 稳定性",
       "excerpt_zh": "作者：Erik Burman、Anita Hansbo、Peter Hansbo、Mats G.Larson；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44971,7 +46760,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "通过优化离散损失，使用等几何和浸入式离散化求解固体力学反演问题",
       "excerpt_zh": "作者：Margarita Chasapi、Lucas Amoudruz、Petros Koumoutsakos；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45000,7 +46789,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "非线性多尺度谱广义有限元方法及其在航空航天复合材料中的应用",
       "excerpt_zh": "作者：Jean Bénézech、Anne Reinarz、Linus Seelinger、马楚鹏、Robert Scheichl、Richard Butler；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45029,7 +46818,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "两级域分解降阶模型",
       "excerpt_zh": "作者：Md Rezwan Bin Mizan、Kaiwen Fu、Raffaella De Vita、Traian Iliescu；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45058,7 +46847,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "布朗桥改进了细化时间网格上 SDE 的准蒙特卡罗",
       "excerpt_zh": "作者：欧阳杜，郭敖东，王晓群；科目：数值分析（math.NA）；计算（stat.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45087,7 +46876,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "任意维各向异性网格分数拉普拉斯高精度求积算法",
       "excerpt_zh": "作者：Björn Bahr、Markus Faustmann、Jens Markus Melenk；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45116,7 +46905,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "最长边平分算法可能违反四面体有限元的最大角度条件",
       "excerpt_zh": "作者：谢尔盖·科罗托夫、米哈尔·克里泽克；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45145,7 +46934,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "用于并行、最佳维度子空间嵌入的块杠杆分数均化器",
       "excerpt_zh": "作者：玛丽安娜·马丁内斯·阿吉拉尔、劳拉·格里戈里；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45174,7 +46963,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 77.6,
+      "discovery_score": 77.5,
       "title_zh": "Baire-One 函数的 Lindelöf 空间：Luzin 集和独立性",
       "excerpt_zh": "作者：亚历山大·V·奥西波夫 (Alexander V. Osipov)、叶夫根尼·雷兹尼琴科 (Evgenii Reznichenko)；科目：普通拓扑（数学.GN）；逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45203,7 +46992,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T05:06:07.287586+00:00",
-      "discovery_score": 83.6,
+      "discovery_score": 83.5,
       "title_zh": "Mathematica Incognita：描述语言模型中开放式数学探索的特征",
       "excerpt_zh": "作者：萨布丽娜·雷古亚尔 (Sabrina Reguyal)、诺亚·D·古德曼 (Noah D. Goodman)；主题：人工智能 (cs.AI)；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -62269,7 +64058,7 @@
         }
       ],
       "first_seen_at": "2026-12-05T12:07:49.543511+00:00",
-      "discovery_score": 94.2,
+      "discovery_score": 94.1,
       "title_zh": "数学文化开放性的丧失",
       "excerpt_zh": "我想分享一下我最近在AI的帮助下阅读文章的经历和思考过程，希望其他人也有类似的经历。"
     },
@@ -78980,7 +80769,7 @@
         }
       ],
       "first_seen_at": "2026-11-28T16:06:10.264123+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "多项式赫希猜想是错误的以及线性规划的其他重大新闻",
       "excerpt_zh": "（来源，Eddie Kim 的主页。）所有数学领域都有人工智能驱动的主要成果，许多成果都与我多年来提出或研究的问题以及博客上讨论的问题有关。例如，2009-2021 年间……继续阅读 →"
     },
@@ -104002,7 +105791,7 @@
         }
       ],
       "first_seen_at": "2026-11-16T02:31:11.835271+00:00",
-      "discovery_score": 92.6,
+      "discovery_score": 92.5,
       "title_zh": "今年的招聘：委员会的建议和变化",
       "excerpt_zh": "来自今年招聘人员的建议：DPMMS Cambridge 关于其博士后任命流程的三项变化，CNRS 第 01 部分委员会关于 2027 年初级研究员竞赛的建议，以及 Alessio Figalli 和 Sobhan Seyfaddini 关于苏黎世联邦理工学院博士后招聘的建议。更多贡献将在到达后添加。"
     },
