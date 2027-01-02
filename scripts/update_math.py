@@ -116,7 +116,7 @@ def parse_rss(content, source):
 
 def parse_matharena(content, source):
     soup = BeautifulSoup(content, "html.parser")
-    cards = soup.select("a.blog-card[href]")
+    cards = soup.select("a.blog-card[href], a.blog-card__body[href]")
     if not cards:
         raise ValueError("MathArena article cards were not found")
     out = []
