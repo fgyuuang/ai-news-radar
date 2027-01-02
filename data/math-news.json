@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:06:50.940245+00:00",
+  "generated_at": "2027-01-02T16:35:40.617178+00:00",
   "window_hours": 168,
   "archive_days": 90,
   "ranking_policy": "Source priority plus recency; curated view balances topics and caps each source. Not popularity or proof verification.",
@@ -10,15 +10,16 @@
       "name": "Terence Tao — What’s New",
       "url": "https://terrytao.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "ReadTimeout",
-      "duration_ms": 10019,
+      "ok": true,
+      "item_count": 10,
+      "latest_published_at": "2026-12-21T21:14:51+00:00",
+      "note": null,
+      "duration_ms": 605,
       "recent_count": 0
     },
     {
@@ -26,15 +27,16 @@
       "name": "Proofs and Prompts",
       "url": "https://proofsandprompts.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 171,
+      "ok": true,
+      "item_count": 10,
+      "latest_published_at": "2026-12-23T15:00:00+00:00",
+      "note": null,
+      "duration_ms": 536,
       "recent_count": 0
     },
     {
@@ -42,15 +44,16 @@
       "name": "VibeMathed",
       "url": "https://vibemathed.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 170,
+      "ok": true,
+      "item_count": 30,
+      "latest_published_at": "2026-12-31T12:00:00+00:00",
+      "note": null,
+      "duration_ms": 439,
       "recent_count": 31
     },
     {
@@ -58,15 +61,16 @@
       "name": "Gowers’s Weblog",
       "url": "https://gowers.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 126,
+      "ok": true,
+      "item_count": 25,
+      "latest_published_at": "2026-10-16T10:29:30+00:00",
+      "note": null,
+      "duration_ms": 1040,
       "recent_count": 0
     },
     {
@@ -74,15 +78,16 @@
       "name": "Xena Project",
       "url": "https://xenaproject.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "formal"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 169,
+      "ok": true,
+      "item_count": 10,
+      "latest_published_at": "2026-12-22T10:24:59+00:00",
+      "note": null,
+      "duration_ms": 1229,
       "recent_count": 0
     },
     {
@@ -90,32 +95,32 @@
       "name": "MathArena",
       "url": "https://matharena.ai/blogs",
       "method": "matharena",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "benchmark",
       "ok": false,
       "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 131,
+      "error": "ValueError",
+      "duration_ms": 1124,
       "recent_count": 0
     },
     {
       "id": "arxiv-math-nt",
       "name": "arXiv · 数论",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "SSLError",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 259,
+      "ok": true,
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T00:00:00+00:00",
+      "note": null,
+      "duration_ms": 1030,
       "recent_count": 64
     },
     {
@@ -123,121 +128,118 @@
       "name": "arXiv · 组合数学",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "SSLError",
       "ok": true,
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 422,
+      "duration_ms": 1002,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-ag",
       "name": "arXiv · 代数几何",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "SSLError",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 226,
+      "ok": true,
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T00:00:00+00:00",
+      "note": null,
+      "duration_ms": 1144,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-pr",
       "name": "arXiv · 概率",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "SSLError",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 226,
+      "ok": true,
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T00:00:00+00:00",
+      "note": null,
+      "duration_ms": 1033,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-na",
       "name": "arXiv · 数值分析",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "SSLError",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 225,
+      "ok": true,
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T00:00:00+00:00",
+      "note": null,
+      "duration_ms": 1019,
       "recent_count": 56
     },
     {
       "id": "arxiv-math-lo",
       "name": "arXiv · 数理逻辑",
       "url": "https://arxiv.org/",
-      "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss+dated_listing",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "rss_error": "ReadTimeout",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 10128,
+      "ok": true,
+      "item_count": 8,
+      "latest_published_at": "2027-01-01T00:00:00+00:00",
+      "note": null,
+      "duration_ms": 1344,
       "recent_count": 49
     },
     {
       "id": "arxiv-cs-ai",
       "name": "arXiv · AI for Math · cs.AI",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
-      "rss_error": "ReadTimeout",
       "ok": true,
-      "item_count": 0,
-      "latest_published_at": null,
-      "note": "no_matching_updates",
-      "duration_ms": 10625,
+      "item_count": 3,
+      "latest_published_at": "2027-01-02T05:00:00+00:00",
+      "note": null,
+      "duration_ms": 1040,
       "recent_count": 27
     },
     {
       "id": "arxiv-cs-lg",
       "name": "arXiv · AI for Math · cs.LG",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
-      "rss_error": "ReadTimeout",
       "ok": true,
-      "item_count": 0,
-      "latest_published_at": null,
-      "note": "no_matching_updates",
-      "duration_ms": 10517,
+      "item_count": 8,
+      "latest_published_at": "2027-01-02T05:00:00+00:00",
+      "note": null,
+      "duration_ms": 1690,
       "recent_count": 27
     },
     {
@@ -245,17 +247,16 @@
       "name": "arXiv · AI for Math · cs.CL",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
-      "rss_error": "ReadTimeout",
       "ok": true,
       "item_count": 0,
       "latest_published_at": null,
       "note": "no_matching_updates",
-      "duration_ms": 10447,
+      "duration_ms": 928,
       "recent_count": 32
     },
     {
@@ -263,15 +264,16 @@
       "name": "Quanta · Mathematics",
       "url": "https://www.quantamagazine.org/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "analysis",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 131,
+      "ok": true,
+      "item_count": 5,
+      "latest_published_at": "2026-12-23T15:18:59+00:00",
+      "note": null,
+      "duration_ms": 517,
       "recent_count": 0
     },
     {
@@ -279,15 +281,16 @@
       "name": "Gil Kalai · Combinatorics and more",
       "url": "https://gilkalai.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "blog",
-      "ok": false,
-      "item_count": 0,
-      "error": "ReadTimeout",
-      "duration_ms": 10012,
+      "ok": true,
+      "item_count": 10,
+      "latest_published_at": "2026-12-25T14:08:38+00:00",
+      "note": null,
+      "duration_ms": 1318,
       "recent_count": 0
     },
     {
@@ -295,7 +298,7 @@
       "name": "Google DeepMind · 数学研究",
       "url": "https://deepmind.google/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
@@ -304,7 +307,7 @@
       "item_count": 4,
       "latest_published_at": "2026-11-23T16:59:40+00:00",
       "note": null,
-      "duration_ms": 371,
+      "duration_ms": 810,
       "recent_count": 0
     },
     {
@@ -312,7 +315,7 @@
       "name": "Google Research · 数学研究",
       "url": "https://research.google/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
@@ -321,7 +324,7 @@
       "item_count": 1,
       "latest_published_at": "2026-12-18T19:40:00+00:00",
       "note": null,
-      "duration_ms": 961,
+      "duration_ms": 1168,
       "recent_count": 0
     },
     {
@@ -329,7 +332,7 @@
       "name": "Microsoft Research · 数学与证明",
       "url": "https://www.microsoft.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "ai_math"
       ],
@@ -338,7 +341,7 @@
       "item_count": 2,
       "latest_published_at": "2026-11-12T21:31:57+00:00",
       "note": null,
-      "duration_ms": 3181,
+      "duration_ms": 3192,
       "recent_count": 0
     },
     {
@@ -346,16 +349,17 @@
       "name": "Lean 4 · Releases",
       "url": "https://github.com/leanprover/lean4/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "formal",
         "tools"
       ],
       "content_type": "release",
-      "ok": false,
-      "item_count": 0,
-      "error": "SSLError",
-      "duration_ms": 148,
+      "ok": true,
+      "item_count": 10,
+      "latest_published_at": "2026-12-19T11:49:11+00:00",
+      "note": null,
+      "duration_ms": 801,
       "recent_count": 0
     },
     {
@@ -363,7 +367,7 @@
       "name": "LeanDojo · Releases",
       "url": "https://github.com/lean-dojo/LeanDojo/",
       "method": "rss",
-      "checked_at": "2027-01-02T16:06:50.940245+00:00",
+      "checked_at": "2027-01-02T16:35:40.617178+00:00",
       "topics": [
         "formal",
         "tools",
@@ -374,7 +378,7 @@
       "item_count": 10,
       "latest_published_at": "2025-06-13T16:25:33+00:00",
       "note": null,
-      "duration_ms": 938,
+      "duration_ms": 1097,
       "recent_count": 0
     }
   ],
@@ -405,7 +409,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "excerpt_zh": "当语言模型无法重现事实时，它是否应该搜索其历史记录或报告用户从未提供过该事实？我们将先前的曝光形式化为上下文中地址的成员资格，并将其与相关值的精确回忆分开。我们得出理想化地址的存储比较以及错误拒绝下检索的盈亏平衡条件。在对合成英语事实的初步实验中，在精确回忆失败后，线性探针将提供的事实与缺失的事实区分开来。由于 Qwen3.5-0.8B-Base 的注意力受到限制，探测 $\\mathrm{AUROC}$ 从 $500$ 填充代币的 $0.944$ 下降到 $2{,}000$ 的 $0.802$。在 Mamba-370M 中，它在 8{,}000$ 代币时达到 0.956$，其中仅真实答案的可能性就得分为 0.952$。这些结果支持暴露和准确回忆之间的行为区别。他们对于探针是否能够独立于有关其价值的残留信息来识别这种关联持开放态度。",
       "title_zh": "Akili：有限语言模型记忆下先前接触的识别"
     },
@@ -434,7 +438,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "环境生成的可信度如何？ LLM 构建的基准中的共享漂移",
       "excerpt_zh": "LLM 代理在将其尝试转化为结论的环境中进行评估和培训，并且越来越多地与代理共享构建这些环境。生成的环境可能运行时没有错误，但会奖励其作者从未意图的行为，并且很少检查这一点。我们询问环境生成的忠实度如何。我们以每个基准的维护版本作为参考，并将其结论中的任何差异称为漂移，这使我们可以在没有人工标签的情况下衡量保真度。来自 6 个供应商的 8 个模型构建了 6 种 14 个环境，从工具使用应用程序到硬件设计和形式数学，他们的构建判断了 13,409 个保留的答案。建造者们一起漂移：八个大约相当于一个半独立的建造者，因此没有多数票可以单独击败最好的建造者。使用一次后，生成的环境很少会对求解器的评分产生重大影响，但是当求解器根据其判断进行细化时，某些构建会导致它们在报告成功的同时偏离参考。来自参考文献的信息可以降低漂移，哪种帮助取决于构建的内容：平均而言，验证者从"
     },
@@ -463,7 +467,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "自我批评强化学习：学习批评一代人的转移",
       "excerpt_zh": "大型语言模型 (LLM) 的后训练通常依赖于来自更强大的教师模型、奖励模型或输出验证器的外部监督信号。在本文中，我们询问单个模型 $\\pi_\\theta$ 是否可以通过根据一组明确定义的标准判断其自身输出的质量来推动自身的改进。我们引入了自我批评强化学习，这是一个在线框架，可以在结构化评价准则上训练 $\\pi_\\theta$，无论是在仅限批评者模式（答案零梯度）还是与政策答案生成联合。我们观察到，仅在批评任务上训练模型就可以直接转化为服务时的质量改进。在竞赛数学中，在没有参考答案或答案标记梯度的情况下，对原始与自动损坏的自我解决方案进行评分将 AIME 2024-2026 上的 Qwen3-1.7B 准确率从 41.3% 提高到 47.2%，而地面实况 GRPO 则没有任何增益。这些转移收益保留在 AIME 2024+2025、HMMT 2025 和数学奖女孩问题上。在开放式偏好调整 (HelpSteer2) 中，仅限评论家的评分与 MT 上域内和域外的 DPO 质量相匹配 -"
     },
@@ -493,7 +497,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "两个中心的故事：理解和改进流量模型的奖励微调",
       "excerpt_zh": "基于奖励的微调对于调整流模型和少步模型、提高其在下游任务上的性能至关重要。实际使用需要支持无分类器指导 (CFG)、离策略部署和少步模型的部署。 CFG 大幅提高了样本质量，离策略训练允许对同一样本进行多次更新，少步模型可实现实时生成。然而，这些设置使微调变得复杂，因为推出是由引导速度、早期策略或一些大的跳跃生成的，而不是由当前模型的速度生成的。相对于该速度的更新可能会增加与奖励无关的力量并破坏训练的稳定性。受分数中心化的启发，我们形式化了两个关键属性，即偏移不变性和逐点奖励上升。前者要求当用于它的奖励相等时，每个中间状态的预期更新消失。后者需要更新以使每个样本朝着增加其自身奖励的方向移动。我们开发了两种满足这两个属性的方法：FlowSFC 和 FlowSEC。他们通过集中每个方向来改进抽样策略"
     },
@@ -522,7 +526,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "当 RLVR 锐化和 SFT 扩展时：小型数学模型中的可靠性、覆盖范围和边界",
       "excerpt_zh": "当强化学习 (RL) 提高语言模型的数学准确性时，该模型是否学会了解决新问题，还是只更频繁地解决熟悉的问题？答案决定了 RL 可以添加哪些内容。我们通过对每个问题最多 64 个答案进行抽样来将两者分开。可靠性是指单个答案的准确性；覆盖率是至少一个答案正确的机会。我们在两个小型 Qwen 基础模型上比较监督微调 (SFT)、三种 RL 算法以及 SFT 和 RL 算法，始终使用相同的简单提示进行测试。这很重要，因为训练中使用的聊天提示将 Qwen2.5-Math-1.5B 基础模型在 MATH-500 上的性能从 61.5% 降低到 34.8%，并使 RL 增益看起来大了 25-28 个点。在简单的提示下，该模型的强化学习将可靠性提高了 0.7-3.1 个百分点，而覆盖率与基础模型的 93.2% 的覆盖率保持在 0.6 个百分点以内。收益集中于基本模型在某些时候已经解决的问题。 SFT 取决于其培训解决方案。 NuminaMath 的长期解决方案在 MATH-500 上的覆盖率提高了 2.4 分，在 OlympiadBench 上提高了 4.8 分，而 MATH 的短期解决方案则将可靠性降低了"
     },
@@ -552,7 +556,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "从强化学习中的本地信息识别最佳决策",
       "excerpt_zh": "一项行动可以在不改变参考延续下的预期回报的情况下改变未来的国事访问，但在下游政策改善后变得具有决定性。我们在完全观察的马尔可夫决策过程（MDP）中用地平线 $H$ 形式化了决策可观察性，展示了局部奖励导数如何分解为访问、与奖励无关的影响以及可以掩盖这种影响的任务依赖对比。二阶任务信息几乎在每个参考策略上都识别出目标，但恢复并不稳定；在固定参考预言机下，最坏情况决策识别需要顺序 $H$。自适应局部标量返回查询可能需要指数级的多集，而完整的参考轨迹足以满足同一族上的多项式。单个中心奖励探针将最坏情况的足够阶数减少到二，从而在不改变任务目标的情况下实现稳定的\\emph{决策重建}。估计离线轨迹的影响提高了 60 次匹配评论家运行中 58 次的回报，以及 17 种任务配置中两次的平局。"
     },
@@ -581,7 +585,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "跨提示还是在组内？群体相关强化学习的选择性延续",
       "excerpt_zh": "数学模型早在停止写作之前就可以给出正确的答案。在固定的代币预算下，我们应该完成对某些提示的所有响应还是在每个组中选择响应？我们通过每个术语需要多少完成来分解以群体为中心的策略梯度。这会产生一个无偏估计量和一个标准，以确定何时进行更精细的选择有帮助。在对 768 组 8 个数学答案的冻结审核中，在相似成本下，相对于 PAIR，跨提示重新分配标记可将梯度均方误差降低 29.50%。事先学习并每次提示一次抽奖可将其减少 39.04%。更精细的选择将剩余误差减少了 2.54% (97.5% CI $[-1.24,6.30]$)。在 384 个令牌上限下，未装箱响应的分层先验将重播中以组为中心的残差方差减少了 13.22%。在网上，我们将每次提示一次抽奖与二进制首盒先验结合起来，上限为 719 个代币。在预算减半的情况下，我们对三个种子的平均准确度比全代的平均准确度高出 4.952 个百分点。在完全预算的情况下，我们在一颗种子上领先两个基线，在另一颗种子上落后两个基线。梯度保护措施将第三次运行停止在预算的 73.568% 处。"
     },
@@ -610,7 +614,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "校准数据对于混合精度 KV 缓存量化中的静态关键通道选择重要吗？",
       "excerpt_zh": "大型语言模型将过去标记的键和值存储在 KV 缓存中，可以将其压缩为每个存储数字 2 位。混合精度方法将一些关键通道保留在 4 位，离线方法从校准文本中选择这些通道一次。我们询问该文本是否必须与模型稍后处理的文本相匹配，如果不是，原因是什么。我们在网络文本、代码、数学、对话和随机标记上校准了三个小型指令调整模型。与网络文本上的校准相比，当我们在另一个域上校准时，5-13% 的 4 位通道会发生变化，而当我们在随机标记上校准时，4 位通道会发生 22-26% 的变化。困惑很少改变。在最大的预算下，对于 9 个模型域组合中的 8 个，对用于测试的域进行校准所产生的复杂度与对 Web 文本进行校准的复杂度在 +/-0.5% 之内。这种稳健性并不意味着任何通道都可以工作，因为在密钥测试中，随机通道会增加 2.7-12.5% 的复杂性，并将准确性降低 3.9-14.2 个点。通道交换实验表明，每个校准文本选择的高排名通道具有很大的好处。在两个 7-8B 型号上，域内校准"
     },
@@ -639,7 +643,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "保留过去学习所需的信息",
       "excerpt_zh": "在持续学习和后训练中，学习者必须在学习新任务的同时保持旧任务的表现，但当历史被压缩时，未来的任务往往是未知的。我们询问在精确拟合新查询的同时，要达到良好的旧任务准确性需要多少历史信息，以及查询时间和结构特征如何改变这种成本。受这些问题的启发，我们引入了一个共享响应框架，该框架量化单个未来响应可以同时服务的历史集合有多大。对于保护性更新，该框架产生了一个严格控制在三个对数因子内的通用等级高精度内存定律。对于部分观察到的输出，我们获得一个锐利的容差窗口，并且在其中心延迟查询，直到压缩后将成本从 $\\Theta(N)$ 提高到 $\\Theta(N^{3/2})$ 位，用于固定等级 $r\\ge2$ 和阶 $N$ 的维度。我们还获得了共享关联、私有损失指标以及具有 $n$ 维输入的 $K$ 任务的个体 ($\\Theta(Kn)$) 与平均 ($\\Theta(n)$) 保护的明显分离。该框架还适用于保护性更新之外的情况：(1) 查看"
     },
@@ -668,7 +672,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "BB-GRPO：思想链压缩的非中心简洁奖励",
       "excerpt_zh": "推理模型在思想链上花费了大量的代币，这增加了推理成本。 GRPO 的几个长度感知变体将长度信号置于中心，因此长而正确的迹线会产生负面优势。我们观察到，在强压缩下，这样的规则会失去准确性：使用字面的 L-GRPO 公式，MATH-500 的准确性在 150 到 200 集之间从 90.2% 下降到 70.8%。我们提出了 BB-GRPO，它为正确轨迹（包括也包含不正确轨迹的组）添加了非负、非中心的简洁性奖励，与轨迹比其组中最长的正确轨迹短多少成正比；单个系数对奖金进行加权。奖金和策略损失仅根据推理令牌计算，这减少了每次更新中的令牌数量。在 Qwen3.5-4B 和 LoRA 的预算为 8,192 个令牌的情况下，BB-GRPO 将 MATH-500 准确率从 50.0% 提高到 91.6-93.2%，并将中位推理长度从 7,475 个令牌减少到 508-534 个令牌，在两次运行中，在相同的训练预算下没有退化。在相同协议下，比DDCA规则短2.7倍，准确2.6-4.2分，匹配或超越"
     },
@@ -697,7 +701,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:45:08.976765+00:00",
-      "discovery_score": 96.8,
+      "discovery_score": 96.7,
       "title_zh": "超越同质性：神经网络守恒定律的分类",
       "excerpt_zh": "守恒定律是沿梯度流保持恒定的参数函数，与训练数据和损失函数无关。对于同质激活，每个隐藏神经元都知道一个这样的定律。我们确定何时存在非常数守恒定律，以及神经元定律是否解释了所有这些守恒定律。对于具有偏差和非仿射实数分析激活的任何深度和宽度的全连接网络，当且仅当激活是平移幂或指数时，才存在非常数定律。在这两种情况下，每个守恒定律在通用参数附近都是神经元定律的函数。如果没有偏差，则仅保留单项式，并且我们计算标量输出的所有定律。证明将问题简化为单个神经元。定律的梯度通过一个数字作用于每个隐藏神经元，并且扰动神经元表明该数字消失，除非激活是幂或指数。同样的想法对循环层的规律进行了分类，它表明深度卷积网络没有诸如 softplus、GELU 和 $\\tanh$ 之类的激活规律。我们还描述了当"
     },
@@ -3509,7 +3513,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 100.3,
+      "discovery_score": 100.2,
       "excerpt_zh": "已被证明 · 可变长度代码 · 使用 GPT Astra；双子座霓虹灯·意义13/100。 bifix 代码是一组非空单词，其中没有单词是另一个单词的正确前缀或后缀。令 X 为有限 bifix 码。它的句法幺半群由单词在 X^* 的最小自动机（所有码字串联的集合）上引发的部分映射组成。 X 的句法群是该幺半群内的最大群，它充当 d\\ge1 状态的排列。假设该群是传递性的，并且 k 是生成该群的元素的最少数量。 X 必须至少有 (k-1)d+1 wo",
       "title_zh": "有限 bifix 码的 Perrin 秩猜想"
     },
@@ -3537,7 +3541,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 100.3,
+      "discovery_score": 100.2,
       "excerpt_zh": "通过 GPT Astra 证明·可变长度代码；双子座霓虹灯·重要性10/100。设 F 是有限字母表 A 上的循环语言：它包含其单词的所有因子，并且 F 的任何两个单词都可以通过 F 内的中间单词连接。bifix 代码 T\\subseteq F 没有单词是另一个单词的正确前缀或后缀。如果不能在 F 内部放大，则它是 F 最大的，并且它的 F 度 d 是 F 的单词的最大解析次数。对于 F=A^*，Césari 证明，每一个 d 度的有限最大 bifix 码都是通过内部变换从 A^d 产生的，这些变换交换码 w",
       "title_zh": "Perrin 关于用循环语言生成有限最大 bifix 代码的问题"
     },
@@ -5543,7 +5547,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "定向景观的最佳浓度",
       "excerpt_zh": "作者：佐伊·希姆维奇；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5572,7 +5576,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "关于非本地运营商的 Aleksandrov--Bakelman--Pucci 估计",
       "excerpt_zh": "作者：穆罕默德·丰登；科目：概率（数学.PR）；偏微分方程分析（math.AP）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5601,7 +5605,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "动态布尔模型中之字形持久 Betti 数的函数式 CLT",
       "excerpt_zh": "作者：Nikolaj N. Lundbye、Rasmus S. Davidsen、Christian Hirsch；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5630,7 +5634,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "随机平面地图的直径",
       "excerpt_zh": "作者：路易吉·阿达里奥-贝里、杰雷米·贝蒂内利、吉列姆·佩拉诺；科目：概率（数学.PR）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5659,7 +5663,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "圆形$\\boldsymbolβ$-系综的间隙概率",
       "excerpt_zh": "作者：徐太阳；科目：概率（数学.PR）；数学物理（数学-ph）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5688,7 +5692,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "矩阵转置的近似有限自由度",
       "excerpt_zh": "作者：雅各布·坎贝尔、丹尼尔·佩拉莱斯、米哈伊·波帕；科目：概率（数学.PR）；组合数学（math.CO）；算子代数（math.OA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5717,7 +5721,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "非交换粗微分方程的随机动力系统和不变流形",
       "excerpt_zh": "作者：高星，刘嘉琪；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5746,7 +5750,7 @@
         }
       ],
       "first_seen_at": "2026-12-31T13:59:08.420570+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "随机竞争模型中的社会影响力极化和垃圾稳定",
       "excerpt_zh": "作者：李新伦；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5775,7 +5779,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "一个致力于拉马努金猜想的人",
       "excerpt_zh": "作者：蒋玉娇、王子豪；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5804,7 +5808,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "对于 Beurling 素数，PNT 并不意味着 $ M(x)=o(x)$",
       "excerpt_zh": "作者：贾森·维达斯；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5833,7 +5837,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "拉马努金 $\\frac1π$ 系列的 Frobenius 变形",
       "excerpt_zh": "作者：亨利·科恩、孙志伟、周亚军；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5862,7 +5866,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "五个实二次域上希尔伯特模形式的 Langlands 基变",
       "excerpt_zh": "作者：Luis Dieulefait、Javier Guillán-Rial；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5891,7 +5895,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "关于Terai猜想的一个问题",
       "excerpt_zh": "作者：Azizul Hoque、Jyotishman Kalita；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5920,7 +5924,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "非齐次乘法谱中的阶梯分岔",
       "excerpt_zh": "作者：金子一；科目：数论（数学.NT）；动力系统（math.DS）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5949,7 +5953,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "二进区间上的二次大筛",
       "excerpt_zh": "作者：蒋玉娇、刘玉锦、唐紫阳；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -5978,7 +5982,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Alexia Ascott、Joni Teräväinen；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "短时间间隔内的总值"
     },
@@ -6007,7 +6011,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "凸性和 Schur 正性",
       "excerpt_zh": "作者：刘继科；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6036,7 +6040,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "通过配置定理嵌入最小广义四边形",
       "excerpt_zh": "作者：诺伯特·纳尔 (Norbert Knarr)、马库斯·J·斯特罗佩尔 (Markus J. Stroppel)；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6065,7 +6069,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "斯坦利\\(P\\)-划分猜想的证明",
       "excerpt_zh": "作者：李学山、廖勇、余厚仪；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6094,7 +6098,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Muhammad Abu Radi、Micha A. Perles；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "同态阶中顶点传递图的密度"
     },
@@ -6123,7 +6127,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Mehdi Makhul、Konrad J. Swanepoel；科目：组合学（math.CO）；代数几何（math.AG）；公制几何（math.MG）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "在具有许多确定的 $(d+1)$ 丰富超平面的集合上"
     },
@@ -6152,7 +6156,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "具有尖锐阈值的组合转移定理",
       "excerpt_zh": "作者：Hyunwoo Lee、Joonkyung Lee、Jaehyeon Seo；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6181,7 +6185,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Versha Verma、Gopinath Sahoo；科目：组合学（math.CO）；谱论（数学.SP）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "复邻接特征向量什么时候绘制有向图？关卡地图、曲折与堕落"
     },
@@ -6210,7 +6214,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：卡里姆·阿迪普拉西托 (Karim Adiprasito)、德米特里·科尔舒诺夫 (Dmitrii Korshunov)；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "金字塔形生长"
     },
@@ -6239,7 +6243,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：李奎焕、张一龙；科目：代数几何（math.AG）；数论（数学.NT）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "Mordell-Weil 等级 76 的 $\\mathbb{C}(t)$ 上的椭圆曲线"
     },
@@ -6268,7 +6272,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：奥尔加·库谢尔、罗曼·兹纳克；科目：代数几何（math.AG）；经典分析和常微分方程 (math.CA)；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "通过结构化总积极性进行多项式零定位"
     },
@@ -6297,7 +6301,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "广义Kummer型超Kähler流形上膜对合的非极大性",
       "excerpt_zh": "作者：Simone Billi、Lie Fu、Annalisa Grossi；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6326,7 +6330,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：V.K.Beloshapka；科目：代数几何（math.AG）；复变量（math.CV）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "$CR$ 二次曲线和五种方法的相互作用"
     },
@@ -6355,7 +6359,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "黎曼--赫尔维茨和算术张量几何的几何奇点",
       "excerpt_zh": "作者：王崇宁；科目：代数几何（math.AG）；交换代数（math.AC）；数论（数学.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6384,7 +6388,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "乔丹财产和伽罗瓦血统",
       "excerpt_zh": "作者：叶戈尔·亚辛斯基；科目：代数几何（math.AG）；群论（数学.GR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6413,7 +6417,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Rachael King、Ivan Tomašić；科目：代数几何（math.AG）；逻辑（数学.LO）；数论（数学.NT）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "差异特殊封面"
     },
@@ -6442,7 +6446,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "Artin Stacks 上同调的有限代",
       "excerpt_zh": "作者：阿扬·纳特；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6471,7 +6475,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "可变测深浅水流可证明稳定的开放边界",
       "excerpt_zh": "作者：安德鲁·R·温特斯；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6501,7 +6505,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "利用边界积分神经网络对波导结进行形状优化",
       "excerpt_zh": "作者：Mehdi Elasmi、Tim Laufer、Nilo Schwencke、Willy Dörfler；科目：数值分析（math.NA）；机器学习（cs.LG）；优化与控制（math.OC）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6530,7 +6534,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "具有信号相关扩散的系统的随机批处理方法：收敛率和解行为",
       "excerpt_zh": "作者：胡靖远、杨月英、陈莉、张志文；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6559,7 +6563,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：李萌、王峰、王惠飞；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "具有自陡效应的非线性薛定谔方程：高阶结构保持算法以及可积湍流和异常波的模拟"
     },
@@ -6588,7 +6592,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "具有白噪声色散的三次 NLS 的随机低正则积分器",
       "excerpt_zh": "作者：李兵，吴一飞，姚芳艳；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6617,7 +6621,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：张长娟、王勇、吴文培；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "有界域内非等温不可压缩粘弹性流的稳定性分析和有限体积逼近"
     },
@@ -6646,7 +6650,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Per-Gunnar Martinsson、Mats G. Larson；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "分层 Poincaré-Steklov 方法的变分公式"
     },
@@ -6675,7 +6679,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "连续内罚有限元法增强特征值逼近",
       "excerpt_zh": "作者：子宇航、吴海军；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6704,7 +6708,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "二叉树的 Borel 单子理论是不可判定的",
       "excerpt_zh": "作者：斯文·曼特；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6733,7 +6737,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：Mihai Prunescu、Radu Negulescu；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "数学模型需要多少集合论？"
     },
@@ -6762,7 +6766,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：博尔哈·塞拉·米兰达、托马斯·斯图德；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "GLP，理论证明"
     },
@@ -6791,7 +6795,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "IKt4 和 IKtS4 的有限模型属性",
       "excerpt_zh": "作者：费亮，林哲；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6820,7 +6824,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "NIP 和丰富结构的远端性，以及 $(\\mathbb{N},<)$ 和实数域的驯服扩展",
       "excerpt_zh": "作者：雅各布·施赖伯；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6849,7 +6853,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "集合论中的稳健性和范畴性",
       "excerpt_zh": "作者：Ali Enayat、Mateusz Łełyk、Jakub Molenda；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6878,7 +6882,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "excerpt_zh": "作者：尼古拉·巴热诺夫、亚历山大·梅尔尼科夫、吴景明；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。",
       "title_zh": "布尔代数的 low$_n$ 问题"
     },
@@ -6907,7 +6911,7 @@
         }
       ],
       "first_seen_at": "2027-01-01T05:21:42.838388+00:00",
-      "discovery_score": 86.5,
+      "discovery_score": 86.4,
       "title_zh": "$κ$-可计算编号及其罗杰斯半格",
       "excerpt_zh": "作者：尼古拉·巴热诺夫、马纳特·穆斯塔法、努拉利·耶林贝特；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -6935,7 +6939,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "excerpt_zh": "已证明 · 超越数论 · 使用未发布的内部 OpenAI 模型 · 重要性 75/100。设 \\gamma=\\lim_{n\\to\\infty}\\left(\\sum_{k=1}^{n}1/k-\\log n\\right) 为欧拉-马斯切罗尼常数。 Kontsevich 和 Zagier 推测 \\gamma 不是句号。实周期是一个数字，可表示为具有有理系数的有理函数在由具有有理系数的多项式不等式定义的域上的绝对收敛积分。周期环包含所有代数数，以及整数 n\\ge2 的常数，例如 \\pi、\\log 2 和 \\zeta(n)。是 \\gamma",
       "title_zh": "Kontsevich-Zagier 猜想：欧拉常数不是周期"
     },
@@ -6963,7 +6967,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "excerpt_zh": "已被驳斥 · 可变长度代码；可判定性 · 与 GPT 6.3 Astra · 重要性 34/100。有限字母表 \\Sigma 上的代码是一组非空字，因此每个码字串联只能以一种方式拆分为码字。如果不存在超过 Sigma 的更大代码包含该代码，则该代码是最大的。一些有限码存在于无有限最大码中。包含猜想说，有一个算法可以决定，对于每个有限代码 X，σ 上的某个有限最大代码是否包含 X。这是真的吗？",
       "title_zh": "包含猜想：能否判断有限码是否位于有限最大码中？"
     },
@@ -6991,7 +6995,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "彭罗斯对爱因斯坦真空方程的弱宇宙审查猜想",
       "excerpt_zh": "反驳·广义相对论；爱因斯坦真空方程·与未发布的内部 OpenAI 模型·重要性 76/100。考虑 3+1 维中爱因斯坦真空方程 \\operatorname{Ric}(g)=0 的平滑渐近平坦初始数据，以及数据的唯一最大全局双曲展开 M。弱宇宙审查制度表示，对于通用数据，M 的未来零无穷 \\mathscr I^+ 是完整的：远处的观察者可以永远继续观察，而由引力坍缩形成的奇点仍然隐藏在黑洞内部。这在真空中是真的吗？允许异常数据，因此单个 nak"
     },
@@ -7019,7 +7023,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "excerpt_zh": "已证明 · 自同构表示 · 使用未发布的内部 OpenAI 模型 · 重要性 88/100。设 F 为数域，\\pi_1,\\ldots,\\pi_k 为 \\mathrm{GL}_{n_1}(\\mathbb A_F),\\ldots,\\mathrm{GL}_{n_k}(\\mathbb A_F) 的酉尖头自守表示。对于每个有限维复代数表示 r:\\prod_{j=1}^{k}\\mathrm{GL}_{n_j}(\\mathbb C)\\longrightarrow\\mathrm{GL}_m(\\mathbb C)，是否存在 \\mathrm{GL}_m(\\mathbb A_F) 的自同构表示 \\Pi，其 Satake 参数在所有输入均未分支的每个地方都是共轭类A_{\\Pi",
       "title_zh": "数域上一般线性群的朗兰兹函数性"
     },
@@ -7047,7 +7051,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "德利涅关于 p-adic 域上平滑真簇的权单性猜想",
       "excerpt_zh": "已证明 · 算术几何 · 使用未发布的内部 OpenAI 模型 · 重要性 65/100。令 K 为 \\mathbb Q_p 的有限扩展，其基数为 q 的留数域，并令 X 为 K 上的平滑真代数簇。对于素数 \\ell\\ne p，考虑 étale 上同调群 V=H^i_{\\mathrm{ét}}(X_{\\overline K},\\mathbb Q_\\ell)。惯性的作用决定了一个幂零单向算子 N 及其以零为中心的单向过滤 M_\\bullet。每个分级件 \\operatorname{Gr}^M_j V 是否纯于重量 i+j ？等价地，几何 Frobeni 的每个特征值 α 必须"
     },
@@ -7075,7 +7079,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "数域 p 进伽罗瓦表示的无分支 Fontaine-Mazur 猜想",
       "excerpt_zh": "已证明 · 伽罗瓦表示 · 使用未发布的内部 OpenAI 模型 · 重要性 55/100。设 F 为数域，p 为素数，E 为 \\mathbb Q_p 的有限扩展。考虑连续有限维伽罗瓦表示 \\rho:\\operatorname{Gal}(\\overline F/F)\\longrightarrow\\mathrm{GL}_n(E)。假设 \\rho 在 F 的有限位置集之外是无分支的，并且在 p 上方的每个位置都是无分支的。 \\rho 的图像必须是有限的吗？等价地，每个这样的表示因子都必须通过 F 的有限扩展的伽罗瓦群吗？猜想的预测"
     },
@@ -7103,7 +7107,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "强阿丁猜想：数域上复杂伽罗瓦表示的自同构",
       "excerpt_zh": "已证明 · 伽罗瓦表示 · 使用未发布的内部 OpenAI 模型 · 重要性 90/100。令 F 为数域，令 \\rho:\\operatorname{Gal}(\\overline F/F)\\longrightarrow\\mathrm{GL}_n(\\mathbb C) 为有限图像的不可约连续复表示。是否存在 \\mathrm{GL}_n(\\mathbb A_F) 的尖自同构表示 \\pi ，其局部 Langlands 参数在 F 的每个位置都与 \\rho 一致？特别是，在每个未分支的有限位置，\\rho 的 Frobenius 特征值应与 \\pi 的 Satake 参数一致，使用兼容的"
     },
@@ -7131,7 +7135,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "excerpt_zh": "反驳·广义相对论；爱因斯坦真空方程；柯西视野 · 具有未发布的内部 OpenAI 模型 · 重要性 74/100。考虑 3+1 维中爱因斯坦真空方程 \\operatorname{Ric}(g)=0 的平滑渐近平坦初始数据。最大全局双曲线发展M是数据唯一确定的最大时空。强大的宇宙审查制度表明，对于通用数据，M 是不可扩展的：它不是给定规律的更大时空的适当部分，因此数据决定了整个未来。这是真的吗？该猜想对于每个正则类都有一个版本，并且",
       "title_zh": "彭罗斯对爱因斯坦真空方程的强宇宙审查猜想"
     },
@@ -7159,7 +7163,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "excerpt_zh": "已证明 · 算术几何 · 使用未发布的内部 OpenAI 模型 · 重要性 88/100。令 X 为数域 F 上的光滑真代数簇。对于每个上同调度 i，令 L_i(X,s) 为由 Frobenius 对 X 的第 i 个上同调的作用所产生的欧拉因子定义的哈斯-韦尔 L 函数。L_i(X,s) 是否允许在整个复平面上进行亚纯延拓，并在不好约简的地方具有预期的局部因子？使用适当的导体和阿基米德伽玛因子完成后，完成的函数是否满足函数",
       "title_zh": "数域上平滑真簇的 L 函数的 Hasse-Weil 猜想"
     },
@@ -7187,7 +7191,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "数域上 GL_n 的广义拉马努金猜想",
       "excerpt_zh": "已证明 · 自同构形式 · 未发布的内部 OpenAI 模型 · 重要性 82/100。设 F 为数域，n\\ge1，\\pi 为 \\mathrm{GL}_n(\\mathbb A_F) 的酉尖端自守表示，其中 \\mathbb A_F 为 F 的阿黛勒环。在 F 的每个有限阿基米德位置 v 处，每个局部分量 \\pi_v 是否都经过调和？特别是，在每个未分支的有限位置 v 处，如果局部欧拉因子以酉归一化形式写为 L_v(s,\\pi)=\\prod_{j=1}^{n}(1-\\alpha_{v,j}q_v^{-s})^{-1}，则所有 Satake 参数是否必须满足 |\\alpha_{v,j}|=1？这个将军"
     },
@@ -7215,7 +7219,7 @@
         }
       ],
       "first_seen_at": "2027-01-02T01:59:38.767564+00:00",
-      "discovery_score": 98.8,
+      "discovery_score": 98.7,
       "title_zh": "GL_n 在数域上的自守 L 函数的大黎曼假设",
       "excerpt_zh": "已证明 · 自同构 L 函数 · 使用未发布的内部 OpenAI 模型 · 重要性 100/100。对于任何 n\\ge1，设 F 为数域，\\pi 为 \\mathrm{GL}_n(\\mathbb A_F) 的酉尖头自守表示。完整的标准自同构 L 函数 \\Lambda(s,\\pi) 的每个零 \\rho 是否满足 \\operatorname{Re}(\\rho)=\\frac12？更一般地，对于任何两个酉尖端自同构表示 \\pi of \\mathrm{GL}_n(\\mathbb A_F) 和 \\sigma of \\mathrm{GL}_m(\\mathbb A_F)，可能具有不同的阶，完成的 Rankin-Selberg L 函数 \\Lambd 的每个零"
     },
@@ -14463,7 +14467,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "$p$-adic 指数和阿贝尔形式群的变素数刚性",
       "excerpt_zh": "令 $V/\\overline{\\mathbb{Q}} \\subset (\\mathbb{G}_a\\times\\mathbb{G}_m)^n$ 为维度 $d < n$ 的闭子集。我们证明，对于所有足够大的素数 $p$，完全收敛域 $D_p^n$ 上 V(\\mathbb{C}_p)$ 中每个指数点 $(x,\\exp_p x) \\in V(\\mathbb{C}_p)$ 的加法坐标位于有限多个固定有理数 $d$ 维子空间中。证明传递到 $\\mathcal{O}_{\\mathbb{C}_p}/(p)$ 的超积，以保留边界 $1/(p-1)$ 处对数的阶 $p$ Frobenius 项，并结合有限估值过滤和 Ax 定理。当 $\\dim V \\le n$ 时，存在一个常数 $B_V > 0$，使得有限多个固定有理超平面之外的每个指数点满足 $v_p(x_i) \\le B_V/(p-1)$ 对于所有 $i$ 和 $v_p(x_i) - 1/(p-1) \\le B_V/(p(p-1))$ 对于某些 $i$（通过 $Y = 1 + 锐利） X$，这也反驳了我们 2018 年论文的定理 1.1）；我们还获得了一致近似定理和曲线的最终计数 $Ap + B$。该方法扩展到几何简单阿贝尔簇的形式指数 $\\mathrm{End}(A_{\\overline{\\mathbb{Q}}}) = \\mathbb{Z}$ 和 CM 椭圆曲线，"
     },
@@ -14492,7 +14496,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "完全无理加权奇异向量的可计算康托集",
       "excerpt_zh": "对于 $d\\ge2$ 和每个正权向量 $w=(w_1,\\ldots,w_d)$ 且 $\\sum_jw_j=1$，我们在 $\\mathbb{R}^d$ 中的每个非空开箱中构造一个完全无理 $w$-奇异向量的紧凑康托集 $F$。定义 $w$-奇点的收敛在 $F$ 上是一致的。该集合满足$\\dim_{\\mathrm{H}} F\\ge\\sum_{j=1}^d(1+w_j)^{-1}$。对于相等的权重，构造的集合具有维度 $d^2/(d+1)$，即完整奇异集合的豪斯多夫维度。对于可计算权重和有理框，我们给出了算法，通过有限的有理点集来近似 $F$ 到任何规定的精度，计算 $F$ 中的密集点序列，并计算 $F$ 上的均匀收敛模。"
     },
@@ -14521,7 +14525,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "范一莱默序列中完美幂的均匀指数障碍",
       "excerpt_zh": "对于每个整数 $P\\ge3$，考虑由 $U_1=1$、$U_3=P-1$ 和 $U_{m+2}=PU_m-U_{m-2}$ 定义的正奇数索引上的序列。我们获得对 $U_m=y^q$ 解的限制，在 $P$ 中统一，并且对任意整数指数 $q\\ge2$ 有效。对于奇数除数 $3\\le a <\\mathrm{lcm}((a-1)/2,(b-1)/2)$。如果 $q\\ge p(p^2-1)/2$，素数 $p\\ge5$ 不能将 $m$ 整除到三次方，即使在 $p\\mid y$ 时也是如此。证明取消了三个连续组成因子之比中的例外素数；这些限制对于奇数指数尤其重要。当 $3\\nmid P+2$ 时，我们还排除可被 9 整除的指数，并为指定的除数指数对获得 $P$ 和 $m$ 的显式界限。对于指数的最大质因数的每个固定界限，允许非平凡幂的参数形成一组自然密度零。专门化为 $P=4A+2$ 给出了 $Ax^2+1=(A+1)y^{2q}$ 的限制，包括 $A=2$ 的精确有限证书。"
     },
@@ -14550,7 +14554,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "二阶$\\mathbb{Q}$曲线的超奇异素数",
       "excerpt_zh": "我们证明每条 $2$ 次的非 CM 二次 $\\mathbb{Q}$ 曲线都具有无限多个良好超奇异约简的素数，并且在高于 $2$ 的素数处对曲线的约简类型没有强加任何假设。真正的二次情况来自埃尔基斯定理；对于虚二次域，我们在 Fricke 商 $X_0^+(2)$ 上使用辅助 CM 类多项式。当地的主要难度为 2 美元。通过将分支CM变形理论与显式四元数结构和环类场分裂条件相结合，我们获得了辅助类多项式值的二进范数条件。然后，赫克特征均分和希尔伯特互易产生了所断言的无穷大。"
     },
@@ -14581,7 +14585,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "Agentic $q$-系列和模块化形式",
       "excerpt_zh": "我们展示了人工智能代理如何轻松地查找、验证和证明 $q$ 系列和模块化形式的已知结果和新结果。这涵盖了模方程、划分同余、生成函数剖析、纳姆和、彩色琼斯多项式的尾部、截断 theta 级数和圆法。所有结果均由人工智能代理在温和提示下找到并证明。此外，代理编写人类可读的证明以及精益形式化。"
     },
@@ -14610,7 +14614,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "M\\\"obius 卷积的非线性指数扭曲",
       "excerpt_zh": "令 $\\mu_k$ 为 M\\\"obius 函数的 $k$ 倍狄利克雷卷积。对于固定的 $k\\geq1$ 和 $0<\\theta<1$，我们估计 \\[ S_{k,\\theta}(X,\\alpha)=\\sum_{n\\leq X}\\mu_k(n)e(\\alpha n^\\theta), \\] 其中，像往常一样，$e(t):=\\exp(2\\pi i写$T=|\\alpha|X^\\theta$，我们一致地证明对于实数$\\alpha\\ne0$，对于$X\\geq2$和每个$\\varepsilon>0$，\\[ S_{k,\\theta}(X,\\alpha)\\ll_{k,\\theta,\\varepsilon} X^\\varepsilon \\left(X^{5/6}+XT^{-1/2} +\\min\\{(XT)^{1/2},X^{3/4}T^{1/6}\\}\\right)。主要输入是由 Cao 和 Zhai 以及经典双线性指数对估计得出的 Vaughan 恒等式。"
     },
@@ -14639,7 +14643,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "关于阿贝尔簇减去几个充足因子的有效积分点",
       "excerpt_zh": "令$A$ 为数域$K$ 上维度$g$ 的阿贝尔变体，并令$D_1,\\dots,D_n$ 为$K$ 上$A$ 上的充足有效除数，其中任何$g$ 都满足有限集合。我们证明，如果 $S$ 是 $K$ 的有限位置集，且 $n>(g-1)|S|$，则 $A\\smallsetminus(D_1\\cup\\dots\\cup D_n)$ 的 $S$ 积分点的 N\\'eron--Tate 高度受到有效可计算常量中的显式表达式的限制。该证明将龙格方法与阿贝尔对数线性形式的下界结合起来，并将 Bosser 和 Surroca 的工作推广到 $g=1$。我们证明，这同样适用于 $A$ 的子变体，其维度代替 $g$。例如，这意味着在至少 3 个负值减去 $n>|S|$ 有理点的非超椭圆曲线上，次数最多为 2 次的 $S$ 积分点的高度以雅可比行列式的 Mordell-Weil 群为基础有效限制。"
     },
@@ -14668,7 +14672,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "关于涉及自守 $L$ 函数的对数导数系数的非线性指数和",
       "excerpt_zh": "令 $\\Lambda_\\pi\\left(n\\right)$ 为标准 $L$ 函数 $L\\left(s,\\pi\\right)$ 的负对数导数的狄利克雷系数。对于 $\\mathrm{GL}_m(\\mathbb A_{\\mathbb Q})$ 和 $m\\geq 2$ 的一类尖端自同构表示 $\\pi$，我们建立指数和 \\[ \\sum_{N<p\\leq 2x^{2/3}}p^{-1}+O\\left(x^{5/9}\\left(\\log) 的非平凡估计x\\右）^3\\右）$。"
     },
@@ -14697,7 +14701,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "向下封闭约束下的交易先知",
       "excerpt_zh": "在线交易者在看到每个价格向量后选择可行的投资组合。先知知道整个价格路径。对于具有部分覆盖数 $D$ 的向下封闭族，已知 i.i.d. 下预期利润的急剧比率法律是$1/(1+D)$。在没有法律或样本的情况下，$n$ 个日期的急剧随机比率为 $(n-2)/((n-1)(1+D))$。比较连续的观察结果可以得出所有可交换价格的结果。额外一个 i.i.d.样本恢复已知定律比率。对于最大度 $\\Delta$ 的二分匹配，$D=\\Delta$ 且无规律或样本的确定性比率为 $\\lfloor(n-2)/(\\Delta+1)\\rfloor/(n-1)$。我们还允许玩家有不同的限制，以随机顺序分析独立抽奖的单样本交易，并量化观察先前价格的好处。"
     },
@@ -14726,7 +14730,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "调色板阶数、局部里德型不等式和 Berge-F\\\"{u}redi 界",
       "excerpt_zh": "对于$k\\geq4$的有限线性$k$-一致超图，我们证明了Berge-F\\\"uredi界限并刻画了等式。此外，我们证明每个有限简单图$G$满足$\\chi(G)\\leq\\lceil\\frac34(\\Delta(G)+1)+\\frac14\\omega(G)\\rceil$，并给出一个局部界限，其中度和团数取相同的值我们询问当我们将一种私有颜色从一个超边移动到另一个超边时，我们会在一个交集图中恢复对我们记录的不同颜色的族进行的比较，然后我们会在一个关联矩阵中对具有相邻代表的类进行完全连接。"
     },
@@ -14755,7 +14759,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "曼斯菲尔德的诽谤方法在格子盒上是遍历的",
       "excerpt_zh": "晶格区域上的哈密顿路径和循环是致密聚合物熔体的经典模型。在本文中，我们通过证明曼斯菲尔德的诽谤动作在立方晶格中 $a \\times b \\times c$ 框中的哈密顿路径上遍历，只要其中两个维度至少为 6 并且第三个维度为偶数，为对这些配置进行采样的算法提供了理论基础。这回答了一个古老的数学问题，并为物理相关模型提供了新的遍历性证明。该证明结合了仅需要几页数学知识的极其简单的归纳步骤和需要冗长的计算机辅助证明的极其困难的基本情况。我们的结果证明了在受限自回避链和环中使用反向采样器是合理的。"
     },
@@ -14784,7 +14788,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "密度变化对新型图燃烧算法的影响",
       "excerpt_zh": "野火是世界范围内日益严重的自然灾害，对生态系统、基础设施和人类生命构成重大威胁。在这个扩展摘要中，我们提出了一个新的信息扩散框架，\\textit{野火燃烧模型}，结合了图燃烧和线性阈值模型的方法。我们在四个经过充分研究的图模型上评估该模型，以评估网络拓扑如何影响 $wf(G)$ 参数（以完全燃烧图的时间来衡量）。该模型为理论图论和应用野火建模提供了有趣的未来问题。"
     },
@@ -14813,7 +14817,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "容错幂支配集问题的结构特征和算法结果",
       "excerpt_zh": "功率支配集问题 (PDSP) 对最少数量的相量测量单元 (PMU) 的放置进行建模，以监控电力网络。在这项工作中，我们研究了它的容错版本：对于非负整数 $k$，$k$-FPDSP 要求一个最小基数 $k$ 容错功率支配集，即当任何 $k$ 或更少的 PMU 发生故障时，一组顶点仍然是功率支配集。通过零强迫堡垒的邻域扩展权力支配集的表征，我们证明这些集合正是包含每个堡垒邻域至少 $k+1$ 个顶点的集合。由此我们得出 $k \\leq 3$ 的可行实例的特征。我们还表明，对于每个固定的 $k$，$k$-FPDSP 是由解决方案大小参数化的 W[2]-hard，即使在分割图上，其决策版本也是 NP 完全的，但在有界团宽度的图上，该问题可以在多项式时间内解决。然后我们研究连接操作：我们给出连接最佳值的一般界限，并且对于 $k\\in\\{0,1\\}$，根据操作数的几个参数精确地确定它。作为应用程序"
     },
@@ -14842,7 +14846,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "哈密​​顿图具有线性多个周期长度",
       "excerpt_zh": "Jacobson 和 Lehel 推测，对于每个固定的 $k\\ge3$，$k$-正则哈密顿图中的循环长度数量至少在其阶数上是线性的。 Verstra等人推测，对于每个最小度数至少为三的哈密顿图，这同样成立。我们以更强的形式证明这两个陈述。如果 $G$ 是 $n$ 阶的哈密顿图，且最小度数至少为三，则 $G$ 的每条边都位于至少 $1+10^{-13}n$ 不同长度的循环上。同样，$G$ 的任何两个不同顶点之间的长度至少为 2 的路径至少有$1+10^{-13}n$ 不同的长度主要工具是路径 $P$ 与一组 $F$ 弦的界限：$P$ 两端之间的 $P+F$ 中的路径至少有 $1+10^{-12}|V(F)|$ 不同的长度，其中 $V(F)$ 是与 $F$ 中的弦相关的顶点集。 Pl\\\"unnecke--Ruzsa 不等式。"
     },
@@ -14871,7 +14875,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "简单图的乘法 Merino-Welsh 猜想",
       "excerpt_zh": "令 $G$ 为没有环或桥的有限多重图，并令 $A(G)$、$D(G)$ 和 $B(G)$ 为其非循环方向、全循环方向和最大生成森林的数量。乘法 Merino-Welsh 猜想由 Conde 和 Merino 提出，断言 $A(G) D(G) \\ge B(G)^2$。我们为所有无桥简单图证明了这个猜想，因此也为每个有限无桥多重图 $H$ 的完整 $2$ 细分 $S(H)$ 证明了这个猜想。更一般地，如果 $\\operatorname{ex}(G)$ 表示无环无桥多重图 $G$ 的并行过剩（为使 $G$ 简单而必须删除的最小边数），我们证明 $B(G)^2 \\le (15/14)^{\\operatorname{ex}(G)} A(G) D(G)$。每当每条边都属于平行对或 $2$ 边切割时，普通删除收缩就会停止。对加权比 $B(G)/((15/14)^{\\operatorname{ex}(G)/2}\\sqrt{A(G)D(G)})$ 的归纳消除了所有平行束和没有串联配对的所有边，将任何最小反例减少到边重数最多为 2 的 $4$ 边连接多重图 $H$ 的完整 $2$ 细分 $S(H)$，其中四个边每 4 美元"
     },
@@ -14900,7 +14904,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "通过图燃烧来近似野火",
       "excerpt_zh": "野火是世界范围内日益严重的自然灾害，对生态系统、基础设施和人类生命构成重大威胁。决定森林对野火易感性的一个关键属性是其干燥度。在本文中，我们提出了一种新的信息传播框架，即野火燃烧模型。该模型结合了图燃烧模型和线性阈值模型的方法。在野火燃烧中，每个顶点最初被分配一个介于 0 和 1 之间的干燥度属性。顶点的点火阈值取决于其燃烧的邻居与其干燥度相比的分数。我们将图的火蔓延数定义为完全燃烧图所需的时间步数。当干燥度随机分配时，该参数是随机变量。我们研究随机和确定性设置中的参数，提供确定性情况下的理论上限和下限。通过随机模拟，我们在 Watts-Strogatz、$G(n,p)$、优先附件和重复散度图上评估该模型，以评估网络拓扑对完全连接所需时间的影响。"
     },
@@ -14929,7 +14933,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "向井代数簇齐性猜想的反例",
       "excerpt_zh": "在本文中，我们构造了一个具有充足除数 $A$ 的平滑射影复曲面 $S$，这样通常不会生成 $K_S + 5A$。对于每个 $n \\geq 3$，我们还表明存在维度 $n$ 的平滑射影复变体 $Y$，具有充足的除数 $H$，因此通常不会生成 $K_Y + (n+2)H$。这些结果为向井关于代数簇在每个至少二维上的齐性猜想提供了反例。"
     },
@@ -14958,7 +14962,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "nef 线束的高度和能量。 I. 算术测量和 Monge-Amp 方程",
       "excerpt_zh": "我们研究了 nef 线束的高度泛函和相关的 Monge--Amp\\`ere 方程。我们通过部分的高度来表征算术度量，并证明在算术族中的几乎每个嵌入处，泛函都有下界。对于充足的线束，我们证明 H\\\"older 连续解的存在与极化无关。对于具有连续半正度量的 nef 和大线束，我们在局部假设下证明，当且仅当测度具有有限 Monge--Amp\\`ere 对偶能量时，方程具有有限能量解，并且我们通过支配来表征这些测度。"
     },
@@ -14987,7 +14991,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "Kemboi-Segal 的 Fourier-Mukai 核",
       "excerpt_zh": "对于库兹涅佐夫类别 $\\operatorname{Ku}(X)$ 的立方四倍 $X$，Kemboi 和 Segal 使用矩阵分解给出了等价 $D^b(F(X))\\xrightarrow{\\sim}\\operatorname{Sym}^2\\operatorname{Ku}(X)$。我们给出了由简单的 Fourier-Mukai 核导出的几何等价。"
     },
@@ -15016,7 +15020,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "特殊正交弧第一基本定理",
       "excerpt_zh": "对于 $n\\ge3$，我们证明了特殊正交弧群 $\\SO_n(\\C[[t]])$ 对任意数量的向量弧的作用的第一基本定理。不变环由内积和定向体积的系数生成。对于完全正交弧群，仅内积系数通常不再足够。我们描述了附加的生成器，并使用当前代数模块的融合积获得了分级特征公式。"
     },
@@ -15045,7 +15049,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "弓品种中的高级三角形部件",
       "excerpt_zh": "我们通过添加更高等级的三角形部件作为新的构建块来引入弓品种的变体。应用包括（a）非阿贝尔群对弓簇的自然作用，（b）从复射影线到 $\\mathrm{A}$ 类型的部分旗簇的基映射空间的辛叶的描述，（c）非阿贝尔群下 Hanany-Witten 过渡的等变性，（d）通过正交高阶三角形部分到经典李代数中所有幂零轨道的等变切片，以及(e) $\\mathrm{D}$ 型弓变种的示例，我们将其与某些 $\\sigma$-箭袋规范理论的库仑分支进行识别。"
     },
@@ -15074,7 +15078,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "一般正则曲线正态束的稳定性",
       "excerpt_zh": "令$C$ 为任意特征代数闭域上亏格$g \\geq 7$ 的一般正则曲线。在 Coskun、Larson 和 Vogt 工作的基础上，我们证明了 $C$ 的正常捆绑是稳定的，解决了 Aprodu、Farkas 和 Ortega 的猜想。"
     },
@@ -15103,7 +15107,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "儿童绘画的分离伽罗瓦轨道",
       "excerpt_zh": "拥有给定护照的孩子们形成一个 $\\mathrm{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$-稳定集，该稳定集通常分裂成多个伽罗瓦轨道。 Musty 要求为 L 函数和模块化形式数据库中的每个此类拆分提供明确的拓扑或组合原因。我们证明，对于 Musty、Schiavone、Sijsling 和 Voight 数据库的 88 美元分割护照（其作者未标记其轨道数据），存储的轨道是伽罗瓦轨道。对于交替和对称单性，我们证明了一个回拉定理：$\\varphi\\circ\\beta$ 的单性群，对于 Belyi 扩展映射 $\\varphi$，准确地检测到 $\\varphi$ 的最大右因子，沿着该因子，dessin 是一个回拉。通过拉回结构上的欧拉特征界，它表明，对于满足温和假设的映射，这些群的阶数不会将标准不变量一起留下的轨道分开，在零属和一或二属的十六个护照中。 Schur 封面的提升不变量、Ellenberg 的辫子不变量和四点封面的 Hurwitz 曲线然后将 88 美元护照的 81 美元的轨道分开。"
     },
@@ -15132,7 +15136,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "Bruhat-Tits 分层和仿射 Deligne-Lusztig 变体的 $\\mathbb{J}$-分层",
       "excerpt_zh": "我们证明了 Chen 和 Viehmann 关于 Coxeter 型基本仿射 Deligne-Lusztig 簇的猜想。更准确地说，我们证明了 G\\\"ortz、He 和 Nie 的 Bruhat-Tits 分层与 Chen 和 Viehmann 的 $\\mathbb{J}$ 分层在任意超幻水平上一致。我们还将 $\\mathbb{J}$ 分层与作者引入的改进进行了比较。"
     },
@@ -15161,7 +15165,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "跨拉推过渡的基于等级的粒子系统的微观弱选择原理",
       "excerpt_zh": "我们研究 $(3,\\theta)$ 分支布朗运动 ($(3,\\theta)$-BBM)，这是一种基于等级的粒子系统，其中 $N$ 个粒子在直线上作为独立的布朗运动移动，并且以 $\\lambda N$ 的速率均匀随机选择其中三个，最低的一个以 $\\theta$ 的概率跳到最高的一个，或者以 $1-\\theta$ 的概率跳到中间的一个。 Groisman 和 Soprano-Loto 证明了其流体动力学极限是一个反应扩散方程，并且最右边的粒子具有满足 $\\liminf_{N\\to\\infty} w_N\\ge c^*$ 的渐近速度 $w_N$，其中 $c^*$ 是该方程的行进前沿的最小速度。这是一个经典事实，该方程在拉前沿和推前沿之间在 $\\theta=\\frac13$ 处有一个过渡。在本文中，我们通过证明匹配上限 $\\limsup_{N\\to\\infty}w_N\\le c^*$ 来完成 $(3,\\theta)$-BBM 的 Groisman 和 Soprano-Loto 结果。这为拉-推转变两侧的每个 $\\theta\\in(0,1)$ 建立了微观弱选择原则。"
     },
@@ -15191,7 +15195,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "亚高斯矩阵极值奇异值的尖尾界",
       "excerpt_zh": "我们研究具有独立（但不一定相同分布）、中心、各向同性、亚高斯行的随机矩阵的极端奇异值。如果矩阵为 $m \\times n$ 并且行的次高斯范数最多为 $K$，则我们的关键结果是尾部边界，具有尖锐、明确的前导阈值 $\\sqrt{m} \\pm K \\sqrt{n}$、阶数 $K\\log(eK)$ 的修正和阶数 $K\\sqrt{\\log(eK)}$ 的波动。每条尾部的失败概率最多为$e^{-t^2/2}$。对于固定的 $K$，条件 $\\liminf_{n\\to\\infty}m/n>K^2$ 保证条件数最终几乎肯定是有界的。此外，我们还提供了具有优化常数的计算机辅助证明的精益形式化，可在 www.github.com/marcusdavidwebb/SubGaussianTailBounds 上获取。"
     },
@@ -15220,7 +15224,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "随机排列多项式范数的尾部概率",
       "excerpt_zh": "我们研究根据 Haar 测度分布的独立随机排列族 $U^N$ 中的多项式谱。更准确地说，我们证明 $P(U^N)$ 的谱包含在不断增长的集合 $K_m(P)$ 列表中，其概率小于 $\\mathcal{O}\\left(N^{-m}\\right)$。这些集合被定义为在无限图上定义的排列算子谱的并集。当限制于平凡特征向量的正交时，这产生了 $U^N$ 强收敛性的新证明。此外，当$P$是具有实数非负系数的多项式时，我们还给出了其第二大特征值的尾部概率的上限和下界，并且我们证明它表现出“阶梯模式”。特别是，这给出了基图的随机 $N$-lift 的邻接矩阵的谱间隙小于 Alon-Boppana 下界给出的限制的概率估计。"
     },
@@ -15249,7 +15253,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "域壁边界条件下六顶点模型的切线法北极曲线",
       "excerpt_zh": "我们证明了具有域壁边界条件和满足 $\\mathscr{a},\\mathscr{b}\\leq \\mathscr{c}$ 的玻尔兹曼权重的六顶点模型的北极曲线现象。扩展Aggarwal在冰点的严格实现($\\mathscr{a}=\\mathscr{b}=\\mathscr{c}$)，我们建立了Colomo和Sportiello的切线方法，恢复了Colomo、Pronko和Zinn-Justin首先预测的曲线。我们的证明结合了六顶点吉布斯测度的单调性特性和一点边界相关函数的渐近分析。"
     },
@@ -15278,7 +15282,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "随机最大正则性的最优噪声和迹空间",
       "excerpt_zh": "我们描述噪声空间，其中 $\\mathrm du+Au\\,\\mathrm dt=f\\,\\mathrm dt+g\\,\\mathrm dW$, $u(0)=0$ 在有限间隔上具有随机最大 $L^p$ 正则性。这里$A$是封闭的，并且稠密地定义在第二类鞅Banach空间$X$上，而$W$是非零实希尔伯特空间上的圆柱布朗运动。确定性最大正则性是必要的。假设它成立，令 $C$ 为 $A$ 的移位，使得 $-C$ 生成指数稳定的解析半群。对于 $2 <\\infty$，我们假设 $X$ 是 UMD 并且满足随机区间平均值的 $R$ 有界条件。最大的噪声空间是 $x\\in X$ 的空间，其中 $r\\mapsto Ce^{-rC}x$ 属于 $\\gamma(L^2(\\R_+);X)$。它包含 $E=[X,D(A)]_{1/2}$ 并为每个功率权重 $t^\\kappa$ 生成空间和分数时间规律性，其中 $0\\leq\\kappa 2-1$。在$p=2$处，完整解的最大噪声空间和​​最小连续迹空间均为$R=(X,D(A))_{1 2,2}$。即使 $f=0$，$E$ 中噪声的最大估计也需要 $R\\hookrightarrow E$。我们构造一个傅立叶乘子，其中 $E\\subsetneq R$"
     },
@@ -15307,7 +15311,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "具有超线性漂移的乘法随机热方程的全局存在性",
       "excerpt_zh": "我们研究具有乘法白噪声的随机热方程（SHE）：$\\partial_t u = \\frac{1}{2}\\partial_x^2u + b(u) +\\sigma(u) \\dot W$，在 $\\mathbb R$ 上，初始数据 $u_0$ 的增长速度慢于每个指数。我们证明，如果漂移 $b$ 为 $u\\log(1+u)$，则对于相当一般的函数 $\\sigma$，包括全局 Lipschitz $\\sigma$，存在唯一的全局温和解 $u_t(x)$。我们的方法表明 $u_t(x)$ 与密切相关的 SPDE 一致，概率很高。然后，通过将其与有界域上的 SPDE 进行比较来控制该 SPDE 解的增长，该 SPDE 的增长可以从我们之前的论文 [19] 中了解到。"
     },
@@ -15336,7 +15340,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "具有可能无限方差的简化临界高尔顿-沃森过程的小偏差概率和功能极限定理",
       "excerpt_zh": "我们考虑一个临界高尔顿-沃森过程，其中粒子的后代数量可能具有无限方差。我们得到了小偏差概率的渐近公式。我们证明了在最终时间人口规模的两侧限制下简化过程的两个功能极限定理。我们确定限制马尔可夫过程的转移概率。在具有 $J_1$ 拓扑的 Skorokhod 空间中建立收敛。结果还涵盖了当正则变异指数为 $\\alpha=1$ 时无限方差的情况。"
     },
@@ -15365,7 +15369,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "有向图测度上随机希尔伯特空间值粒子系统的平均场极限",
       "excerpt_zh": "我们为可分离希尔伯特空间上的随机相互作用粒子系统开发了一种平均场理论，该系统具有由有向图测度描述的异质相互作用。将最近的有限维有向图测度结果扩展到具有拟收缩半群生成器的系统，我们引入了标签相关的限制对象（独立过程），并证明了其适定性、标签正则性和定量耦合估计。这些结果产生了有限粒子系统的平均场收敛定理，包括连续标签加权可观测量，以及极限边际的弱福克-普朗克方程。我们进一步表明，控制标签规律性的利普希茨条件是尖锐的。"
     },
@@ -15394,7 +15398,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "可变空间尺度的均质化方法",
       "excerpt_zh": "我们研究椭圆扩散问题的均质化，系数的形式为 $A(x, \\theta(x)/\\varepsilon)$，其中 $A$ 的第二个参数是周期性的，分层函数 $\\theta$ 是微分同胚。这些系数可以描述其周期和方向在整个域中变化的微观结构，正如层压材料中经常出现的那样。我们推导了均质化问题，并使用 Tartar 振荡函数方法证明了解的收敛性为 $\\varepsilon \\to 0$。从数值方面来看，我们采用有限元异质多尺度方法，并证明了 $L^2$ 范数下的速率最优先验误差估计。数值例子证实了理论结果。"
     },
@@ -15423,7 +15427,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "分而不治：利用本地化的特征求解器",
       "excerpt_zh": "我们提出了一种简单且高度可并行化的方法，通过利用特征向量定位（电子结构计算中出现的许多矩阵的特征属性）来计算对称矩阵 $A \\in \\mathbb{R}^{n \\times n}$ 的特征值和特征向量。我们的方法将矩阵划分为小块，并并行解决由此产生的小特征值问题。然后，将局部解合并到一个步骤中，以解析块边界周围的局部特征向量。我们证明了具有单调、粗略分级对角线的对称带状矩阵具有均匀指数局部特征向量，并证明了该设置中算法的显式块大小和精度界限，从而产生计算 $\\ell$ 特征对的整体 $\\mathcal O(n)$ 复杂度和 $\\mathcal O(\\ell)$ 复杂度。此外，我们证明特征向量定位在某种意义上相当于光谱投影仪的指数非对角线衰减，并根据经验观察到一些 QR 迭代可以引起定位，这表明我们的方法具有更广泛适用性的潜力。我们证实了这个理论和恶魔"
     },
@@ -15452,7 +15456,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "有限多个电极电阻抗断层扫描中夹杂物电导率的全局凸恢复",
       "excerpt_zh": "我们研究了电阻抗断层扫描中有限多个已知的、分离的内部夹杂物的恒定电导率的恢复，以及已知的背景电导率和接触阻抗。我们将重建公式化为凸优化问题，该问题最小化受到半定测量约束的夹杂物电导率之和。在适当的几何和规律性假设下，我们从精确的连续数据和足够精细的阵列上的完整电极测量中建立了独特的恢复。对于规定的电极配置，我们推导了有限的充分测试，以实现精确的恢复和明确的 Lipschitz 稳定性界限。在这些条件下，噪声松弛问题的每个最小化都满足测量噪声的线性误差界限。数值实验说明了测量噪声和离散化对电导率恢复的影响，并探索了所提出的方法在胸部 EIT 和气泡柱监测中的潜力。"
     },
@@ -15481,7 +15485,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "无数 $C^1$ 三次样条空间的尺寸超过 Schumaker 的下界",
       "excerpt_zh": "Schumaker 对于三角剖分 $\\triangle$ 上 $C^1$ 三次样条的空间 $S^1_3$ 的维度的下界并不总是能够达到：Wu 和 Deng，然后是 Potu，分别给出了三角剖分 $\\triangle_{WD}$ 和 $\\triangle_{P}$，使得 $C^1$ 三次样条空间 $S^1_3(\\triangle)$ 的维度超过$\\triangle=\\triangle_{WD}$ 或 $\\triangle=\\triangle_P$ 超出下限。我们现在报告这样的反例广泛存在于以下三个方面：（1）我们首先提出一个具有 16 个三角形和 11 个顶点的三角剖分 $\\triangle_{LS}$，使得 $S^1_3(\\triangle_{LS})$ 的维度超过 Schumaker 的下界 1。也就是说，$\\triangle_{LS}$ 的三角形数量比 $\\triangle_{WD}$ 少，并且$\\triangle_{P}$, (2) 接下来我们有一个参数化的三角剖分族$\\triangle_{LS2}$，有 18 个三角形和 13 个顶点，并且样条空间 $S^1_3(\\triangle_{LS2})$ 超出了下界。它是五灯三角剖分的一种变体，参数范围为两个开区间，有一个异常值，因此该族有无穷多个三角剖分； (3) 最后，w"
     },
@@ -15511,7 +15515,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "混合精度方法的蒙太奇",
       "excerpt_zh": "新的和即将推出的高性能计算 (HPC) 平台正在整合越来越大的低精度算术容量，而其双精度吞吐量几乎停滞不前。与此同时，由于模拟模型大小和分辨率的增加，计算科学的资源需求持续上升。对于许多科学领域来说，由于第一原理模拟的准确性或稳定性要求，现代硬件上的高水平低精度计算吞吐量无法直接使用。科学研究中还有几种类型的数据驱动方法不使用神经网络也不使用梯度下降，因此不会自动受益于低精度计算吞吐量。此外，在 HPC 中心运行的大多数科学应用程序不受计算限制，而是受到内存带宽的限制。低精度格式能否有效加速此类应用程序？带着这个问题，我们展开一场辩论，最终目标是为不同领域的计算科学家制定指导方针，指导他们如何利用现代硬件的低精度能力"
     },
@@ -15540,7 +15544,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "Christoffel--达布稳定多项式积分器",
       "excerpt_zh": "我们为具有对称负半定线性项的大型半离散扩散主导系统开发显式多项式传播器。经典的切比雪夫稳定方法构造完整谱区间的积分多项式。我们通过添加从短的、可重复使用的 Lanczos 探针获得的信息来改进结构。关联的高斯求积和 Christoffel-Darboux 核定义了适应算子的向量加权谱测量的指数的阶次约束多项式近似。我们添加了安全惩罚并证明了准确性的单调性——阻尼权衡和整个区间上的保序统一界限。然后，我们开发了一种实用的算法，分别选择度数和阻尼，这需要一个矩阵——每度数的矢量积，没有内积计算。对于数值时间积分器，我们根据计算的一步误差指标证明了全局误差界限，并导出了半线性问题的 phi 函数的多项式近似值。在等度等间隔收缩情况下，误差为一比八"
     },
@@ -15569,7 +15573,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "具有乘性噪声的超线性 SPDE 谱 Galerkin 逼近的弱误差估计",
       "excerpt_zh": "我们为一类带有乘性噪声的超线性随机偏微分方程的谱伽辽金近似建立了尖锐的弱误差估计。主要困难在于，现有的变分解过程估计仅对相关后向柯尔莫哥洛夫方程解的导数产生较低的规律性。当解的 Sobolev 正则性指数超过 \\(1\\) 时，这不足以获得数值近似的尖锐弱误差估计。为了获得精细的正则性估计，我们引入了基于漂移隐式欧拉格式的辅助过程，推导了其Sobolev和Malliavin估计，并对相应离散泛函的导数建立了统一估计，可以将其视为解的离散模拟。利用辅助过程的强收敛性，我们将这些离散估计转换为 的相应估计。因此，对于空间维度 \\(d=1,2,3\\) 和 \\(\\gamma\\in[1,2)\\) 满足 \\(\\gamma>d/2\\)，我们建立阶数 \\(2\\gamma\\) 的弱收敛，它是已知的锐强 c 的两倍"
     },
@@ -15598,7 +15602,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "多分量电水热力学模型的结构保持方案：能量稳定性、质量守恒和超平面链接保持",
       "excerpt_zh": "我们为泄漏介电流体的多分量电水热力学 (EHTD) 模型开发了一阶、线性、块解耦时间离散。该方案将稳定相场和电荷传输更新与不可压缩流的压力校正结合起来。它在时间离散级别上保留每个组件的质量和逐点超平面链接约束，而没有时间步长限制。在等分量介电常数、均匀电势边界数据、非负电导率以及基于沿数值轨迹的体能量曲率的合适稳定界限的情况下，我们针对这些假设成立的任意时间步长建立了修正的离散能量耗散不等式。该不等式保留了非负时间增量和力分割项。二维和三维有限元实验说明了所提出的方案。本文中数值示例的源代码可从以下 URL 获取：\\url{https://github.com/Provence-qh/semi/tree/master/SEMI}。"
     },
@@ -15627,7 +15631,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 81.1,
+      "discovery_score": 81.0,
       "title_zh": "密度 Hales-Jewett 定理的证明",
       "excerpt_zh": "我们通过对字母表大小的归纳、在不敏感集合的各个部分中打包子空间以及使用替换的双重计算，给出了密度 Hales-Jewett 定理的完全独立的组合证明。"
     },
@@ -15656,7 +15660,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "有限预算多代理恢复和故障支持归因的精确信息状态",
       "excerpt_zh": "协调者将专有资源委托给 $m$ 代理；异步撤销后，代理 $i$ 可以执行最多 $K_i \\in \\mathbb{N}_0$ 陈旧操作。我们研究预算 $K \\in \\mathbb{N}_0^m$ 下的最坏情况恢复和事后故障支持归因，归因意味着故障计数支持兼容性或一致，而不是因果关系。分离的日志产生一个矩形信封（定理 1），0 级帕累托反链对于恢复来说是精确的（定理 2），并且投影反链 $Quot_F$ 形成严格的 $(r+1)$ 级层次结构（非空状态域），在非终结信念上具有一步通用极小性（$r = |\\{i : K_i \\ge 1\\}|$；定理 3）。对于恢复加上单例精确支持 $\\{E_{\\{i\\}}\\}$ 或唯一属性 $\\{Uniq_i\\}$，精确商 $Quot^{ex1}$ 和 $Quot^{uniq}$ （非终结信念上的最小值；$G \\neq \\emptyset$）将每个状态的 $m$ 位或 $m$ 上限整数添加到级别 0，并通过 $r$ 进行分类（定理 4）。具有 $\\leq m+|S|$ 动作、两个观察、$\\{0,1\\}^m$ 值成本和 $O(|S|(|S|+m))$ 转换的单个固定合约（精确的 $|S|(m+d)+d(r+1)$、$d = |S \\setminus (G \\cup F)|$) 强制 th"
     },
@@ -15686,7 +15690,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "SQCAD：长期代理中范围合格的持久内存的生命周期感知授权",
       "excerpt_zh": "代理内存系统通常根据记录对当前查询的有用性对记录进行排名，但持久授权会询问记录是否可能继续影响未来的决策。我们将持久授权形式化为顺序决策问题，并证明任何读取标量分数的二元规则在合并最佳保留/归档决策不同的状态时都会不可避免地产生最坏情况的遗憾。我们导出了精确的固定连续分解，将表示损失与执行错误分开。在这些结果的指导下，我们提出了 SQCAD（范围限定竞争性访问衰减），这是一种生命周期控制器，其资格、授权、竞争性访问和有界恢复共享范围和沿袭限定的证据状态。将持久权限与临时访问分开允许存档记录无需重新授权即可回答查询。我们引入 LifecycleBench 来评估公共延续下每个保留/归档操作的两个分支。在 LifecycleBench 上，范围和修正将执行错误从 8.05 减少到 7.50，而无需更改信息底线，而沿袭则将该底线从 1.72 减少"
     },
@@ -15715,7 +15719,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "国际人工智能研究反馈：两种人工智能能力模型的放大、共存与排斥",
       "excerpt_zh": "经过验证的产出扩大了人工智能研究能力，进而提高了产出。当计算资源在各国之间重新分配时，现有的人工智能能力是否会随之转移？我们比较具有相同累积法则的两个模型。根据当前计算的比例分配非共享容量。另一方面，每个国家都通过自己的产出积累产能。通过匹配的初始条件和参数，第一个模型可以接近相等并具有无限的日历生命周期，而第二个模型保留所有计算份额，将追随者排除在限制输出分布之外并在有限的日历时间内爆炸。两者的研究轮次都是全球性的。对于国家积累，我们构造了一个加权能量，证明有限累积扩散下的收敛性，导出均匀网络上的平等和排除测试，并通过吸收时间的分布来表征计算能力的绝对损失。"
     },
@@ -15744,7 +15748,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "醒酒你蒸馏的东西：通过漂移引导的适配器修剪来去除潜意识特征，与特征无关",
       "excerpt_zh": "潜意识学习允许语言模型通过语义上不相关的训练数据继承不需要的特征，从而使数据级防御无效。然而，抑制学生输出中的这些特征并不需要消除与他们的转移相关的学习。为了解决这个问题，我们提出了 DECANT，这是一种训练时、与特征无关的防御，它会定期修剪低等级适配器条目，从而驱动中性输入上的基本模型的激活漂移。在三个模型家族中，DECANT 将平均动物特征率从 $78.9\\%$ 降低到 $3.9\\%$（基础：$3.3\\%$），消除了阈值训练近五倍的教师特定学习，并且在政治特征方面的结果相当。这种缓解措施扩展到数学推理蒸馏，其中 DECANT 抑制遗传特征而不影响技能的获取。跟踪整个训练过程中的潜意识转移，我们发现早期层驱动了特征在后面层中体现的漂移，并且 DECANT 消除了研究设置中可检测到的特征对齐变化。"
     },
@@ -15774,7 +15778,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "人类和人工智能生成的霍赫斯特定理形式化的比较",
       "excerpt_zh": "霍赫斯特定理是连接交换代数、代数几何和一般拓扑的经典结果。在本文中，我们提出了该定理的两种精益形式化：一种由自动形式化管道产生，另一种由人类手动执行。我们在各个方面比较了由此产生的发展，包括可重用性、简洁性、阐述时间以及对原始数学的语义忠实度。在人性方面，我们描述了指导形式化的主要设计选择，并解释了它们如何简化开发。在人工智能方面，我们提供了自动形式化方法的说明，包括区分其与现有方法的架构特征。我们并没有得出任何一个项目都优越的结论，而是讨论了两种不同的形式化风格各自的优点。最后，我们考虑了自动验证可行性的提高如何影响研究过程及其他方面。人工编写的形式化和人工智能生成的形式化都可以在在线存储库中公开获得。"
     },
@@ -15803,7 +15807,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "AI 代理的授权保护上下文",
       "excerpt_zh": "长期人工智能代理根据指令、工具结果、摘要、检查点和交接来汇集提供商请求。仅源身份验证无法防止最终请求变得不完整、角色提升、跨范围、陈旧或与后续效果分离。我们提出了一个用于授权保留上下文生命周期的请求完成协议。键入的片段在有损文本之外保留源权限、本地角色上限、范围、目的、有效性、义务、沿袭和撤销时代。携带证明的变换保留了它们的满足；当前状态的门密封了详尽覆盖的请求和唯一可索赔的发件箱条目；响应证书与成功的索赔绑定；效果证书将本地提交状态标记绑定到该请求。形式语义在完全中介假设下建立非放大、义务保留、范围安全的移动性、新鲜度和效果限制。我们的评估实现为冻结的 Codex CLI 和 Gemini CLI 版本提供了参考生命周期、独立检查器和封闭世界逻辑请求适配器。来源审核v"
     },
@@ -15832,7 +15836,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "是什么推动了政策上的自我蒸馏？从特权信息到认知对比",
       "excerpt_zh": "按策略自蒸馏 (OPSD) 提供了一种有吸引力的方法，通过利用特权上下文（例如参考解决方案或环境反馈）来提高大型语言模型的推理能力。然而，最近的研究表明，这种背景并不能可靠地改善推理，甚至会降低性能。为了理解 OPSD 的根本机制，我们系统地研究了不同形式的特权环境如何影响训练绩效。有趣的是，我们发现了认知对比定律：训练前测量的教师和学生之间反思水平的差异，可以强烈预测训练后学生的表现。这表明，反思对比，而不是解决方案内容，决定了 OPSD 的有效性，而单上下文蒸馏仍然受到教师的限制。在此基础上，我们提出了认知对比自蒸馏（EpiC），它将在深思熟虑和直接的背景下对比冻结模型，以形成没有参考解决方案或验证者的静态目标。在统一的优化框架内，我们从理论上证明 EpiC 保留了 s"
     },
@@ -15861,7 +15865,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "大型语言模型",
       "excerpt_zh": "本书源自课程 \\emph{Large Language Models} 的讲义，该课程是伊朗德黑兰 Shahid Beheshti 大学数学科学学院计算机和数据科学系提供的本科课程。因为这些笔记最终涵盖了大量材料，所以我决定将它们变成一本书。"
     },
@@ -15891,7 +15895,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "线性注意力变压器是图灵完备的：精益 4 中的机器检查证明",
       "excerpt_zh": "线性注意力用点积取代了转换器的 softmax，因此整个过去都适合固定大小的状态矩阵。最近的生产模型在大多数层中都使用它。我们询问这样的模型是否可以执行任何计算，并在精益 4 中证明它可以。对于每个部分递归函数 f，都有一个具有单层的固定变换器，给定提示 bos a^n 和对精确有理数的贪婪思想链解码，在定义 f(n) 时准确停止，然后以一元形式输出 f(n)。这适用于普通线性注意力、标准化线性注意力和 delta 规则，并且对于这三者而言，停止都是不可判定的。该证明模拟计数器机器每一步一个令牌：最后一个令牌带有机器的标签，注意力状态保存其计数器。明斯基定理的精益证明将计数器机器与部分递归函数联系起来，并且所有证明仅使用精益的标准公理。在固定精度下，相同的模型仅接受常规语言，因此精度是必须增长的资源。我们的构造在 t 个标记之后需要 O(log t) 位来实现普通和标准化注意力，a"
     },
@@ -15921,7 +15925,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "机器不学习部分信息的保留-忘记限制和权衡",
       "excerpt_zh": "机器忘却通常被视为对保留数据进行再训练的近似。虽然先前文献通常将遗忘描述为计算效率和准确性之间的权衡，但这项工作将任务重新定义为受部分信息约束的优化问题，即通过算法输入可用于遗忘算法的保留数据集的有限知识，例如原始模型、遗忘数据、训练损失的局部 Hessian 矩阵和保留数据的子集，但不是完整保留的数据。我们通过与相同部分信息一致的可行数据集集来形式化由此产生的歧义，并定义保留集过度风险和遗忘集忘却风险，它们分别衡量未学习模型与再训练预言机在保留和遗忘数据上的差距。对于最小二乘回归，我们将两种风险分解为算法相关的拟合项和算法无关的模糊度下限。然后，我们构建一个两层 ReLU 示例，显示两个模糊层都缩放为 $\\Omega(k)$，其中 $k$ 是忘记集大小，甚至"
     },
@@ -15950,7 +15954,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "双相互作用波动力学：计算波系统中的相位相干干涉和耗散积分",
       "excerpt_zh": "模拟驱动耗散波系统和建模异步连续时间序列都面临着核心计算挑战。这两项任务都必须在分布式模式中保持相位一致的关系交互。同时，它们必须整合不规则时间间隔 ($\\Delta t_n$) 上的外部强迫。不幸的是，现有方法存在重大概念限制。标准数值积分器会在粗略的不规则区间内产生步长刚度或操作员分裂误差。启发式神经序列层将振荡相位混合与耗散幅度衰减混为一谈。在本文中，我们通过引入双相互作用波动力学（DIWD）来解决这些局限性。指导思想是将波演化解耦为两个互补算子：（1）内部相位相干干涉算子（PadongInterference），由酉叠加驱动，调制耦合子波上的模态平方模强度，而不破坏波幅； (2) 基于精确零阶保持 (ZOH) 传播的外部连续时间积分算子 (DAWINLinear)"
     },
@@ -15979,7 +15983,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "为什么这么少的代币就足以满足按策略蒸馏？基于梯度的分析",
       "excerpt_zh": "策略蒸馏（OPD）为每个学生生成的代币提供反馈，但最近的研究表明一小部分就足够了。稀疏监管为何有效？使用不同的师生对进行数学推理、代码生成和函数调用，我们发现密集的监督产生了令人惊讶的集中学习信号。平均而言，按梯度范数计算的前 5% 的 token 占净预测的 90% 以上，该预测适用于任务和训练阶段。为了有效地识别这些令牌，我们引入了 NormProxy，这是一种不需要每个令牌反向传播的轻量级评分方法。每批仅使用 1% 的令牌，NormProxy 在所有三个任务中的最终性能可与完整 OPD 相媲美。尽管现有方法对 token 的评分不同，但有效的选择策略也倾向于支持高范数 token，并更好地保留完整的 OPD 梯度方向，这表明存在共享的底层机制。为了了解驱动这些增益的因素，我们将每种方法的 AdamW 更新分解为与完整 OPD 更新并行和正交的组件。通过六项选择规则和三项任务，培训"
     },
@@ -16008,7 +16012,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "超越满秩：高斯化 JEPA 中的雅可比体积反演",
       "excerpt_zh": "LeJEPA 等联合嵌入模型训练编码器将数据映射到标准高斯，同时为增强视图提供相同的嵌入。如果可逆编码器完全满足高斯目标，则其雅可比行列式测量的体积变化将跟踪数据密度。 JEPA-SCORE 利用此链接，使用雅可比对数体积作为零样本密度得分，例如用于分布外 (OOD) 检测。我们证明，即使嵌入看起来很健康，分数也可以对输入进行向后排序。在 FashionMNIST 和 CIFAR-10 上，高斯化 32 维头部使用了超过 98% 的排名，具有较低的协方差误差（最多 0.31），并支持精确的线性探针（头部为 74.5-86.1%，骨干为 80.0-89.3%），但 OOD AUROC 相对于机会 0.5 下降至 0.02。预训练的 LeJEPA、I-JEPA、DINO 和 DINOv2 Vision Transformers 同样对补丁洗牌和语义上接近的 OOD 图像进行评分，高于分布图像，尽管大多数图像仍然正确地对不相关的纹理和物种进行排序。我们追踪反转以查看不变性：匹配高斯拉伸数据密集的区域，而不变性则使这些相同区域变平。在一个维度上我们证明"
     },
@@ -16037,7 +16041,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "学习平衡状态中的几何记忆阈值和隐藏偏差",
       "excerpt_zh": "自回归神经采样器通过将空间相互作用映射到条件概率序列来学习平衡状态。当每个条件仅依赖于最近生成的 $r$ 自旋时，生成顺序决定是否可以进行精确表示。我们证明，对于能量有限的有限状态系统，当且仅当 $r\\ge R(\\pi)$ 存在精确的reach-$r$表示，其中$R(\\pi)$是生成顺序$\\pi$中最长的键跨度，并直接扩展到多体相互作用。对于固定交互图，该几何记忆阈值在每个有限正温度下都是相同的，与相关长度无关。在它之下，每个长于 $r$ 的键都会失去其在学习的哈密顿量中的直接耦合，而经过训练的自旋模型会开发多体项并补偿在高温下分析预测的对相互作用。这些补偿项可以维持缺失债券之间的相关性。即使有效样本量很大并且标准观测值得到准确再现，结构误差也可能持续存在。没有参考样品，本地测试基础"
     },
@@ -16066,7 +16070,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "消费者 Mac 上的本地大型语言模型接近云准确性，但在长上下文上存在滞后",
       "excerpt_zh": "云法学硕士将每个提示发送给第三方并按令牌收费，这对于敏感文档来说是不可接受的，并且对于大批量作业来说成本高昂。量化、内存管理和边缘推理方面的工作使本地模型变得可行，但这项工作通常是使用不同的硬件和测试集单独完成的，因此在同一组请求下，无法对本地系统与托管模型进行真正的比较。本文旨在缩小标准消费硬件上的这一差距。我们在具有 48 GB 统一内存的 Apple M4 Pro 上部署了一个与 OpenAI 兼容的私有 MLX 服务器，使用密集模型和混合专家 (MoE) 模型进行了试点研究，然后继续针对相同的 57 项任务（涵盖数学、知识、指令遵循、代码、工具调用、拒绝和从最多 32k 个令牌的上下文中检索）评估三个本地配置和七个托管配置。在相同精度下，MoE 模型比密集模型快 6 倍。最佳本地配置正确完成了 55/56 的评分任务（最佳托管模型获得了 56/56），并在 0.19-0.35 秒内返回了第一个令牌（所有托管模式）"
     },
@@ -16095,7 +16099,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "超越共识：在代码执行中锚定自我进化推理",
       "excerpt_zh": "具有可验证奖励的强化学习推动了数学推理的强劲进步，但产生自身问题的自我进化方法缺乏参考答案。现有框架依赖于求解器对伪标签的多数投票；该信号经常在硬边界问题上失败，并在共享错误上训练模型。为了应对这一挑战，我们提出了锚定协同进化（ACE），这是一种将自我进化建立在确定性代码执行而不是模型共识基础上的框架。在 ACE 中，冻结的编码器为每个生成的问题编写一个程序，该框架以三种实用方式使用这个单一工件，无需额外的查询成本：（1）通过执行共识建立经过验证的真实标签，（2）通过特权步骤重新加权指导中间推理步骤，以及（3）使用代码嵌入促进课程多样性。在四个主干网络中，ACE 在七个数学基准和三个一般推理基准上实现了最高的平均准确度，并且具有稳定的多轮改进并且没有训练崩溃。"
     },
@@ -16124,7 +16128,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "探测、预测、计划：个人设备上的硬件感知测试时间缩放",
       "excerpt_zh": "当推理模型在推理上花费更多计算时，它们的回答会更好：更大的模型、更长的思维链或通过投票组合的多个样本。有关如何拆分此计算的建议来自为大批量服务构建的成本模型，其中模型权重的读取在许多请求之间共享。动力学是最近出现的此类缩放定律，它指出其结论可能不适用于本地使用，因为重量读数可能占主导地位。我们在 Apple Silicon 笔记本电脑上对此进行了测试。在针对数学难题的 Qwen3 和 DeepSeek-R1-Distill（0.6B-14B 参数）的 11 种配置中，8 个并行样本的成本是一个样本的 2.7-6.1 倍，而不是 8 倍。然而对于 Qwen3 来说，多数投票仍然是最弱的时间利用：在完整的 MATH-500 和 GPQA-Diamond 上，在相同的挂钟时间上，更大的模型或更长的推理可以回答更多问题。为了规划特定的机器，我们拟合了一个三项每步骤成本模型，并使用两分钟的硬件探测来传输它。根据数据收集之前确定的规则，探测器预测三台看不见的 Mac 上的解码速度，平均误差为 7.5-18.8%，比带宽屋顶线好两到四倍。在预登记中"
     },
@@ -16153,7 +16157,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "DualGate：通过选择性 KV 缓存探测提前停止推理语言模型",
       "excerpt_zh": "推理语言模型通常会在答案稳定后继续思考，但收敛并不能保证正确性，并且生成试验答案来检查是否停止会增加解码开销并使混合循环架构中的状态恢复变得复杂。我们提出了 \\textbf{DualGate}，一种自适应提前停止框架，通过选择性键值（KV）缓存探测将冗余检测与正确性预测分开。第一个门监控表示漂移、相对 KV 范数和页级缓存相似性，以发现持续的冗余迹象；只有这样，第二个门才会激活一个学习的、只读的探针，该探针查询全注意力层的 KV 缓存，以预测停止是否会产生正确的答案。 DualGate 仅当两个门都同意时才结束推理，避免尝试解码和状态回滚。在 Qwen3.5-9B 上的离线重放中（使用按完整迹线长度二次采样的检查点），三探针集成在 GSM8K、MATH-500 和 AIME 上节省了 72.1\\%、43.1\\% 和 13.8\\% 的总标记，配对的 95\\% 准确度-增量下限在每个基准上超过 $-1$ 个百分点。"
     },
@@ -16182,7 +16186,7 @@
         }
       ],
       "first_seen_at": "2026-12-25T12:36:16.996572+00:00",
-      "discovery_score": 87.1,
+      "discovery_score": 87.0,
       "title_zh": "消失",
       "excerpt_zh": "人们广泛观察到，法学硕士生成的文本，即使在语义上与人类书写相同，也常常表现出与人类书写惊人的背离。对于不熟悉的冷读者来说，此类生成的文本可能会导致认知超载，无法破译和理解生成文本中的含义（如果有）。从业者使用术语 \\textit{\\textbf{slop}} 来粗略地描述人工智能生成散文的这种独特品质。虽然有几种商业工具声称可以检测人工智能溢出，但考虑到它们的黑盒和不可解释的性质，我们认为并证明这些工具的检测有时可能不可靠。我们认为这种检测尝试从根本上来说是有缺陷的，因为溢出不是文本的固有属性；相反，倾斜取决于段落与其预期背景的惯例之间的感知不匹配。例如。代码审查中经常使用的相同术语，如“承载”、“来源”、“门控”等，在纯数学论文中可能会显得格格不入。因此，检测和量化倾斜需要相关领域和任务的明确参考语料库作为基线。"
     },
@@ -17603,7 +17607,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "托马森猜想：平面图的实色根在[3,4]中稠密吗？",
       "excerpt_zh": "证明·图论；色多项式 · 来自 OpenAI 和 Anthropic 的 AI 模型（版本未说明） · 显着性 26/100。色多项式 P_G(x) 计算当 x 为自然数时具有 x 种颜色的图 G 的固有着色，其实零点为 G 的实色根。 Thomassen 在 1997 年证明平面图的实色根是稠密的[32/27,3]。他推测它们在[3,4]中也是稠密的。这是真的吗？"
     },
@@ -17631,7 +17635,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "德卢卡关于有限码的可交换前缀幂的猜想",
       "excerpt_zh": "反驳·可变长度代码·与 Astra；双子座霓虹灯·意义17/100。如果一个代码的单词可以与前缀代码进行双射，同时保留每个单词中每个字母的计数，则称该代码为可交换前缀。对于有限代码 X，令 X^r 为 X 的 r 个单词的串联集合。De Luca 提出了有限完整代码的两个猜想： 1. **猜想 2.** 如果 X^r 对于某个整数 r>1 是可交换前缀，则 X 是可交换前缀。 2. **猜想3.** 总有一个整数r>1，其中X^r是可交换前缀。卡皮和达利斯"
     },
@@ -17659,7 +17663,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "Vershik 猜想 1 (2013)：分配格的 AF 代数的不可分解迹是否形成闭集？",
       "excerpt_zh": "已证明 · 分级图上的中心测量 · 使用 Claude Opus 5.5、Claude Opus 5.6、ChatGPT · 显着性 20/100。采用 Bratteli 图，它是分配格的 Hasse 图，例如 d 维 Young 图。相应 AF 代数的不可分解归一化迹集是弱闭集吗？等价地，图的无限路径上的遍历中心测度是否形成弱闭集？"
     },
@@ -17688,7 +17692,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "最大权重独立矩形集是否有 PTAS？",
       "excerpt_zh": "已证明·近似算法；计算几何 · 使用 ChatGPT Astra 6.3； GPT-6.2 Sol（形式化）·重要性 45/100。在最大权重独立矩形集问题中，我们在平面上给出 n 个具有非负权重的轴平行矩形，并且我们想要总权重最大的成对不相交矩形。该问题是 NP 困难的。 Adamaszek 和 Wiese (2013) 在拟多项式时间内给出了 (1-\\varepsilon) 近似，因此在标准假设下该问题不是 APX 困难问题。是否存在多项式时间近似方案（PTAS），即 ev 的多项式时间的 (1-\\varepsilon) 近似"
     },
@@ -17717,7 +17721,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "卡拉比关于完全最小超曲面的猜想：它们在第三维或更高维度上一定是无界的吗？",
       "excerpt_zh": "反证·微分几何；最小超曲面 · 具有连续的 OpenAI、Anthropic 和 Google 模型（未命名）； Gemini Neon 和 Claude Opus 5.5 的精益证明·重要性 48/100。卡拉比猜想 (a) 每个完整的最小超曲面 \\Sigma^n\\subset\\mathbb R^{n+1} 都是无界的，而 (b) 更强，除非它是平坦的，否则它在每个 (n-1) 维子空间上的投影都是无界的。对于n=2的表面，两者都无法浸没：Jorge和Xavier（1980）在一块\\mathbb R^3的平板中发现了一个完整的非平坦最小圆盘，而Nadirashvili（1996）在球内发现了一个。对于维度为 n\\ge3 的浸没超曲面，猜想是否成立？"
     },
@@ -17745,7 +17749,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "Brightwell-Luczak 猜想 7.7：由单一结果极值生成的阶数不变测度是否为极值？",
       "excerpt_zh": "已证明 · 随机偏序和因果集 · 使用 Claude Opus 5.5、Claude Opus 5.6、ChatGPT · 显着性 16/100。随机无限偏序集每次增长一个元素，并且没有元素放置在较早的元素之下。如果给定由前 k 个元素形成的有限偏序集，其所有线性扩展与到达阶数的可能性相同，则其定律是阶不变的。如果当 omega 的前 k 个元素通过均匀线性扩展重新排列时，所获得的定律弱收敛到 mu 作为 k\\to\\infty，则结果 omega 生成定律 \\mu。是生成的每个阶数不变的度量"
     },
@@ -17773,7 +17777,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T14:06:55.910496+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "Z^d 上的长程伊辛自旋玻璃中存在自旋玻璃相，d<α<2d",
       "excerpt_zh": "证明·旋转玻璃理论；远程型号 · 配备 GPT-6.3 Astra · 重要性 38/100。将 Ising 在 \\mathbb Z^d 上旋转 \\sigma_x=\\pm1，并让每对通过独立的高斯耦合 J_{xy} 相互作用，均值为零，方差 |x-y|^{-\\alpha}。对于 d<\\alpha<2d，模型在没有外场的正温度下是否具有自旋玻璃相？准确地说，让 Q_L 是在 L 边的盒子中具有相同耦合的两个独立样本的重叠。在所有足够低的温度下， \\liminf_{L\\to\\infty}\\mathbb E\\langle Q_L^2\\rangle>0 吗？"
     },
@@ -17801,7 +17805,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T16:07:20.728265+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "Erdős 关于稀疏随机图中最长循环的猜想",
       "excerpt_zh": "已证明·随机图；长周期和路径 · 与 ChatGPT、Codex · 重要性 27/100。设 G(n,m) 为具有 n 个顶点和 m 个边的均匀随机图，并令 L(G) 为 G 中最长循环的长度。是否存在函数 f:(1/2,\\infty)\\to(0,1)，其中 f(C)\\to1 为 C\\to\\infty，使得对于每个固定 C>1/2，随着 n\\to\\infty 趋向于 1 的概率， L\\bigl(G(n,\\lfloor Cn\\rfloor)\\bigr)=(1+o(1))\\,f(C)\\,n\\,?埃尔多斯称这是可能成立的最有力的猜想。他补充说，f(1/2)=0，并且对于 C\\ge1/2，f 可能是连续且严格递增的。"
     },
@@ -17829,7 +17833,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T16:07:20.728265+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "title_zh": "Bouchet的6流猜想",
       "excerpt_zh": "证明·图论；签名图上的无处零流 · 与 ChatGPT、Codex · 重要性 38/100。带符号图是允许存在循环和平行边的图，其边被标记为正或负。在整数流中，每条边 e 都带有一个整数 a：它在一端贡献 a，在另一端贡献 -\\sigma(e)a，其中 \\sigma(e)=\\pm1 是符号，每个顶点的贡献总和为零。无处零 k 流仅使用 1\\le|a|\\le k-1 的值。如果有符号图具有任何大小的无处零整数流，则该图是流可接受的。是否每个流允许的有符号图都无处"
     },
@@ -17857,7 +17861,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T16:07:20.728265+00:00",
-      "discovery_score": 93.7,
+      "discovery_score": 93.6,
       "excerpt_zh": "证明·代数几何； Fano 流形和有理齐次空间 · 与 ChatGPT，Codex · 重要性 45/100。复法诺流形是一种平滑射影簇，其反规范丛充足。如果向量丛回拉到平滑投影曲线的每个线丛商具有非负度，则该向量丛是 nef。每个有理齐次空间 G/P 都是具有 nef 切丛的法诺流形。 Campana 和 Peternell 在 1991 年猜想了相反的情况，作为 Mori 定理的延伸，即射影空间是唯一具有充足切丛的 n 维射影流形。是每一个复杂的范",
       "title_zh": "具有 nef 切丛的 Fano 流形上的 Campana-Peternell 猜想"
     },
@@ -20009,7 +20013,7 @@
         }
       ],
       "first_seen_at": "2026-12-23T12:06:34.377069+00:00",
-      "discovery_score": 98.2,
+      "discovery_score": 98.1,
       "title_zh": "谁让数学成为基准？",
       "excerpt_zh": "“猜想，猜想，猜想。在过去的几个月里，我们一直听到这个词——猜想。人工智能解决的每一个新的‘猜想’都会引起大肆宣传。以至于，在一个奇怪的事件转变中，人们一直在互联网上搜寻猜想，从著名论文到 MathOverflow 帖子，然后向它们扔一堆代理并进行计算，希望破解一个。[…]”"
     },
@@ -20038,7 +20042,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "Zelditch 的问题：拉普拉斯谱是否确定了通用的闭合黎曼流形？",
       "excerpt_zh": "已证明·光谱几何； GPT-6.2 的逆谱问题； GPT-6.3 阿斯特拉；克劳德作品 5.5 和 5.6（精益）· 重要性 46/100。令 X 为维度为 n\\ge2 的闭连通光滑流形。对于 X 上的一般光滑黎曼度量 g，以重数计数的 Laplace-Beltrami 算子的谱是否可以确定所有闭黎曼流形中的 (X,g) 直至等距？这是 Kac 问题“人们能听到鼓的形状吗？”的通用形式。无限制形式的答案是否定的：Milnor (1964) 发现了两个维度 16 的非等距等谱平面环面，而 Gordon, Webb 和 Wolpert (1992) f"
     },
@@ -20066,7 +20070,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "三个维度的通用刚性：是否存在确定性多项式时间测试？",
       "excerpt_zh": "已证明·组合刚性；去随机化 · 使用 ChatGPT (GPT-6 Astra) · 重要性 42/100。如果具有通用关节位置且其边缘为刚性杆的框架除了空间的刚性运动之外没有连续运动，则在 \\mathbb R^3 中图一般是刚性的。这是符号矩阵上的排序条件，因此随机多项式时间测试很容易。在平面上有基于 Pollaczek-Geiringer-Laman 定理的确定性多项式时间测试。是否存在确定性多项式时间算法来决定三个维度的通用刚性？"
     },
@@ -20094,7 +20098,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "加德纳问题7.6：中心截面的表面积是否决定了原点对称的凸体？",
       "excerpt_zh": "反证·几何断层扫描；凸几何 · 与 GPT-6.3 Astra (ChatGPT) · 重要性 24/100。令 K 和 L 为 \\mathbb{R}^n, n\\ge3 中的原点对称凸体，使得对于通过原点的每个超平面 H，截面 K\\cap H 和 L\\cap H 具有相同的表面积（当 n=3 时为周长）。必须K=L吗？对于截面的体积，而不是它们的表面积，答案是肯定的。"
     },
@@ -20122,7 +20126,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "第四维光滑哈密顿塞弗特猜想",
       "excerpt_zh": "反证·哈密顿动力学；辛几何 · 使用 GPT-6.3 Astra；克劳德寓言 5.2 · 重要性 55/100。标准 \\mathbb R^{2n} 上光滑哈密顿量的每个紧致正则能级是否都必须带有周期轨道？ Hofer-Zehnder 和 Struwe 表明，几乎每个级别都是如此。哈密​​顿塞弗特猜想询问是否可以删除“几乎”这个词。找到了 2n\\ge8 (Ginzburg; Herman, 1994) 和 2n=6 (Ginzburg, 1997) 的平滑反例。在剩余的情况 \\mathbb R^4 中，两个自由度，仅已知 C^2 反例（Ginzburg 和 Gürel，2003）。有 C^\\infty 火腿吗"
     },
@@ -20150,7 +20154,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "对于具有多个分量的软声障碍物，单一入射波的希弗问题",
       "excerpt_zh": "反驳·逆散射理论·与ChatGPT，Gemini·重要性40/100。修正 \\mathbb{R}^d 中的波数 k>0 和一个入射平面波 e^{ik\\hat d\\cdot x}，d=2,3。散射波的远场模式是否唯一确定了一个与外部相连的有界软声障碍物 D？这个问题既针对相连的障碍物，如 Colton 和 Kress (2018) 的调查，也针对具有多个组成部分的障碍物，如 Ramm (1984) 和多面体散射体的研究。此条目涉及允许多个组件的版本。"
     },
@@ -20178,7 +20182,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "Elschner 和 Hu 的问题：一个平面波是否决定了可穿透障碍物的形状？",
       "excerpt_zh": "反驳·逆散射理论·与ChatGPT，Gemini·重要性28/100。均匀可穿透障碍物 D\\subset\\mathbb{R}^d, d=2,3，具有已知的恒定折射率 q\\ne1，以固定频率散射一个入射平面波。远场方向图是否唯一决定了 D 的形状？ Elschner 和 Hu 在他们关于角、边和圆锥散射的论文的介绍中将这个问题作为问题 (ii) 提出。"
     },
@@ -20206,7 +20210,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "Verstraëte 猜想：是否每个最小次数至少为 3 的哈密顿图都具有线性多个循环长度？",
       "excerpt_zh": "证明·极值图论；哈密​​顿图中的周期长度 · 与 ChatGPT Astra 6.3、Claude Opus 5.6 · 显着性 38/100。设 G 为 n 个顶点上的哈密顿图，最小度数至少为 3，并令 \\mathcal{C}(G) 为其循环长度的集合。 |\\mathcal{C}(G)|\\ge cn 是否存在绝对常数 c>0？ Jacobson 和 Lehel 在 1999 年针对具有固定 k\\ge3 的 k-正则哈密顿图猜想了这一点。这是 Verstraëte 更广泛猜想的哈密顿情况，它要求在最小度数至少为 3 的每个图中以圆周为单位的线性多个循环长度。"
     },
@@ -20234,7 +20238,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "时间高效的 O(log d) - 近似近邻搜索一般范数",
       "excerpt_zh": "已证明·高维几何；数据结构 · 与 GPT-6.3 Astra · 重要性 25/100。在近似近邻搜索中，对 d 维标准化空间的 n 个点进行预处理，以便对于距离 r 内的数据点的查询，返回距离 cr 内的某个数据点。 Andoni、Naor、Nikolov、Razenshteyn 和 Waingarten (2018) 在几乎没有内存探测的情况下，对每个范数都达到了 c=O(\\log d)，但对计算要探测的单元或构建结构的时间没有限制。对于一般规范，是否存在一种具有近似 O(\\log d) 的时间效率的数据结构？"
     },
@@ -20262,7 +20266,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "具有五个生成元的近 Gorenstein 数值半群的类型",
       "excerpt_zh": "证明了 · 交换代数 · 与 ChatGPT、Claude、Google 反重力 · 重要性 11/100。令 S 为具有五个最小生成元的近 Gorenstein 数值半群。它的类型是否最多为 5，并且只有当 S 几乎对称时才达到相等？"
     },
@@ -20290,7 +20294,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "可以有效地计算递归博弈的近乎最优的单项式策略吗？",
       "excerpt_zh": "已证明 · 计算复杂度；随机游戏 · 使用 GPT-6.3 Astra (OpenAI Codex) · 重要性 18/100。在递归游戏中（Everett，1957），两个玩家同时选择动作，直到达到一个吸引人的位置，其中玩家 II 向玩家 I 支付固定金额。最优策略不一定存在。 Frederiksen 和 Miltersen (2013) 表明，所有小 \\varepsilon 的近乎最优策略可以同时用一个有限对象（单项式族）来描述，其中每个位置上除了一个概率之外的所有概率都具有 c\\,\\varepsilon^k 的形式。他们在有限随机博弈中证明了这一点"
     },
@@ -20318,7 +20322,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "负能量是否会迫使聚焦质量临界 NLS 发生有限时间爆炸，而没有有限方差或对称性？",
       "excerpt_zh": "已证明·色散偏微分方程；非线性薛定谔方程；爆炸 · 与 ChatGPT · 重要性 48/100。考虑 \\mathbb{R}^d 上的聚焦质量临界非线性薛定谔方程 iu_t+\\Delta u+|u|^{4/d}u=0 ，初始数据 u_0\\in H^1(\\mathbb{R}^d) 和能量 E(u)=\\frac12\\|\\nabla u\\|_2^2-\\frac{d}{2(d+2)}\\|u\\|_{2+4/d}^{2+4/d}。 Glassey 在 1977 年证明，当 |x|u_0\\in L^2 时，E(u_0)<0 会在有限时间内强制爆炸。在没有有限方差或径向对称性假设的情况下，E(u_0)<0 的每个解是否都会在有限时间内爆炸？"
     },
@@ -20346,7 +20350,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "Knuth 对 MOD 3 确切电路大小的猜想",
       "excerpt_zh": "已证明 · 布尔电路复杂性 · 与 ChatGPT、Codex、Claude Opus、Claude Sonnet · 重要性 24/100。对于 r\\in\\{0,1,2\\}，设 \\mathrm{MOD}^{3}_{n,r}(x_1,\\dots,x_n) 为当 x_1+\\cdots+x_n\\equiv r\\pmod 时恰好等于 1 的布尔函数。 设 \\mathrm{size}(f) 为 f 电路中门的最少数量，其中每个门计算 2 的任意布尔函数输入和输出可以自由地重复使用。 Knuth 推测对于所有 n\\ge3 和所有 r，\\mathrm{size}\\left(\\mathrm{MOD}^{3}_{n,r}\\right)=3n-5-[\\,n+r\\equiv0\\pmod 3\\,]，其中如果同余成立则括号为 1，其余为 0"
     },
@@ -20374,7 +20378,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T00:36:52.636710+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "强利特伍德猜想：算术级数是否能最小化指数和的 L^1 范数？",
       "excerpt_zh": "已证明 · 谐波分析；加法组合学 · 与 GPT-6.2 Astra、GPT-6.3 Astra · 显着性 45/100。对于有限集 A\\subset\\mathbb Z 且 |A|=N，则为 \\int_0^1\\Big|\\sum_{a\\in A}e^{2\\pi i a\\theta}\\Big|\\,d\\theta\\ \\ge\\ \\int_0^1\\Big|\\sum_{n=1}^{N}e^{2\\pi i n\\theta}\\Big|\\,d\\theta\\,？换句话说，长度为 N 的算术级数在所有 N 个整数集合中是否具有最小的 L^1 范数？稍弱的形式，即左侧至少为 (4/\\pi^2-o(1))\\log N，具有相同的名称。"
     },
@@ -20402,7 +20406,7 @@
         }
       ],
       "first_seen_at": "2026-12-28T14:06:55.910496+00:00",
-      "discovery_score": 93.2,
+      "discovery_score": 93.1,
       "title_zh": "KPZ 不动点的无穷小生成器，用于平稳斜率",
       "excerpt_zh": "证明·KPZ的通用性；奇异随机偏微分方程 · 具有大型语言模型（本文中未命名） · 重要性 35/100。 KPZ 不动点是高度轮廓 h_t(x) 上的马尔可夫过程，预计是一维随机增长的通用缩放极限。 Matetski、Quastel 和 Remenik 通过明确的转移概率公式构建了它，并且它还具有变分描述。它满足自己的随机方程吗？形式上它的斜率 u=\\partial_x h 应该求解无粘伯格斯方程 \\partial_t u=\\partial_x(u^2)，但它不是熵解，因为空间"
     },
@@ -23978,7 +23982,7 @@
         }
       ],
       "first_seen_at": "2026-12-22T15:09:55.507538+00:00",
-      "discovery_score": 97.8,
+      "discovery_score": 97.7,
       "title_zh": "一千小时",
       "excerpt_zh": "“在人工智能时代，哪些纯数学论文值得发表？去年我会引以为豪的结果现在可以在几个小时内生成。我如何确保我的研究有意义，而不只是将期刊用作虚荣的出版社？[...]”"
     },
@@ -27656,7 +27660,7 @@
         }
       ],
       "first_seen_at": "2026-12-22T03:38:59.003892+00:00",
-      "discovery_score": 97.5,
+      "discovery_score": 97.4,
       "title_zh": "弗兰肯斯坦；或者，创造新神的时候不应该做什么",
       "excerpt_zh": "[这是 Tanya Klowden 的客座帖子，为她的来自 Cyber​​bia 的 Substack 场景揭幕，本文是交叉发布的。它与数学不直接相关，但本博客的一些读者可能仍然感兴趣。这篇博文最初是用不同的文件格式编写的，并使用 AI 进行了转换。 - T.]“一个[...]"
     },
@@ -27712,7 +27716,7 @@
         }
       ],
       "first_seen_at": "2026-12-21T15:06:40.351417+00:00",
-      "discovery_score": 97.4,
+      "discovery_score": 97.3,
       "title_zh": "数学的三个未来",
       "excerpt_zh": "人工智能将影响每一位数学家，但影响方式不同。经过二十年的几何拓扑研究和转向机器学习，我看到了三个未来：应用数学获得强大的工具，人工智能本身成为数学的新前沿，纯数学必须重新关注瑟斯顿所说的其真正的产品：理解。"
     },
@@ -31170,7 +31174,7 @@
         }
       ],
       "first_seen_at": "2026-12-19T15:06:15.625693+00:00",
-      "discovery_score": 96.7,
+      "discovery_score": 96.6,
       "title_zh": "上车或下车",
       "excerpt_zh": "对于那些将自我价值感投入到证明事物或解决指定问题的人来说：一切都结束了。船要出发了。加入进来——努力了解人工智能产生什么，并使用人工智能来帮助证明——否则就退出。"
     },
@@ -31479,7 +31483,7 @@
         }
       ],
       "first_seen_at": "2026-12-18T15:06:19.225180+00:00",
-      "discovery_score": 96.4,
+      "discovery_score": 96.3,
       "title_zh": "在数学系组织人工智能研讨会",
       "excerpt_zh": "“在过去的两个月里，杰克·索恩和我一直在剑桥数学系组织一场关于人工智能及其对我们职业的实际影响的研讨会。在这篇文章中，我将反思那次经历，并试图说服你在你的系里也做同样的事情。” […]"
     },
@@ -44544,7 +44548,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T09:36:21.927573+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "一个不消除超想象的简单理论",
       "excerpt_zh": "存在一个简单的基于 $1$ 的一阶理论，在其本排序上具有有界 $\\varnothing$ 类型可定义的等价关系，使得没有等价类可以与普通虚数序列相互定义。"
     },
@@ -44573,7 +44577,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T09:36:21.927573+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "自由阿贝尔群和选择公理",
       "excerpt_zh": "尼尔森-施赖尔定理，即自由群的每个子群都是自由的，是组合群论的一个关键的早期结果。我们在选择公理的背景下研究阿贝尔类比——自由阿贝尔群的每个子群都是自由阿贝尔群。改进 Philipp Kleppmann 的早期工作，我们证明，对于每个无限基数 $\\kappa$，这个原理不能从长度为 $\\kappa$ 的序列的相关选择中证明，并且它暗示了非空有限集族的选择公理。我们进一步证明阿贝尔尼尔森-施赖尔定理的推广，即 PID 上的自由模块的子模块是自由的定理，相当于选择公理。"
     },
@@ -44602,7 +44606,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "弱 lim Cohen-Macaulay 序列不存在",
       "excerpt_zh": "作者：克里斯蒂安·安赫尔 (Cristian Anghel)、菲利普·钦迪亚 (Filip Chindea)；科目：代数几何（math.AG）；交换代数（math.AC）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44632,7 +44636,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "AI 生成的 Gromov-Witten 不变量 Virasoro 猜想的证明",
       "excerpt_zh": "作者：刘晓波，王崇宇；科目：代数几何（math.AG）；数学物理（数学-ph）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44661,7 +44665,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "等变模型下进化的系统发育网络",
       "excerpt_zh": "作者：玛塔·卡萨内拉斯、赫苏斯·费尔南德斯-桑切斯、伊丽莎白·格罗斯、本杰明·霍勒林、塞斯·沙利文特；科目：代数几何（math.AG）；交换代数（math.AC）；组合数学（math.CO）；种群与进化（q-bio.PE）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44690,7 +44694,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "热带计数具有固定骨架的平面椭圆曲线",
       "excerpt_zh": "作者：阿莱西奥·塞拉、艾琳·道森、汉娜·马克维格；科目：代数几何（math.AG）；组合数学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44719,7 +44723,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "$\\mathscr{A}$-等价下单项式映射的表征",
       "excerpt_zh": "作者：R. Giménez Conejero、D. Gonzalez-Sanchez；科目：代数几何（math.AG）；复变量（math.CV）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44748,7 +44752,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "混合 Hodge 模块的 Hirzebruch 类和 $L$ 类",
       "excerpt_zh": "作者：谭胜；科目：代数几何（math.AG）；代数拓扑（math.AT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44777,7 +44781,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "属一曲线上的固定行列式报价方案",
       "excerpt_zh": "作者： 彭军；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44806,7 +44810,7 @@
         }
       ],
       "first_seen_at": "2026-12-15T14:41:19.421434+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "关于光滑四次曲面上正则线图的注记",
       "excerpt_zh": "作者：伊戈尔·V·多尔加乔夫 (Igor V. Dolgachev)、彼得·波科拉 (Piotr Pokora)；科目：代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44835,7 +44839,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "大亏格和 Hermitian 商的最大曲线",
       "excerpt_zh": "作者：马黎明、王一鹏；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44864,7 +44868,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "复函数域的无分支阿贝尔扩张的 Mordell-Weil 群",
       "excerpt_zh": "作者：保罗·多尔切 (Paolo Dolce)、弗朗西斯科·特罗皮亚诺 (Francesco Tropeano)；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44893,7 +44897,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "马勒测度 $1+x_1+x_2+x_3+x_4+x_5$",
       "excerpt_zh": "作者：弗朗索瓦·布鲁诺、王维佳；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44922,7 +44926,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "Apéry-Beukers 非理性证明、模形式和 Conway-Norton 月光群",
       "excerpt_zh": "作者：丹·罗米克；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44951,7 +44955,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "志村品种通用紫红色",
       "excerpt_zh": "作者：Vahagn Aslanyan、Gabriel Andreas Dill、Sebastian Eterović、Guy Fowler；科目：数论（数学.NT）；代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -44980,7 +44984,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "一级 del Pezzo 曲面上的有界高度有理点",
       "excerpt_zh": "作者：Davide Colpo、Ulrich Derenthal、DongSeon Hwang；科目：数论（数学.NT）；代数几何（math.AG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45009,7 +45013,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "关于平方和素数平方的稠密子集之和",
       "excerpt_zh": "作者：赵根恒；科目：数论（math.NT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45038,7 +45042,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "极值模格的基本阻碍",
       "excerpt_zh": "作者：埃里克·库比施塔 (Eric Kubischta)、伊恩·特谢拉 (Ian Teixeira)；科目：数论（数学.NT）；公制几何（math.MG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45067,7 +45071,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "典型$\\ell_p$范数中的单位距离问题",
       "excerpt_zh": "作者：Karim Adiprasito、Matija Bucić；科目：组合学（math.CO）；代数几何（math.AG）；公制几何（math.MG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45096,7 +45100,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "汉密尔顿在艰难的 $(P_1 \\cup P_2 \\cup P_3)$-free 图中循环",
       "excerpt_zh": "作者：单松岭，扎卡里·沃伦；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45125,7 +45129,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "超立方体中蛇和线圈的恒定密度间隙",
       "excerpt_zh": "作者：Kevin M. Byrnes、Eric Harley、Florin Spinu；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45154,7 +45158,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "没有 $k$ 块​​的图的锐边边界",
       "excerpt_zh": "作者：约瑟夫·迪瓦恩；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45183,7 +45187,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "三端幂律网络的精确不可压缩性和近似下界",
       "excerpt_zh": "作者：陈逸轩；科目：组合学（math.CO）；优化与控制（math.OC）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45212,7 +45216,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "通过简并性得出 DP 颜色函数的下界",
       "excerpt_zh": "作者：Elvin Lin、Jeffrey A. Mudrock；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45241,7 +45245,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "没有 \\texorpdfstring{$K_4$}{K4} 诱导细分的图是 4 色的",
       "excerpt_zh": "作者：王红阳；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45270,7 +45274,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "双线性形式的距离正则图的具有大乘积的交叉 $t$ 族",
       "excerpt_zh": "作者：朱宇、吕本建、王凯顺；科目：组合学（math.CO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45299,7 +45303,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "整体半空间 KPZ 方程",
       "excerpt_zh": "作者：Sayan Das、Jimmy He、冉涛；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45328,7 +45332,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "随机热方程唯一性的约简原理",
       "excerpt_zh": "作者：徐伟，张文静；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45357,7 +45361,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "开式KPZ方程与JT引力的对应关系",
       "excerpt_zh": "作者：Promit Ghosal、松井千寻、渡边正孝、杨宗瑞、周正业；科目：概率（数学.PR）；数学物理（数学-ph）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45386,7 +45390,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "带随机图谱上边缘处的 $n^{3/5}$ 定位-离域转变",
       "excerpt_zh": "作者： Shantanav Chakraborty、Kyle Luh；科目：概率（数学.PR）；数学物理（数学-ph）；谱论（数学.SP）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45415,7 +45419,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "半线上分支率增加的分支布朗运动",
       "excerpt_zh": "作者：帕斯卡·哈尼克、丽莎·哈同；科目：概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45444,7 +45448,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "球形随机圆盘多边形的零单元极限和临界转变",
       "excerpt_zh": "作者：Kinga Nagy、Christoph Thäle；科目：概率（数学.PR）；公制几何（math.MG）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45473,7 +45477,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "复杂温度下的球形谢林顿-柯克帕特里克模型：相图和零密度",
       "excerpt_zh": "作者：Anton Klimovsky、Thu Hien Nguyen；科目：概率（数学.PR）；复变量（math.CV）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45502,7 +45506,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "关于随机变化信道下调度的稳定性：来自广义网络流和造父体的见解",
       "excerpt_zh": "作者：N. Soprano-Loto、U. Ayesta、I.M. Verloop；科目：概率（数学.PR）；优化与控制（math.OC）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45531,7 +45535,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "具有超线性通量和线性增长乘性噪声的随机标量守恒定律的显式有限体积格式的收敛性",
       "excerpt_zh": "作者：西尔万·多蒂；科目：数值分析（math.NA）；偏微分方程分析（math.AP）；概率（数学.PR）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45560,7 +45564,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "泊松方程的聚合网格有限元法",
       "excerpt_zh": "作者：冷伟；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45589,7 +45593,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "多边形网格上旋转浅水方程的多面不连续伽辽金法",
       "excerpt_zh": "作者：Pedro S. Peixoto、Felipe A. V. B. Alves、Ivan Fumagalli、Paola F. Antonietti；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45618,7 +45622,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "非结构化网格上的高阶多点显式CWENO有限体积Godunov型格式",
       "excerpt_zh": "作者：Silvia Preda、Vincent Delmas、Raphaël Loubère、Pierre-Henri Maire、Matteo Semplice；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45647,7 +45651,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "可压缩欧拉流的连续有限元：高阶色散控制和增强的亚网格粘度",
       "excerpt_zh": "作者：埃里克·伯曼；科目：数值分析（math.NA）；流体动力学（physical.flu-dyn）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45676,7 +45680,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "哈密​​顿格上辛流图学习的加权分片方法",
       "excerpt_zh": "作者：陈永生、郭伟、钟兴辉；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45705,7 +45709,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "一类与普拉巴卡积分有关的分数正交拟多项式",
       "excerpt_zh": "作者：Rabab Beirkdar、A. Swaminathan；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45734,7 +45738,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "高不连续系数椭圆问题有限元离散的狄利克雷-诺伊曼预条件子",
       "excerpt_zh": "作者：梁启刚、马楚鹏、吴志文、徐学军；科目：数值分析（math.NA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45763,7 +45767,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "无原子中野晶格中的独立性和规范基",
       "excerpt_zh": "作者：佩德罗·普瓦特文；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45792,7 +45796,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "具有 Slaman-Wehner 谱的散射线性阶",
       "excerpt_zh": "作者：吴景明；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45821,7 +45825,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "可数下菲玛和停止问题",
       "excerpt_zh": "作者：Zoltan A. Kocsis；科目：逻辑（数学.LO）；计算机科学中的逻辑（cs.LO）；范畴论（数学.CT）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45850,7 +45854,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "Brendle 模型中的紧凑分离间隙",
       "excerpt_zh": "作者：利亚·约菲；科目：逻辑（数学.LO）；一般拓扑（math.GN）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45879,7 +45883,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "III$_1$因素的理论",
       "excerpt_zh": "作者：Jananan Arulseelan；科目：逻辑（数学.LO）；算子代数（math.OA）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -45908,7 +45912,7 @@
         }
       ],
       "first_seen_at": "2026-12-16T05:06:30.787795+00:00",
-      "discovery_score": 77.5,
+      "discovery_score": 77.4,
       "title_zh": "皮亚诺算术不可数模型的阶类型",
       "excerpt_zh": "作者：赵宣衡；科目：逻辑（数学.LO）；此列表提供纸张元数据；打开原文查看摘要。"
     },
@@ -49313,7 +49317,7 @@
         }
       ],
       "first_seen_at": "2026-12-13T12:06:36.294196+00:00",
-      "discovery_score": 95.2,
+      "discovery_score": 95.1,
       "title_zh": "我们可以从长篇人工智能证明中得到什么？",
       "excerpt_zh": "“尝试缩短人工智能产生的长证明让我找到了可以再次使用的数学工具。有时我可以直接使用一个工具解决另一个问题。有时我必须进一步发展这个想法，然后它才能回答原始工具无法解决的问题。[...]”"
     },
@@ -49341,7 +49345,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "托夫利-马戈卢斯猜想：每个可逆元胞自动机在第三维上都是局部可逆的吗？",
       "excerpt_zh": "已被证伪·元胞自动机；符号动态 · 使用 GPT-6.3 Astra；克劳德作品 5.5 · 意义 28/100。 Toffoli 和 Margolus (1990) 推测每个可逆元胞自动机在结构上都是可逆的：将细胞分组为块后，自动机的一个步骤是块排列和部分移位的有限组合。 Kari 在一维和二维中证明了这一点，并询问它在三维或更高维中是否成立（Kari 1996，猜想 5.3；Kari 2018，问题 3）。"
     },
@@ -49369,7 +49373,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "Kulhandjian 和 Hanzo 的 Qudit 代码 Q(p,2)：他们的猜想 25 的上限 d_min ≤ p+1",
       "excerpt_zh": "已验证·Qudit 稳定器代码；有限几何代码 · 与 Claude Opus 5.5 和 Claude Fable 5.2（克劳德代码） · 重要性 3/100。 Kulhandjian 和 Hanzo（arXiv:2610.02392，版本 1，2026 年 10 月）从 \\mathbb{F}_p 上的投影平面的一条线和一个圆锥曲线在 \\mathbb{F}_p 上的 p^2+p+1 个 qudits 上构造了 qudit 稳定器代码 Q(p,2)。他们指出：“猜想 25（旗舰距离，原始）。对于素数 p 奇数，d_{\\min}(Q(p,2)) \\le p+1。”在此之前，他们指出 p = 5 的权重 6 运算符使线指标的经典界限饱和。他们的猜想 27 是匹配的下界，以及他们的未决问题列表"
     },
@@ -49398,7 +49402,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "关于加法链的 Scholz 猜想：对于每个 n，是 (2^n-1)≤ n-1+(n) 吗？",
       "excerpt_zh": "已被证明 · 加法链 · 使用 GPT-6.3 Astra；克劳德寓言 5.2·重要性 32/100。正整数 n 的加法链是一个序列 1=a_0<\\dots<a_r=n，其中第一项之后的每一项都是前面两项（不一定不同）的和，并且 \\ell(n) 是最小可能长度 r。 Scholz (1937) 猜想对于每个正整数 n 都有 \\ell(2^n-1)\\le n-1+\\ell(n) （Scholz-Brauer 猜想）。该问题在 Google DeepMind 的形式猜想 (FormalConjectures/Wikipedia/ScholzConjecture.lean) 中被列为开放问题。"
     },
@@ -49426,7 +49430,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "Grünbaum-Nash-Williams 猜想：每个 4 连通环形图都是哈密顿量",
       "excerpt_zh": "证明·拓扑图论；哈密​​顿循环 · 使用 GPT-6.3 Astra；克劳德作品 5.5；克劳德寓言 5.2 · 重要性 40/100。每个 4 连通图都嵌入到环面哈密顿量中吗？ Tutte (1956) 证明了每个 4 连通平面图都有一个哈密尔顿循环。 Grünbaum (1970) 和 Nash-Williams (1973) 独立推测，对于嵌入环面中的每个 4 连通图，同样成立。"
     },
@@ -49454,7 +49458,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "任意阶整数线性递推的 Skolem 问题",
       "excerpt_zh": "已证明 · 线性递归序列 · 使用 GPT-6.3 Astra · 显着性 58/100。给定任意有限阶 N 的整数线性递推，由其系数 c_0,\\ldots,c_{N-1} 和初始值 u_0,\\ldots,u_{N-1} 指定，是否有一种算法可以确定对于某些 n\\geq 0 是否 u_n=0？该序列由 u_{n+N}=\\sum_{i=0}^{N-1}c_i u_{n+i}\\qquad(n\\geq 0) 定义。该算法是否还可以将整个零集计算为异常索引的有限集合以及有限多个算术级数？"
     },
@@ -49482,7 +49486,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 90.2,
+      "discovery_score": 90.1,
       "title_zh": "格雷厄姆的卵石猜想：对于所有连通图，π(G H)≤π(G)π(H) 是吗？",
       "excerpt_zh": "已被证明 · 图形鹅卵石 · 使用 GPT-6.3 Astra；克劳德寓言 5.2 · 重要性 30/100。图上的卵石移动会从顶点移除两个卵石，并将一颗卵石放置在相邻顶点上。连通图 G 的卵石数 \\pi(G) 是最小的 k，使得从 k 个卵石的每个分布中，某些移动序列将卵石放在任何指定的目标顶点上。格雷厄姆的猜想，由 Chung (1989) 记录，断言 \\pi(G\\,\\square\\,H)\\le\\pi(G)\\pi(H) 为任意两个连通图 G 和 H 的笛卡尔积。该问题在 Google DeepMind 中被列为开放问题"
     },
@@ -50109,7 +50113,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "$\\Gamma_1(t^r)$ 级德林菲尔德尖端形状的斜率周期性",
       "excerpt_zh": "设$p$为有理素数，设$q>1$为$p$的幂，设$\\mathbb{F}_q$为$q$元素的域。令 $k\\geq 2$ 和 $r\\geq 1$ 为整数。令 $S_k(\\Gamma_1(t^r))$ 为二阶 Drinfeld 尖峰的 $\\mathbb{C}_\\infty$ 向量空间，级别 $\\Gamma_1(t^r)$ 和 $\\mathbb{F}_q(t)$ 上的权重 $k$。在本文中，我们证明对于任何整数 $s\\geq 1$，$S_k(\\Gamma_1(t^r))$ 上 Hecke 算子 $U_t$ 的第 $s$ 个最小的不同有限 $t$-adic 斜率及其重数最终在权重 $k$ 中是周期性的，周期为 $p$ 的幂。"
     },
@@ -50138,7 +50142,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "对于每个质数 $\\ell\\geq 5$ 和 $\\mathbb{Q}$ 上的每个平滑曲线，我们构造其函数域的绝对伽罗瓦群的 $\\mathrm{GL}_2(\\mathbb{Q}_\\ell)$ 值表示，使得双有理部分 $s$ 是几何的当且仅当沿着 $s$ 的回拉是剩余可约或有限导体不可约。这是从 $\\mathbb{P}^1\\setminus\\{0,1,\\infty\\}$ 在 $\\mathbb{Q}$ 上的双有理提升部分中的几何部分的类似特征推导出来的，根据来自勒让德椭圆曲线族的 $\\ell$-adic 表示。",
       "title_zh": "$\\mathrm{GL}_2$-$\\mathbb{Q}$ 上双有理部分猜想的表征"
     },
@@ -50167,7 +50171,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们将局部密度多项式的经典函数方程从正交和酉情况下的自对偶格扩展到顶点格。在此过程中，我们建立了作用于相应的 Siegel-Weil 截面（包括非球面截面）、Whittaker 函数函数方程中局部 $\\gamma$ 因子的交织算子的显式公式，并获得了相关 Eisenstein 级数的显式函数方程。与之前的方法相比，所有的计算仅使用局部二次/厄米形式的理论，因此回答了Kitaoka的问题。特别是，我们完全避免了 Gindikin--Karpelevich 方法和附加到预齐次空间的 zeta 积分函数方程。",
       "title_zh": "局部密度多项式、交织算子和局部伽玛因子的函数方程"
     },
@@ -50196,7 +50200,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们使用算子代数 $K$ 理论的思想来研究类数的分布。即证明了实二次数域满足Cohen-Lenstra启发式。特别地，类号$1$的此类字段的份额等于$3/4$。我们的证明基于类数 zeta 函数无穷大处的局部因子的计算。",
       "title_zh": "Cohen-Lenstra 启发式和类数 zeta 函数"
     },
@@ -50225,7 +50229,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "令$L=\\log x$，并令$a_1n+b_1$ 和$a_2n+b_2$ 为前导系数为正的固定整数仿射形式，且$a_1b_2\\ne a_2b_1$。对于每个固定的$0<\\eta<1/2$，我们证明$\\sum_{n\\le x}\\mu(a_1n+b_1)f(a_2n+b_2)=O(xL^{-1/2+\\eta})$在乘法函数$f$和$|f|\\le1$上一致。当两个因子都是 M\\\"obius 函数，或者都是 Liouville 函数时，界限提高到 $O(xL^{-1+\\eta})$。对于每个固定非零整数 $\\nu$，我们将对数加权素数和 $\\sum_{p\\le x}(\\log p)f(p+\\nu)$ 与 $\\sum_{n\\le x}\\Lambda_w(n)f(n+\\nu)$ 进行比较，其中$\\Lambda_w$ 是针对绝对 $B_0$ 筛选到 $w=L^{B_0}$ 的 Cram\\'er 模型，在 $f$ 中统一误差为 $O(xL^{-1/2+\\eta})$，并且其在 $f$ 上的上限值至少为 $x(\\log L)/L$ 阶。对于以除数函数 $d_C$ 为界的乘法 $f$，比较给出的误差为$O(xL^{C/2-1+\\eta})$，根据固定正整数$C$选择筛选指数。特别地，对于每个固定整数$k\\ge1$和固定非零整数$h$，我们得到$\\sum_{p\\le x}(\\log p)d_k(p+h)=xQ_{k,h}(L)+O(xL^{k/2-1+\\eta})$，确定顶部 $\\lceil k/2\\rcei",
       "title_zh": "两点 Chowla 和移位素数处的乘法函数"
     },
@@ -50254,7 +50258,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "反驳利特尔伍德猜想的非齐次版本",
       "excerpt_zh": "我们构造显式实数$\\alpha_1,\\alpha_2$，其中$1,\\alpha_1,\\alpha_2$与$\\mathbb{Q}$和$\\eta_1,\\eta_2$线性无关，使得$\\inf_{q\\in\\mathbb{Z}\\setminus\\{0\\}} |q|\\cdot\\|\\alpha_1q-\\eta_1\\|\\cdot\\|\\alpha_2q-\\eta_2\\|>0$。"
     },
@@ -50283,7 +50287,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "$\\mathbb{Q}$ 上的 \\(abc\\) 猜想以及 $\\mathbb{Q}(\\sqrt[3]{2})$ 中的顺序",
       "excerpt_zh": "受谭胜利关于变种的三重覆盖数据与满足 \\(a+b=c\\) 的线束截面互素三元组之间的对应关系的启发，我们证明 $\\mathbb{Q}$ 上的 \\(abc\\) 猜想等价于其对由 \\(x^3+y^2=z^2\\) 的原解与 \\(x\\) 偶数产生的三元组 \\((x^3,y^2,z^2)\\) 的限制。显式替换将原始三元组 \\(a+b=c\\) 转换为该族中的一个，其中包含 \\(z^2\\asymp c^{18}\\) 和 $\\operatorname{rad}(xyz) \\ll c^{17}\\operatorname{rad}(abc)$。指数 17 和 18 分别反映 Belyi 图的分支结构和度。对于受限族中的每个三元组，\\(W^3+3xW+2y\\) 的实根生成相同的字段 $K=\\mathbb{Q}(\\sqrt[3]{2})$ 并给出 $\\mathcal{O}_K$ 中索引 \\(z\\) 的顺序。因此，关联三元组的高度是相应阶的索引的平方。判别式-指数公式将场判别式的固定贡献与指数的可变贡献分开。特别是，远离 \\(2\\) 和 \\(3\\)，阶判别式的素因数正是那些除法"
     },
@@ -50312,7 +50316,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "关于$\\check{G}$-晶体表示的布勒伊--M\\'ezard猜想的一些新情况",
       "excerpt_zh": "令 $K/\\mathbf{Q}_p$ 为分支度 $e$ 的有限扩展，并令 $G$ 为 $\\mathcal{O}_K$ 上的分裂连通约简群。我们建立了一个局部模型图，将 $\\check{G}$ 值的重量晶体表示（大致） $\\leq (p+e-1)/e$ 空间（的特殊纤维）与仿射格拉斯曼函数内标志品种的产品的某些退化相关联。通过结合等变局域化，我们证明了Breuil--M'ezard猜想的新情况。这改进了 Bartlett 最近的一项工作，其中作者证明了在有界 $\\leq p/e$ 下猜想的一个方向。在此过程中，我们证明了 $p$-adic Hodge 理论的结果，包括 $\\check{G}$ 权重 $\\leq p$ 的结晶伽罗瓦表示中的新的线性代数晶格分类（对分枝度 $e$ 没有任何限制），这可能是独立的兴趣。"
     },
@@ -50341,7 +50345,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "线性变换上对数凸性的保留",
       "excerpt_zh": "组合枚举中出现的许多序列都是对数凸的，并且许多经典的组合三角形具有对数凸性质的双重保留。在本文中，我们提出了三角数组对数凸性的双重保留的充分标准。作为应用，我们证明了每个 d-Hoggatt 三角形的对数凸性的双重守恒性，并给出了刘和王对欧拉三角形的猜想以及林和曾对这两类雅可比-斯特林三角形的猜想的更强形式的统一证明。我们还建立了 Stirling-Whitney-Riordan 三角形及其特化的对数凸性的双重保持性。"
     },
@@ -50370,7 +50374,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "一组最多$22$的戈登游戏：完整的表格，两次更正，以及延长器的奇偶性",
       "excerpt_zh": "Isbell 提出的有限群 $G$ 的戈登博弈 $\\Gam(G)$ 是一种公平博弈，其中玩家交替延伸部分有向露台，无法移动的玩家失败。其获胜者仅因 Isbell (1992) 和 Frenk (2013) 的 32 美元组而闻名，订单均未超过 20 美元。中心开放问题是伊斯贝尔的戈登博弈猜想，即对于每个素数 $p>5$，黑方都会赢得 $\\Gam(\\Z_p)$。我们用 $2\\le|G|\\le 22$ 确定每个 $G$ 组的获胜者 --- 总共 $57$。每项判决均由明确的获胜策略证人证明，并由仅了解规则的独立验证者重新检查。修正了两个公布的值：我们证明 $\\Gam(\\Z_2\\times\\Z_3\\times\\Z_3)=W$ (White)，与 Frenk 和动态调查 DS10 记录的值 $B$ 相矛盾；我们反驳了 DS10 中记录的观察结果，即对合是白方在 $\\Gam(\\Z_{2m})$ 中唯一获胜的第一步 --- 白方以 3 个开局赢得 $\\Gam(\\Z_{18})$，以 11 个开局赢得 $\\Gam(\\Z_{20})$。该表的基础是一个基本的延长平价原则：赢得每个最大长度比赛的玩家是白方当且仅当"
     },
@@ -50399,7 +50403,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "六维格子准正交基的锐界",
       "excerpt_zh": "我们研究通用准正交常数 $\\beta_n$，它给出了准正交基问题（QOBP）的尖锐通用界限。 QOBP是格基约简中的一个基本问题，与基于格的密码学密切相关。我们证明 $\\beta_6=\\frac{\\sqrt3}{8}$ 并且这个界限是通过根格 $E_6$ 达到的。更强有力的是，我们证明了六维晶格中最多五个最短向量的任何本原元组都可以扩展到满足尖锐准正交性界限的基。我们的证明结合了有限索引分析、几何不等式、格拉姆矩阵的变形以及最短向量跨度维度的降序归纳。"
     },
@@ -50428,7 +50432,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "从双变量 APN 系列中删除条件 $3\\nmid m$",
       "excerpt_zh": "$\\mathbb F_{2^{2m}}$ 上的多个二次 APN 函数的无限族（以二变量形式编写）需要条件 $3\\nmid m$。此限制来自与多项式 $x^{q+1}+xy^q+y^{q+1}$ 关联的三阶矩阵。遵循 Calderini、Li 和 Villa 的想法，我们用 $x^{q+1}+xy^q+\\alpha y^{q+1}$ 替换这个多项式，其中 $x^{q+1}+x+\\alpha$ 在 $\\mathbb F_{2^m}$ 中没有根，并确定合适的第二个分量。我们证明了 G{\\\"o}lo{\\u{g}}lu 族 $\\mathcal F_2$ 的扩展对于每个奇数 $m$ 都是 APN，包括 $3\\mid m$，并且线性等价于郑、坎、李、彭和唐的相对迹族的情况 i)。我们证明每个成员都是 $3$-to-$1$，因此具有经典的沃尔什谱，参数 $\\alpha$ 不会影响CCZ 类，对于奇数 $m\\ge5$，该族恰好包含 $\\varphi(m)/2$ CCZ 不等价函数，对于情况 i)，我们还将 Helleseth、Ichanska 和 Kaleyski 的切换族 $F_1$ 扩展到所有 $m$，奇数或偶数，以及切换类型族 $\\ mathcal G_0,\\ m。"
     },
@@ -50457,7 +50461,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "维尔夫猜想及其对（几乎）每个数值半群的等式的证明",
       "excerpt_zh": "给定一个重数为\\(m\\)、嵌入维数为\\(e\\)、导体为\\(c\\)的数值半群\\(S\\)，用\\(L\\)表示\\(S\\)中小于\\(c\\)的元素数量。在这项工作中，我们证明仅存在有限多个数值半群，其中 \\(4\\le e<m\\) 和 \\(eL\\le c\\)，并给出了它们的导体和此类半群数量的显式界限。特别是，我们将 Wilf 的猜想以及 Moscariello 和 Sammartano 关于该猜想中的等式的问题简化为有限计算。我们还证明了 Wilf 对 \\(e=4\\) 的猜想，并且更一般地，每当 \\(S\\) 的最小生成元中最多有四个小于 \\(c\\) 时。此外，我们研究了 Zhai 的关于固定嵌入维数下 \\(L/c\\) 渐近行为的问题，并表明对于每个 \\(e\\ge3\\)，当 \\(m\\) 趋于无穷大时 \\(L/c\\) 的下限严格大于 \\(1/e\\)。在 \\(e=3\\) 的情况下，我们确定 \\(L/c\\) 的所有可能极限，并表明它们形成区间 \\([\\sqrt2-1,1/2]\\)。"
     },
@@ -50486,7 +50490,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们研究与有限维李代数 $L$ 在其非零元素集合 $L^*$ 上相关的三个图：恩格尔有向图，其中 $x\\to y$ 每当 $(\\ad x)^n(y)=0$ 对于某些 $n$ 时 $x\\to y$；其严格的恩格尔精炼；和协恩格尔图，基础恩格尔图的补充。恩格尔有向图中 $x$ 的外邻域是它的恩格尔子代数，通用顶点包括逆幂零元素；我们证明了在代数闭域上和完全可解的代数上不存在其他的。在有限域上，恩格尔图与最多两个直径相连。我们计算了 $\\F_q$、$q$ 奇数上维数最多为 3 的所有李代数的三个图，并表明恩格尔图和协恩格尔图不能将 $\\mathfrak{sl}_2(\\F_q)$ 与某些可解代数区分开来，而严格恩格尔有向图则可以。我们刻画了恩格尔图为树的李代数，在可解和受限情况下完全确定它们，并用平面恩格尔图对可解李代数进行分类。",
       "title_zh": "有限维李代数的恩格尔图"
     },
@@ -50515,7 +50519,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "避免第四个 Zimin 模式的二元词：精确阈值 $f(4,2)=18615$",
       "excerpt_zh": "Zimin 模式 $Z_1=x_1$、$Z_{n+1}=Z_n x_{n+1} Z_n$ 是通用的不可避免的模式，$f(n,q)$ 表示超过 $q$ 个字母的每个单词包含 $Z_n$ 的非擦除形态图像的最小长度。该函数具有塔式增长，对于四阶二进制情况，已发布的边界为 $10483\\le f(4,2)\\le 236489$。我们证明$f(4,2)=18615$：避免$Z_4$的最长二进制单词的长度为$18614$。对于上限，我们扫描一个回避词并记录它包含的 $Z_3$ 的重叠最小实例，而不进行重复计算。实例的重复出现决定了其两次出现之间的扫描，并且对这些强制延伸进行分组将扫描切割成使用成对不相交实例集的块。所有可能块的有限目录将每个回避词变成有限图中至少具有相同权重的路径。然后，两个精确的潜在表排除权重为 $18615$ 的路径：每个表都将这样的路径限制为对于该表来说便宜的弧，并且对于两个表来说便宜的弧不会到达第一个表强制的块。下界是一个明确的词。鳍"
     },
@@ -50544,7 +50548,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "通过填充上的双射实现麦克唐纳多项式的 q,t 对称性",
       "excerpt_zh": "我们使用 Haglund--Haiman--Loehr 的填充给出了 Macdonald 多项式的 $q,t$ 对称性的双射证明。"
     },
@@ -50573,7 +50577,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "动机谱是对数的",
       "excerpt_zh": "对于每一个准紧准分离方案$S$，我们证明存在一个对称幺半群等价\\[\\mathrm{MS}(S)\\simeq \\mathrm{logSH}(S)。\\]作为一个应用，我们证明如果$k$是一个允许奇点解析的完美场，那么每个真光滑动机都是$\\mathbb{A}^1$-局部的。"
     },
@@ -50602,7 +50606,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "$PU(r)$ 单极方程的 $(-2)$ 平移辛结构",
       "excerpt_zh": "我们使用非阿贝尔 Seiberg-Witten 方程和 $(-2)$ 平移辛结构在代数曲面上定义了一种新的枚举层理论。紧致模空间允许 $\\mathbb C^*$ 作用具有两个固定轨迹：瞬时轨迹（稳定滑轮的模空间）和参数化低阶物体的单极轨迹。这最终将所有瞬子不变量简化为希尔伯特方案的已知积分。它给出了望月公式的简单得多的证明，并证明了两个概括。它适用于 Segre 不变量的普遍性、Donaldson 和 Seiberg-Witten 不变量的等价性，并且扩展了已知的 Vafa-Witten 计算。我们认为这些不变量提供了拓扑扭曲 $\\mathcal N=2$ 超对称杨-米尔斯理论的配分函数的数学定义，该理论具有规范群 $SU(r)$ 和基本表示中的超多重态 (SQCD)，在代数曲面上制定。"
     },
@@ -50631,7 +50635,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "正规方案的纯度定理",
       "excerpt_zh": "经典的 Zariski-Nagata 纯度定理断言，对于正则方案 $X$ 和大开子方案 $U\\subseteq X$，导出的同态 $\\pi_1^{\\mathrm{acute et}}(U,x)\\to\\pi_1^{\\mathrm{acute et}}(X,x)$ 是同构。 Nori 的基本群方案的类似纯度结果由 Nori 在场上建立，并由 Moret-Bailly 在更一般的基础上建立。当规律性减弱为正态性时，这些结果通常会失败，如椭圆曲线上的投影锥所示。在本文中，我们引入有限自反torsors并构造一个新的有限基本群方案$\\pi^{\\mathrm{RN}}(X,x)$，在适当的假设下，纯度定理在正常方案上成立。在代数闭域上，我们还根据本质上有限的自反滑轮提供了 $\\pi^{\\mathrm{RN}}(X,x)$ 的坦纳克描述。"
     },
@@ -50660,7 +50664,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "多向中间卷积和高斯--通过李代数上同调的Manin连接",
       "excerpt_zh": "我们在辫子排列的补充上构建了对数普法夫系统的中间卷积。它同时作用于多个坐标，并在单个坐标中恢复 Haraoka 的中间卷积。我们的动机来自于将 Haraoka 的欧拉积分扩展到多个变量。每个选定坐标有一个积分变量，变换采用 Selberg 型积分的矢量值模拟形式。我们使用具有常数留数的对数普法夫系统与 Drinfeld--Kohno Lie 代数的有限维模之间的等价性。忘记积分变量会导致李代数满射。基本李代数作用于核的上同调与源上模块中的系数。在纤维非共振下，这一作用实现了高斯-马宁连接。我们构建了从核的顶同调到顶上同调的等变比较图。利用由输入模块确定的系数和每个选定坐标的一个权重，其图像定义了多向中间卷积。在权重和残差和的显式谱条件下，"
     },
@@ -50689,7 +50693,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们描述了正常复杂表面奇点 $(V,0)$ 的所有平滑分量。我们构造一个 $(V,0)$ 的投影紧化 $S$，带有一个平滑且非常充足的除数 $B$，这样对 $3B$ 的限制保留了 $\\mathcal O_S(B)$ 和 $\\mathcal O_S(2B)$ 的部分。 $3B$ 变形的提升部分之间的二次关系产生半万能基 $(V,0)$ 的方程。平滑分量是那些在判别式之外具有一般点的分量，即相对奇异轨迹的图像。我们计算它们的维数和 Milnor 数，并从射影 Lefschetz 铅笔的单峰恢复每个 Milnor 纤维的积分交集形式。对于有理表面奇点的单参数平滑$\\mathcal V\\to\\Delta$，这些关系决定了多规范专业化理想。在$m$与$mK_V$卡地亚的度$m$中，它们的重数和余长表征了规范代数$\\mathcal R(\\mathcal V)=\\bigoplus_{m\\ge0}\\mathcal O_{\\mathcal V}(mK_{\\mathcal V})$在$0$处的有限生成。 Koll\\'ar 推测 $\\mathcal{R}(\\mathcal{V})$ 是有限生成为 $\\ma",
       "title_zh": "法向表面奇点的平滑分量和Koll'ar猜想"
     },
@@ -50718,7 +50722,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们研究商尖奇点的 $\\mathbb{Q}$-Gorenstein 平滑。假设规范覆盖允许 $\\mathbb{Z}/2\\mathbb{Z}$ 等变平滑，并且在基础上进行简单的操作。我们证明了它的双循环$D$在光滑有理曲面$Y$上是反正则的，并且由覆盖对合引起的$D$的反射扩展到$Y$的全纯对合，自由作用于$Y\\setminus D$。这回答了 Simonetti [Trans Amer Math Soc 2026] 的问题，他从这样一个反规范对构建了等变平滑。对于非完全相交规范覆盖，我们从多边形三角剖分中获得一组有限的整数序列，称为可接受的有序链，其关联边界由有序分辨率图确定。当该集合非空时，$\\mathbb{Q}$-Gorenstein 平滑恰好存在。嵌入维度十二的恰好十个可平滑对称尖点不允许等变平滑。这些链具有理性规则方面的几何解释，并且与循环商表面信号的 Christophersen-Stevens 分类中的 $k$ 序列相关",
       "title_zh": "$\\mathbb{Q}$-商尖奇点的 Gorenstein 平滑"
     },
@@ -50747,7 +50751,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "计算不是由 Chern 类生成的 Chow Ring",
       "excerpt_zh": "本文将现有的动机\\'etale Chow环分类有限群空间的计算策略扩展到它们不是由Chern类生成的情况。这个扩展本质上是代数几何的，通过从代数 $K_0$ 提升类别。它使我们能够识别新类是否是转移的陈类。我们使用 GAP 的 SmallGroups 库中阶数 32 和索引 44 的群的示例来展示该策略，并且它可以用于快速生成更多示例。"
     },
@@ -50776,7 +50780,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "令$X$ 为特征\\(p>0\\) 的代数闭域上的正规射影弗罗贝尼乌斯分裂簇。我们证明 $\\pi^{\\mathrm{loc}}(X,x)\\simeq D_k\\bigl(\\operatorname{Pic}(X)[p^\\infty]\\bigr)\\simeq\\left(\\varprojlim_{e,[p]}\\mu_{p^e}\\right)^{g_X} \\times (\\times_{j=1}^{r} \\mu_{p^{b_j}}),$ 其中 $g_X = \\operatorname{dim}\\operatorname{Alb}(X)$ 和 $\\operatorname{NS}(X)[p^\\infty]\\simeq\\bigoplus_{j=1}^{r}\\mathbb Z/p^{b_j}\\mathbb Z$ 和 $b_j\\ge 1$。我们在具有平凡正则丛的平滑投影弗罗贝尼乌斯分裂簇上实现了该分类中的每个群方案。我们还表明，无论是连通的射影全局 F 正则方案，还是平滑的射影 Frobenius 分裂有理链连通簇，都具有平凡的 etale 基本群和平凡的局部、Nori 和 \\(S\\)-基本群方案。最后，我们证明具有半充足反规范除数的正态射影 $\\mathbb{Q}$-Gorenstein 分裂是全局 $F$-正则和 RCC。",
       "title_zh": "弗罗贝尼乌斯分裂品种的局部基本群方案"
     },
@@ -50805,7 +50809,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "Reiter、Mauch 和 J\\\"ackle (1992) 中引入的东北模型是一种定向动力学约束 (KCM) 自旋模型，其中每个位点 $x$ 在 $\\{0,1\\}$ 中都有自旋，并且只有当其南和西邻居都自旋为零时，位点才能更新其自旋。 Chleboun (2026) 在均匀谱间隙条件下为定向 KCM 建立了线性时间预截止。我们在开放遍历状态下的所有占用率下，在有限平方 $\\Lambda_n = \\{1,\\ldots,n\\}^2$ 上建立了东北模型的总变化截止值。我们的方法使用标准 Doob 鞅论证和更精致的几何构造来分析角通过时间 $T_{n}$ ，并推测完整的“前沿”。东北模型中曾经有过自旋 0 的位点也具有极限速度和形状，这是一个与截止密切相关的猜想，我们从所有具有演化平衡外部的点出发，在无限象限 $\\Lambda_\\infty=\\{1,2,\\ldots\\}^2$ 上证明了这个猜想，同样适用于开放遍历体系中的所有占据。",
       "title_zh": "开放遍历体系中东北模型的截止和极限形状"
     },
@@ -50834,7 +50838,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们在具有任意允许边界参数的半线上建立费勒布朗运动（FBM）的离散近似。与之前基于边界转移概率的幂律缩放的方法不同，我们的近似是通过直接修改限制过程的样本路径来构造的。当反射参数消失且边界跳跃测度有限时，通过离散连续的布朗路径段、保持时间和重新启动位置来进行构造。在其余情况下，我们使用基于三个连续操作的 FBM 路径表示：由布朗运动和从属子驱动的广义 Skorokhod 问题、考虑边界逗留的时间变化以及由边界本地时间确定的杀戮。使用简单随机游走、复合泊松随机变量和几何保持时间获得相应的离散近似值。我们的结果将先前的路径近似定理扩展到一般边界跳跃测量，特别是涵盖了早期近似方案未解决的纯跳跃情况。",
       "title_zh": "费勒布朗运动的离散近似"
     },
@@ -50863,7 +50867,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们在 Barlow 和 Bass 意义上的广义 Sierpi\\'nski 地毯的图形近似上，针对每 $1 <\\infty$ 建立了一个尺度不变的 $p$-Poincar\\'e 不等式。作为应用，我们在广义Sierpi\\'nski地毯上构造了$W^{1,p}$-Sobolev空间的类似物并建立了它们的正则性，用亚高斯热核估计给出了Barlow和Bass关于自相似扩散存在性的定理的新证明，并将Ahlfors正则共形维数的获得与能量测量和Sobolev空间相关的结果扩展。",
       "title_zh": "广义 Sierpi\\'nski 地毯上的庞加莱不等式"
     },
@@ -50892,7 +50896,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "分数布朗运动和标准布朗运动驱动的慢-快 SDE 的数值逼近",
       "excerpt_zh": "本文旨在研究一类混合噪声驱动的慢-快随机微分方程的数值逼近，其中慢分量由Hurst参数$H>1/2$的乘法分数布朗运动驱动，而快分量由标准布朗运动驱动。受到[10]中采用的异构多尺度方法的启发，我们首先建立了一个具有显式最优收敛速度 $1/2$ 的强平均原理。据我们所知，这是在这种情况下建立最佳收敛速度的第一个结果。然后，我们通过将用于平均方程的宏求解器修改的欧拉-丸山方案与近似精确平均漂移的微求解器相结合来构建数值方案。最后，我们以显式速率建立了数值解与精确解的强收敛性。该速率明确取决于尺度参数 $\\varepsilon$、Hurst 参数 $H$、宏观时间步长 $\\Delta_1$ 和微观时间步长 $\\Delta_2$ 以及微观时间步数 $M$。举两个例子验证理论结果"
     },
@@ -50921,7 +50925,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "由具有有界漂移的分数布朗运动驱动的 SDE 的弱逼近率",
       "excerpt_zh": "我们考虑多维随机微分方程 (SDE) $$ \\mathrm{d} X_t=b(X_t)\\mathrm{d} t+\\mathrm{d} B_t^H, $$，其中 $B^H$ 是分数布朗运动，Hurst 参数 $H>1/2$，$b$ 是有界可测函数。在 $H\\in(\\frac{1}{2},\\frac{\\sqrt{5}+1}{4})$ 范围内，我们证明该方程具有唯一的弱解，并获得了相应 Euler-Maruyama 格式的弱收敛率。据我们所知，这是第一个由分数布朗运动驱动的 SDE 获得弱收敛率的工作，并且不规则漂移超出了吉尔萨诺夫体系。为了获得这些结果，我们进一步发展了 Kulik、Scheutzow (2020)、Butkovsky、Mytnik (2024) 的广义耦合方法，并将其与 Hamaguchi、Taguchi (2024) 的思想相结合。"
     },
@@ -50950,7 +50954,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "平面维纳香肠孔的强定律",
       "excerpt_zh": "设 $N(\\epsilon)$ 为半径为 $\\epsilon$ 的维纳香肠关于单位持续时间的平面布朗路径的孔数，$N^{>\\kappa}(\\epsilon)$ 为半径 $\\kappa\\epsilon$ 处尚未填充的孔的数量。我们证明 $\\epsilon^2\\log^2(1/\\epsilon)N^{>\\kappa}(\\epsilon)$ 几乎肯定收敛，并且在 $L^1$ 中收敛到确定性轮廓 $c(\\kappa)$，在 $\\kappa\\ge1$ 中一致。根据路径互补组件形状的维尔纳定律，该轮廓是明确的。 $\\kappa=1$ 的情况是孔数的强大数定律，是一个困难的情况。随着半径的变化，空洞的产生和死亡形成了一个图表，其重新缩放几乎肯定会收敛到确定性的均匀测量。死亡的强度$L$是有限的，半径范围内的死亡和出生数量服从强定律，并且$c$在$\\kappa=1$处有正确的导数$-2L$。该证明通过对两个布朗臂的有限视野估计来控制诞生后不久就会消失的洞。每个小半径处的一阶矩界限，以及由 lo 获得的上限的几乎确定的界限"
     },
@@ -50979,7 +50983,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "双曲三空间中二元箱形图的有限连通子图的每个局部（BS）极限$(G,o)$几乎肯定是循环的。对于每个这样的限制，$G$ 上从 $o$ 到时间 $n$ 的简单随机游走的预期范围对于较大的 $n$ 至多为 $C n/\\log\\log n$，对有根图和游走进行平均。在二元 horoball 上，即增长图球的 BS 限制，预期范围的数量级为 $n/\\log\\log n$。",
       "title_zh": "双曲三空间局部极限的递推"
     },
@@ -51008,7 +51012,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "随机网络上的单向传播",
       "excerpt_zh": "我们在一个统一的框架内研究稀疏随机网络上的随机传播，该框架涵盖产品扩散的巴斯模型和流行病学易感感染（SI）模型。我们证明无限网络动力学可以精确地简化为单个方程。与之前基于边缘的推导不同，我们的方法是从有限网络开始的基于节点的。这种减少产生了几个结果。对于由平均度参数化的随机网络族，我们推导了小度和大度极限下的渐近公式，并给出了单调性的充分条件。对于 SI 模型，我们确定了网络属性，这些属性确定三个不同场景中的哪一个描述了最终感染级别如何取决于初始感染级别以及何时发生相变。对于具有与时间相关的外部影响的巴斯模型，我们获得了关于最终采用水平对累积外部影响参数和相变开始的依赖性的类似结果。我们分析常规、Erd\\H{o}s-R\\'enyi 和负二项式网络；在 ra 上制定最优广告问题"
     },
@@ -51037,7 +51041,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "使用域分解有效计算统计有限元的不确定性",
       "excerpt_zh": "有限元方法是现代计算力学的基础，但它们的预测能力从根本上受到理想化假设、可变性和不完整知识所产生的建模不确定性的限制。因此，统计和随机有限元方法已被开发为适当考虑不确定性并将其纳入模型的原则工具。虽然这些方法提供了量化不确定性的原则性方法，但它们所需的计算成本通常会使它们对于大规模或复杂的系统来说不切实际。然而，实际工程判断表明，对模型保真度的信心通常在空间上局限于模型的特定材料、组件或子区域；而域的其余部分可以被认为是具有良好特征的。这一观察结果激发了一种基于子域的不确定性建模方法，其中随机性被限制在特定区域，然后将所得的不确定性传播到解域的其余部分。本文提出了一种通过基于子域的应用程序来建模结构不确定性的新方法"
     },
@@ -51066,7 +51070,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "我们以普通 Ritz 值作为参考，分析了随机草图对 Rayleigh-Ritz 过程的影响。我们用残差矩阵和草图来表达投影矩阵的扰动。对于复杂的高斯草图，我们为简单 Ritz 值的一阶扰动导出了精确的有限样本分布。对于真实的高斯草图，当矩阵、子空间基和 Ritz 值为实数时，我们获得学生定律。这些定律明确了对 Ritz 残差范数、特征值条件和草图维数的依赖。我们构建了一系列 Hermitian 矩阵，在规定概率下保持 Ritz 值的二次精度需要 $r_i^{-2}$ 阶的过采样，因为 Ritz 残差范数 $r_i$ 趋于零。对于这个族，我们确定 Ritz 值扰动不大于 Ritz 值误差的极限概率。我们将分析应用于随机阿诺尔迪。对于埃尔米特矩阵和复杂的高斯草图，我们利用投影矩阵的一阶扰动来给出磁盘 cen 的概率下限",
       "title_zh": "高斯草图下的 Ritz 值扰动"
     },
@@ -51095,7 +51099,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "块列子集选择：了解贪婪卷旋转",
       "excerpt_zh": "当矩阵的列出现在必须整体选择的相同大小的块中时，我们研究列子集选择。在柱旋转 QR 中，残差柱的范数也是其体积。对于一个块来说，这些数量可以不同，我们研究了选择最大体积的残差块的主元规则。对于用恒等式增广的矩阵，我们将最差体积相对于最佳体积进行了限制，并表明达到了该限制。在此设置中，贪婪旋转至少保留最佳日志量的一小部分 $1 - 1/e$。最大体积选择可能会错过排名显示 QR 为相同数量块的其他选择给出的剩余奇异值的界限。相等的块宽度还让我们将每个块表示为三阶张量的一个管状柱。我们通过 $\\star_{\\mathbf{M}}$ 乘积的奇异管定义体积。对于每个正交变换 $\\mathbf{M}$，该管体积从上方限制块体积。对于单个残差块，此类变换的最小管体积是其矩阵体积，给出了贪心主元规则的张量解释。我们将主元规则与演示进行比较"
     },
@@ -51124,7 +51128,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "不通约Schr\\\"odinger算子的局部近似特征函数和傅里叶截断",
       "excerpt_zh": "在本文中，我们使用无理窗滤波器投影法（IWFPM）和局域有效理论研究了不相称薛定格算子的量子态。理论上，我们在两种方法之间建立了联系，以提供对 IWFPM 计算的局域态的数学理解。我们将局域有效近似扩展到重复中心，并将其傅立叶指数与 IWFPM 的傅立叶指数相匹配。对于这种扩展的构造，我们建立了残差估计并为傅立叶提供了定量指导作为一种应用，我们研究了具有高斯梳势的一维 Schr\\\"odinger 算子。我们首先通过评估物理残差来测试从局部有效理论获得的局部近似特征函数，发现数值行为与理论估计一致。对于小的失配参数，有效能量和局部波函数轮廓与独立计算的有限 IWFPM 特征对非常一致。在较大的物理间隔内，IWFPM 密度在扩展局部效应预测的位置附近表现出重复的峰值"
     },
@@ -51153,7 +51157,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "仿射线性极限状态函数基于方差的可靠性灵敏度指数的数学分析",
       "excerpt_zh": "在这项工作中，我们分析了与小概率发生的故障事件相关的指标随机变量的敏感性。这是工程风险和可靠性分析中的经典问题。对于敏感性分析，我们使用根据故障指标随机变量的方差分解定义的著名 Sobol' 指数。我们推导出仿射线性极限状态函数和标准高斯输入的闭合 Sobol 指数和总 Sobol 指数的紧两侧界限。此外，我们还表明，在故障概率趋于零的极限范围内，闭合 Sobol 指数和总 Sobol 指数要么接近 0，要么接近 1。这严格证明了先前研究中的经验观察。此外，我们表明，在失效概率消失的极限下，失效指标随机变量的相对方差分解分解为一项，其中涉及极限状态函数中存在的所有随机变量的相互作用。我们通过一个具有仿射线性极限状态函数的简单测试问题来说明理论结果。此外，我们考虑实际工程测试"
     },
@@ -51182,7 +51186,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "Volterra 型抛物线积分微分方程的波形弛豫",
       "excerpt_zh": "抛物线 Volterra 积分微分方程 (PVIDE) 在记忆效应起关键作用的现象建模中具有丰富的应用，它们可以被视为带有记忆项的抛物线方程。受到 Gander 和 Stuart 的热方程波形松弛算法的启发 [SIAM J. Sci. Comput., 19 (1998)]，我们将重叠域分解应用于 PVIDE，并研究内存内核对收敛的影响。与经典抛物线方程不同，具有非负核的 PVIDE 可能会产生内部极值，因此经典极大值原理失效。我们首先提出一个反例来说明这种分解，然后建立弱连续极大值原理。基于这一原理，构造了与时间无关的障碍函数，为内存阈值下的解提供统一的上限，用于获得连续两子域Schwarz迭代的显式收缩因子。 PVIDE 使用中心二阶有限差分格式在空间中进行离散化，从而给出 Volterra 积分微分方程 (VIDE) 的线性系统。对应"
     },
@@ -51211,7 +51215,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "一种快速逆散射算法",
       "excerpt_zh": "我们描述了逆散射级数 (IBS) 方法的快速实现。 IBS 将逆散射问题的解表示为散射数据的幂级数，其中阶系数 $j\\geq 2$ 包含 $2^{j-1}-1$ 项。我们表明，对于从 Lippmann-Schwinger 型积分方程获得的数据，可以以仅在 $j$ 中线性增长的成本来计算阶系数 $j$，这使得 IBS 对于大规模问题更加实用。成本的指数级降低是可能的，因为给定阶的所有项共享相同的多重散射路径，这些路径计算一次并重复使用。这一观察结果具有组合和代数起源，其物理解释已得到阐明。我们的结果通过标量波的远场逆散射的数值模拟来说明。"
     },
@@ -51240,7 +51244,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "excerpt_zh": "本文开发了一种非线性次扩散方程的数值方法，该方程具有黎曼-刘维尔分数阶导数和非线性源项，该非线性源项取决于未知函数的当前值及其在恒定时间延迟下的值。通过采用分数左矩形规则和均匀时间网格上的时间离散化的L1公式以及空间离散化的有限元方法，针对所考虑的问题提出了全离散有限元方案。在更广泛的时间规律性假设和Lipschitz条件下，为上述两个时间分数离散化建立了局部截断误差估计，从而扩展了经典结果。由于非线性项分数积分的离散化既涉及未知函数又涉及延迟项，现有方法不能直接应用来推导数值格式的稳定性和收敛性。为了克服这个困难，我们为数值格式的矩阵形式引入了一种新颖的矩阵分解，这使我们能够建立稳定性和局部时间收敛",
       "title_zh": "非线性常延迟子扩散方程的均匀时间网格上的分数左矩形和 L1 时间离散的有限元方法"
     },
@@ -51269,7 +51273,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "title_zh": "原布尔空间的划分",
       "excerpt_zh": "如果布尔环是由其伪不可分解 (PI) 元素不相交地生成的，则布尔环及其 Stone 空间（布尔空间）是本原的。 Hanf 证明了原始 PI 布尔代数可以通过结构图唯一地定义。在之前的论文中，我们定义了 Stone 空间的修剪 $P$ 分区，其中 $P$ 是一个 PO 系统（具有可区分子集的偏序集），并展示了它们如何在这些结构图的 Stone 空间内提供物理表示。在本文中，我们研究了固定原始布尔空间的修剪分区类，该空间可能不是紧凑的，并展示了如何通过适当的细化关系将它们构造为准有序集。这种细化关系对应于相关 PO 系统的满射态射，并且我们在本原空间的良好划分类和扩展 PO 系统类之间建立了准序同构。我们还定义了排名分区，它概括了 Myers 引入的排名图，以及修剪 $P$ 分区的理想完成，其底层 PO 系统是 $P$ 的理想完成，并显示排名部分"
     },
@@ -51298,7 +51302,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "excerpt_zh": "该专着致力于迭代学习的数学模型，即学习系统（自然或人工）在恒定的外部条件和不变的目标下重复执行相同的操作。它系统化了过去一个世纪在心理学、控制论、控制论和机器学习领域提出的三十多个学习曲线模型。本书的核心是活动和经验形成的通用数学模型，其中这些方法被证明是单一结构的特例：学习曲线的形状由不确定因素状态的概率分布、掌握和遗忘的概率以及活动组成部分之间的相互作用结构决定。作为该模型的特例，获得了指数曲线、逻辑曲线和幂律曲线；提出了最佳学习问题以及疲劳、休息和自我反思的模型。单独的一章讨论了机器学习中的学习曲线：这个概念的三个不同含义、缩放定律、非单调曲线以及选择",
       "title_zh": "学习曲线：数学、心理学、控制论、机器学习"
     },
@@ -51328,7 +51332,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "ReTRY：可重用的树表示产生跨交互顺序和索引的解释",
       "excerpt_zh": "解释树集成通常需要跨索引和顺序的多重交互归因。每个选择都会产生不同的视图，并揭示仅凭特征评分无法实现的结构。为了获得此类解释，必须针对每个索引和顺序重新运行现有方法（例如 TreeSHAP-IQ 和 Quadrature-TreeSHAP）。这种方法会导致冗余的重新计算。为了解决这个问题，我们将编译查询问题形式化。在此问题中，与顺序和索引无关的计算被编译为可重用状态。我们提出 ReTRY，它构建一个最小维度的编译状态，足以查询所有基本交互索引。根据经验，即使包括编译，ReTRY 也会匹配第一个查询的基线运行时间，并在不到 1 微秒的时间内回答每个后续查询。"
     },
@@ -51357,7 +51361,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "CoRoll：用于异步 RL 训练后的快速且内存高效的混合版本推出",
       "excerpt_zh": "强化学习 (RL) 训练后在推出期间生成响应轨迹和根据完成的轨迹更新策略权重之间交替。在异步强化学习中，新的策略版本到来，而旧版本的长尾轨迹仍在以缩小的批次进行解码。由于 LLM 服务引擎每次将每个推出实例绑定到一个策略版本，因此新版本请求无法填充这些空闲批处理槽，从而迫使现有系统中断未完成的轨迹并重建其 KV 缓存，或者隔离不同实例上的版本。然而，每个轨迹都需要策略一致性，而不是每个部署实例。我们推出了 CoRoll，这是一种异步 RL 系统，它可以批量处理来自多个策略版本的轨迹，同时保持每个策略版本的绑定。 CoRoll 的观察结果是，我们的工作负载中的连续 RL 策略的 BF16 权重字节差异不到 1%。每个实例将其最旧的活动策略存储为密集锚点，并在较新版本之间链接稀疏 BF16 更新以进行精确重建。阶段感知内核在预填充和熔断期间修补适当的权重"
     },
@@ -51386,7 +51390,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "泡茶的贝叶斯优化",
       "excerpt_zh": "贝叶斯优化 (BO) 经常在理论处理或科学专业领域的应用中遇到。这项工作通过一个更常见的问题，即找到评估者最喜欢的红茶配方，为实验性 BO 提供了一种易于理解的、端到端的介绍。高斯过程代理和探索修改的置信下限获取函数指导了真实的品尝实验序列。设计空间逐渐扩大，从浸泡时间，到浸泡时间和糖，最后到浸泡时间、糖和牛奶。最佳测量配方使用了 332 秒的浸泡时间、13 克糖和 44 毫升牛奶。通过在实验熟悉的环境中展示完整的工作流程，本研究为考虑将 BO 应用于自己的应用的实验人员提供了实用参考。在目前的状态下，这项工作应被视为单一评估者教程和概念验证，而不是广义的感官研究或优化策略的系统比较。"
     },
@@ -51416,7 +51420,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "excerpt_zh": "机器翻译指标和基于法学硕士的评估者在翻译评估方面取得了实质性进展。然而，COMET 等现有方法主要关注翻译正确性，并提供有限的可解释性。除了语义充分性之外评估整体翻译质量仍然具有挑战性。我们提出 BeyondAdeEval (BAE)，这是一种无参考且可解释的方法，用于评估从语义充分性到超出语义充分性的更细粒度质量的翻译质量。我们设计了 BAE-Rubric，这是一种有原则的、人性化的分层规则，它可以形式化翻译质量、指导数据构建，并使我们的模型能够学习结构化的、基于规则的基本原理。在此基础上，我们引入了 (i) BAE-Bench，这是一个通过对高质量翻译进行受控修改而构建的偏好分级翻译基准，拥有 6,960 个训练样本和一个人工注释的测试集，支持逐点评分和成对排名； (ii) BAE-Series，一系列从 4B 到 9B 参数的评估模型，可生成符合人类需求、多维且可解释的翻译评估。关于 BAE-",
       "title_zh": "BAE：超越语义充分性的机器翻译评估"
     },
@@ -51445,7 +51449,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "excerpt_zh": "语言模型的数学解决方案早期出现的错误可能会影响最终的答案。推测细化 (SpecRef) 是我们最先进的基线，它隐藏了部分草稿，以便扩散模型可以填充它们并修复解决方案。它编辑每一份草稿并隐藏每份草稿的大部分内容，这为编辑提供了进行修复的空间，并使正确答案面临风险。这就提出了两个问题：编辑者应该重写哪些标记，以及应该编辑哪些草稿？在开发草案中，为编辑者提供了修改依赖于第一个错误的步骤的空间，从而导致了更多的修复。我们引入了GUIDE，它保留相同的起草者和编辑，并使用语言模型法官来回答这两个问题。当法官发现没有可用的错误行时，GUIDE 会保留草稿不变，否则从该行重写到末尾。在所有 1,319 个 GSM8K 测试问题上，GUIDE 的准确度达到了 62.3%，而 SpecRef 的准确度为 55.0%，熵的准确度为 51.6%，每次草案的令牌计数相同。 GUIDE 打破了 26 个正确草稿，而 SpecRef 则打破了 112 个。与 SpecRef 相比，学习的线路路由器和草案门也减少了中断，而无需致电法官",
       "title_zh": "指南：用于自回归草图扩散细化的误差引导掩蔽"
     },
@@ -51474,7 +51478,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "excerpt_zh": "使用本地语言模型的检索增强生成（RAG）面临着结构性权衡：平面词汇分块保留了单文档查找时的表面措辞，但失去了n元临床共现和交叉研究综合，而成对知识图则分割了多参数机制并合并了相反的极性。我们提出了一个四层神经符号超本体架构（auto-hyperontology v0.5.0），由正式的正交性不变性划分四个符号表示层（不是神经网络层）控制：（i）第1层，基于依赖的句法n-gram（sn-grams）通过分叉括号和逗号元语言序列化，并用正半定（PSD）软余弦评分测量； (ii) 第 2 层，通过 65 个简单标准含义文本理论 (MTT) 词汇函数 (LF) 进行规范化，并具有双语支持动词提升、极性标记和符号域旁路； (iii) 第 3 层，具有保极性规范合并的归因 n 元超边； (iv) 第 4 层，互素模 (997, 97, 31, 13) 上的无损中国剩余定理 (CRT) 同余键，素跳跃遍历，无",
       "title_zh": "用于局部检索增强生成的四层神经符号超本体架构：集成句法 n-Gram、软余弦相似度、含义文本词汇函数和算术同余索引"
     },
@@ -51503,7 +51507,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "语言去噪目标扩展有限数据的价值",
       "excerpt_zh": "当高质量训练数据相对于计算而言丰富时，因果语言建模（CLM）成为主要的预训练目标。现在，计算速度超过了独特数据的供应速度，现代训练方法通常会重复数据，而在重复情况下，CLM 很容易出现过度拟合。在这项工作中，我们建议用去噪目标来补充 CLM，例如跨度掩蔽，它在每次传递时重新采样损坏以防止过度拟合。通过对模型大小、独特数据预算和重复次数的扩展研究，我们表明，在 CLM 中补充去噪目标可以将单周期训练中的过度拟合减少近一半，而成本可以忽略不计。因此，与单独使用 CLM 相比，模型可以在相同的数据上训练更多的 epoch，并达到更低的损失。当在预训练或训练中期重复小域语料库时，这些收益会延续到下游数学推理。用去噪来补充 CLM 是一种临时改变，可以扩展有限数据的价值。"
     },
@@ -51532,7 +51536,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "进入连续体：高效的半连续扩散法学硕士",
       "excerpt_zh": "连续扩散语言模型在去噪步骤中细化部分解析的标记表示，但学习这种生成机制通常需要大量训练。我们提出了半连续扩散语言模型 (SC-dLLM)，这是预训练自回归 (AR) LLM 到块连续状态生成的第一个低数据转换。联合端点重建和内部去噪使相同的预测器适应 MASK 输入、连续状态和干净令牌上下文。 SC-dLLM 从离散掩码开始每个块，通过随机连续状态细化未解决的预测，并将置信预测提交给离散令牌。这种半连续的过程让未解决的位置保留并修改部分去噪状态，同时完成的标记为进一步生成提供上下文。 7B 转换使用大约 1.1B 额外训练代币，约为 ELF OpenWebText 训练预算的 1/41$。在涵盖代码生成、数学、指令跟踪和知识密集型 QA 的七个基准测试中，我们的 1.5B 和 7B 模型的总体得分为 46.8 和 63.89，优于他们的"
     },
@@ -51562,7 +51566,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "一个医学术语何时可以代表另一个医学术语？WHO-MeSH 对语言模型审核中的含义和替换",
       "excerpt_zh": "一个医学术语是否可以代表另一个医学术语取决于段落所支持的解读。我们将指定阅读的替换形式化，区分本体崩溃（合并所指对象）与资格擦除（删除源条件），并展示一个精确链接如何扩展术语图中的可达性。我们审核了世界卫生组织传统中医术语和医学主题词 (MeSH) 之间联系的七个语言模型检查点。在 41 个概念族的 117 个保留对中，18 个带有两位作者商定的标签，99 个保留源自规则的标签。精确名称或别名匹配可恢复跨语言协议中的所有 41 个引用正向对和英语中的 40 个引用正向对，两者中都没有引用负向匹配。然而排名仍然对措辞敏感。在源输入和后端固定的情况下，仅将候选句子框架从中文切换为英文即可将 Mistral-7B-Instruct 的 ROC AUC 从 51.7% 提高到 70.1%，而共享预候选状态的线性读数仍保持在 82.5%。在原始协议中适合开​​发的 Youden 截止点，错误接受超出"
     },
@@ -51591,7 +51595,7 @@
         }
       ],
       "first_seen_at": "2026-12-11T05:21:45.794843+00:00",
-      "discovery_score": 82.8,
+      "discovery_score": 82.7,
       "title_zh": "抽样还是协调？同质小型LLM代理工作流程的成本准确性前沿",
       "excerpt_zh": "诸如辩论之类的多代理工作流程通常会击败单个 LLM 调用，但会花费数倍的代币。在相同的预算下，协调调用是否能够以多数票多次击败采样（自我一致性，SC）？对于 GSM8K、MATH、MMLU、MMLU-Pro 工程和 HumanEval 上的小型语言模型（Qwen2.5-3B-Instruct，4 位，本地运行），它没有：在相同或更低的总代币成本下，没有辩论，生成器评估器或规划器执行器工作流程在任何任务上都比最佳 SC 或单调用配置更准确，并且在 GSM8K 和 MATH 辩论上使用了代币的 3.1 倍最便宜的 SC 配置至少同样准确。对于最难的数学问题（第 4 级和第 5 级），根据在计算任何 SC 或协调精度之前固定的协议，每个工作流程的得分比 SC 低 5 到 8 分，且成本不变。 GSM8K 和 MATH 上的另外四个模型（两个 Qwen3 思维模型、Phi-4-mini 和未量化的 Qwen2.5-3B）在总代币和输出代币下给出了相同的结论；思维模型的长期私人推理使得辩论比八个 SC 样本便宜，尽管四个样本仍然便宜。生成的令牌使用了 29 到 39 倍"
     },
@@ -59292,7 +59296,7 @@
         }
       ],
       "first_seen_at": "2026-12-08T12:21:42.899280+00:00",
-      "discovery_score": 94.4,
+      "discovery_score": 94.3,
       "title_zh": "关于授予 Levent Alpöge 菲尔兹奖",
       "excerpt_zh": "“Alpöge 因解决黎曼猜想而应该获得菲尔兹奖似乎已成为一种普遍观点。通常的论点是这样的：当 Mathematica 推出时，没有人声称这是菲尔兹奖的终结，尽管有些方程可以通过使用 Mathematica 来求解，但人类无法求解。[...]”"
     },
@@ -59320,7 +59324,7 @@
         }
       ],
       "first_seen_at": "2026-12-14T08:35:58.975047+00:00",
-      "discovery_score": 89.4,
+      "discovery_score": 89.3,
       "title_zh": "利奥波德猜想和格罗斯-库兹明猜想",
       "excerpt_zh": "Proved · Iwasawa theory · with Unreleased internal OpenAI model · significance 68/100. Let F be a number field of signature (r_1,r_2), let p be a prime, and let S_p(F) be the set of places of F above p.通过 \\log_p p=0 标准化局部对数。 Leopoldt 的猜想询问 \\mathbb Q_p 线性映射 \\mathcal O_F^\\times\\otimes_{\\mathbb Z}\\mathbb Q_p \\longrightarrow \\prod_{v\\mid p}F_v,\\qquad u\\longmapsto(\\log_p u)_{v\\mid p} 是否是单射的，或者等效地具有秩 r_1+r_2-1。 Gross–Kuz’min asks whether the image of \\mathcal O_F[1/p]^\\times\\otimes_{\\mathbb Z}\\mathbb Q_p \\longr"
     },
