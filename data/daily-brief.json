@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:01:41.672225Z",
+  "generated_at": "2027-01-02T02:31:42.205892Z",
   "window_hours": 24,
   "total_items": 16,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6058,
-      "importance": 0.6058,
-      "importance_score": 0.6058,
+      "score": 0.6047,
+      "importance": 0.6047,
+      "importance_score": 0.6047,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.8771,
+        "recency": 0.8708,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -118,7 +118,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
+      }
+    },
+    {
+      "story_id": "story_e0fccc8b634f",
+      "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Simon Willison",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6038,
+      "importance": 0.6038,
+      "importance_score": 0.6038,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5112,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.9638,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T23:58:18Z",
+      "latest_at": "2027-01-02T01:14:47Z",
+      "primary_item": {
+        "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+        "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+        "title_zh": "LLM 2026 年：循环工具年",
+        "title_en": "2026 in LLMs: The year of tools in a loop",
+        "title_original": "2026 in LLMs: The year of tools in a loop",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -142,7 +260,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T01:51:30Z",
+          "updated_at": "2027-01-02T02:24:08Z",
           "recency_basis": "updated_at"
         },
         {
@@ -181,7 +299,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T01:51:30Z",
+          "updated_at": "2027-01-02T02:24:08Z",
           "recency_basis": "updated_at"
         },
         {
@@ -203,15 +321,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5938,
-      "importance": 0.5938,
-      "importance_score": 0.5938,
+      "score": 0.5939,
+      "importance": 0.5939,
+      "importance_score": 0.5939,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9975,
+        "recency": 0.9982,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -219,7 +337,7 @@
         "multi_source"
       ],
       "earliest_at": "2027-01-01T13:14:55.018000Z",
-      "latest_at": "2027-01-02T01:51:30Z",
+      "latest_at": "2027-01-02T02:24:08Z",
       "primary_item": {
         "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
         "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
@@ -236,7 +354,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -354,15 +472,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5682,
-      "importance": 0.5682,
-      "importance_score": 0.5682,
+      "score": 0.5669,
+      "importance": 0.5669,
+      "importance_score": 0.5669,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9857,
+        "recency": 0.9786,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -387,7 +505,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -505,15 +623,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5661,
-      "importance": 0.5661,
-      "importance_score": 0.5661,
+      "score": 0.5649,
+      "importance": 0.5649,
+      "importance_score": 0.5649,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9741,
+        "recency": 0.9671,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -538,7 +656,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -623,15 +741,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5581,
-      "importance": 0.5581,
-      "importance_score": 0.5581,
+      "score": 0.5571,
+      "importance": 0.5571,
+      "importance_score": 0.5571,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7995,
+        "recency": 0.7937,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -656,7 +774,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -774,15 +892,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5538,
-      "importance": 0.5538,
-      "importance_score": 0.5538,
+      "score": 0.5526,
+      "importance": 0.5526,
+      "importance_score": 0.5526,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9053,
+        "recency": 0.8988,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -807,7 +925,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -925,15 +1043,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5494,
-      "importance": 0.5494,
-      "importance_score": 0.5494,
+      "score": 0.5483,
+      "importance": 0.5483,
+      "importance_score": 0.5483,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8813,
+        "recency": 0.8749,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -958,7 +1076,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1076,15 +1194,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5476,
-      "importance": 0.5476,
-      "importance_score": 0.5476,
+      "score": 0.5465,
+      "importance": 0.5465,
+      "importance_score": 0.5465,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8711,
+        "recency": 0.8648,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1109,7 +1227,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1194,15 +1312,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5405,
-      "importance": 0.5405,
-      "importance_score": 0.5405,
+      "score": 0.5392,
+      "importance": 0.5392,
+      "importance_score": 0.5392,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9703,
+        "recency": 0.9633,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1227,7 +1345,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1345,15 +1463,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
+      "score": 0.5306,
+      "importance": 0.5306,
+      "importance_score": 0.5306,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7822,
+        "recency": 0.7766,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1378,7 +1496,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1463,15 +1581,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5307,
-      "importance": 0.5307,
-      "importance_score": 0.5307,
+      "score": 0.5295,
+      "importance": 0.5295,
+      "importance_score": 0.5295,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9158,
+        "recency": 0.9093,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1496,125 +1614,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
-      }
-    },
-    {
-      "story_id": "story_31d842c5e5cf",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "support.claude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "support.claude.com"
-      ],
-      "items": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5244,
-      "importance": 0.5244,
-      "importance_score": 0.5244,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8813,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:25:31Z",
-      "latest_at": "2027-01-01T17:16:36.370000Z",
-      "primary_item": {
-        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_en": null,
-        "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-        "source": "support.claude.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1699,15 +1699,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5023,
-      "importance": 0.5023,
-      "importance_score": 0.5023,
+      "score": 0.5013,
+      "importance": 0.5013,
+      "importance_score": 0.5013,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7583,
+        "recency": 0.7528,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1732,7 +1732,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1817,15 +1817,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.498,
-      "importance": 0.498,
-      "importance_score": 0.498,
+      "score": 0.4971,
+      "importance": 0.4971,
+      "importance_score": 0.4971,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7345,
+        "recency": 0.7292,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1850,7 +1850,7 @@
       "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -1935,15 +1935,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5275,
-      "importance": 0.5275,
-      "importance_score": 0.5275,
+      "score": 0.5264,
+      "importance": 0.5264,
+      "importance_score": 0.5264,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8985,
+        "recency": 0.892,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1968,7 +1968,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     },
     {
@@ -2053,15 +2053,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5173,
-      "importance": 0.5173,
-      "importance_score": 0.5173,
+      "score": 0.5162,
+      "importance": 0.5162,
+      "importance_score": 0.5162,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8415,
+        "recency": 0.8355,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2086,7 +2086,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:08:08.482489Z"
+        "scored_at": "2027-01-02T02:46:31.265420Z"
       }
     }
   ]
