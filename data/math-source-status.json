@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T06:13:43.807139+00:00",
+  "generated_at": "2027-01-02T06:46:09.754830+00:00",
   "sources": [
     {
       "id": "terrytao",
       "name": "Terence Tao — What’s New",
       "url": "https://terrytao.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
@@ -15,7 +15,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-21T21:14:51+00:00",
       "note": null,
-      "duration_ms": 907,
+      "duration_ms": 6704,
       "recent_count": 0
     },
     {
@@ -23,7 +23,7 @@
       "name": "Proofs and Prompts",
       "url": "https://proofsandprompts.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -32,7 +32,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-23T15:00:00+00:00",
       "note": null,
-      "duration_ms": 738,
+      "duration_ms": 5746,
       "recent_count": 0
     },
     {
@@ -40,7 +40,7 @@
       "name": "VibeMathed",
       "url": "https://vibemathed.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -49,7 +49,7 @@
       "item_count": 30,
       "latest_published_at": "2026-12-31T12:00:00+00:00",
       "note": null,
-      "duration_ms": 979,
+      "duration_ms": 5529,
       "recent_count": 34
     },
     {
@@ -57,7 +57,7 @@
       "name": "Gowers’s Weblog",
       "url": "https://gowers.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
@@ -66,7 +66,7 @@
       "item_count": 25,
       "latest_published_at": "2026-10-16T10:29:30+00:00",
       "note": null,
-      "duration_ms": 1394,
+      "duration_ms": 5462,
       "recent_count": 0
     },
     {
@@ -74,16 +74,15 @@
       "name": "Xena Project",
       "url": "https://xenaproject.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "formal"
       ],
       "content_type": "blog",
-      "ok": true,
-      "item_count": 10,
-      "latest_published_at": "2026-12-22T10:24:59+00:00",
-      "note": null,
-      "duration_ms": 841,
+      "ok": false,
+      "item_count": 0,
+      "error": "SSLError",
+      "duration_ms": 5010,
       "recent_count": 0
     },
     {
@@ -91,7 +90,7 @@
       "name": "MathArena",
       "url": "https://matharena.ai/blogs",
       "method": "matharena",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -99,7 +98,7 @@
       "ok": false,
       "item_count": 0,
       "error": "ValueError",
-      "duration_ms": 1489,
+      "duration_ms": 5606,
       "recent_count": 0
     },
     {
@@ -107,16 +106,17 @@
       "name": "arXiv · 数论",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
+      "rss_error": "SSLError",
       "ok": true,
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 1147,
+      "duration_ms": 8570,
       "recent_count": 64
     },
     {
@@ -124,7 +124,7 @@
       "name": "arXiv · 组合数学",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
@@ -133,7 +133,7 @@
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 907,
+      "duration_ms": 6897,
       "recent_count": 64
     },
     {
@@ -141,16 +141,17 @@
       "name": "arXiv · 代数几何",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
+      "rss_error": "SSLError",
       "ok": true,
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 1078,
+      "duration_ms": 9203,
       "recent_count": 64
     },
     {
@@ -158,33 +159,34 @@
       "name": "arXiv · 概率",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
+      "rss_error": "SSLError",
       "ok": true,
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 989,
+      "duration_ms": 7466,
       "recent_count": 64
     },
     {
       "id": "arxiv-math-na",
       "name": "arXiv · 数值分析",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
-      "ok": true,
-      "item_count": 8,
-      "latest_published_at": "2027-01-01T00:00:00+00:00",
-      "note": null,
-      "duration_ms": 807,
+      "rss_error": "SSLError",
+      "ok": false,
+      "item_count": 0,
+      "error": "SSLError",
+      "duration_ms": 10010,
       "recent_count": 56
     },
     {
@@ -192,16 +194,17 @@
       "name": "arXiv · 数理逻辑",
       "url": "https://arxiv.org/",
       "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
       "content_type": "paper",
+      "rss_error": "SSLError",
       "ok": true,
       "item_count": 8,
       "latest_published_at": "2027-01-01T00:00:00+00:00",
       "note": null,
-      "duration_ms": 956,
+      "duration_ms": 8681,
       "recent_count": 49
     },
     {
@@ -209,7 +212,7 @@
       "name": "arXiv · AI for Math · cs.AI",
       "url": "https://arxiv.org/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -218,7 +221,7 @@
       "item_count": 3,
       "latest_published_at": "2027-01-02T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1674,
+      "duration_ms": 5128,
       "recent_count": 27
     },
     {
@@ -226,7 +229,7 @@
       "name": "arXiv · AI for Math · cs.LG",
       "url": "https://arxiv.org/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -235,24 +238,25 @@
       "item_count": 8,
       "latest_published_at": "2027-01-02T05:00:00+00:00",
       "note": null,
-      "duration_ms": 1893,
+      "duration_ms": 5130,
       "recent_count": 27
     },
     {
       "id": "arxiv-cs-cl",
       "name": "arXiv · AI for Math · cs.CL",
       "url": "https://arxiv.org/",
-      "method": "rss+dated_listing",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "method": "rss",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "paper",
+      "fallback_error": "SSLError",
       "ok": true,
       "item_count": 0,
       "latest_published_at": null,
       "note": "no_matching_updates",
-      "duration_ms": 735,
+      "duration_ms": 7573,
       "recent_count": 32
     },
     {
@@ -260,7 +264,7 @@
       "name": "Quanta · Mathematics",
       "url": "https://www.quantamagazine.org/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
@@ -269,7 +273,7 @@
       "item_count": 5,
       "latest_published_at": "2026-12-23T15:18:59+00:00",
       "note": null,
-      "duration_ms": 514,
+      "duration_ms": 3612,
       "recent_count": 0
     },
     {
@@ -277,7 +281,7 @@
       "name": "Gil Kalai · Combinatorics and more",
       "url": "https://gilkalai.wordpress.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "frontier"
       ],
@@ -286,7 +290,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-25T14:08:38+00:00",
       "note": null,
-      "duration_ms": 838,
+      "duration_ms": 4915,
       "recent_count": 0
     },
     {
@@ -294,16 +298,15 @@
       "name": "Google DeepMind · 数学研究",
       "url": "https://deepmind.google/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
       "content_type": "research",
-      "ok": true,
-      "item_count": 4,
-      "latest_published_at": "2026-11-23T16:59:40+00:00",
-      "note": null,
-      "duration_ms": 1536,
+      "ok": false,
+      "item_count": 0,
+      "error": "SSLError",
+      "duration_ms": 5005,
       "recent_count": 0
     },
     {
@@ -311,7 +314,7 @@
       "name": "Google Research · 数学研究",
       "url": "https://research.google/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -320,7 +323,7 @@
       "item_count": 1,
       "latest_published_at": "2026-12-18T19:40:00+00:00",
       "note": null,
-      "duration_ms": 1583,
+      "duration_ms": 5864,
       "recent_count": 0
     },
     {
@@ -328,7 +331,7 @@
       "name": "Microsoft Research · 数学与证明",
       "url": "https://www.microsoft.com/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "ai_math"
       ],
@@ -337,7 +340,7 @@
       "item_count": 2,
       "latest_published_at": "2026-11-12T21:31:57+00:00",
       "note": null,
-      "duration_ms": 3027,
+      "duration_ms": 1807,
       "recent_count": 0
     },
     {
@@ -345,7 +348,7 @@
       "name": "Lean 4 · Releases",
       "url": "https://github.com/leanprover/lean4/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "formal",
         "tools"
@@ -355,7 +358,7 @@
       "item_count": 10,
       "latest_published_at": "2026-12-19T11:49:11+00:00",
       "note": null,
-      "duration_ms": 854,
+      "duration_ms": 3894,
       "recent_count": 0
     },
     {
@@ -363,7 +366,7 @@
       "name": "LeanDojo · Releases",
       "url": "https://github.com/lean-dojo/LeanDojo/",
       "method": "rss",
-      "checked_at": "2027-01-02T06:13:43.807139+00:00",
+      "checked_at": "2027-01-02T06:46:09.754830+00:00",
       "topics": [
         "formal",
         "tools",
@@ -374,7 +377,7 @@
       "item_count": 10,
       "latest_published_at": "2025-06-13T16:25:33+00:00",
       "note": null,
-      "duration_ms": 1023,
+      "duration_ms": 4486,
       "recent_count": 0
     }
   ]
